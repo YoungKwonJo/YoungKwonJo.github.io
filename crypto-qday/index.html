@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>암호 해독 기대시간 추세 보고서 (2026.12)</title>
+<meta name="description" content="양자컴퓨터·AI·GPU 발전에 따른 RSA/ECC 암호 해독 기대시간의 근거, 로직, 2050년까지 예상">
+<link rel="icon" href="../4801570.ico">
+<style>
+:root{--bg:#ffffff;--fg:#1a1a1a;--muted:#666;--line:#e5e5e5;--accent:#257de0;--soft:#f5f7fa;--warn:#b45309}
+@media (prefers-color-scheme:dark){:root{--bg:#141414;--fg:#ededed;--muted:#9c9c9c;--line:#2e2e2e;--accent:#4b9bf0;--soft:#1d1f22;--warn:#f59e0b}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;line-height:1.7;font-size:16px}
+main{max-width:860px;margin:0 auto;padding:32px 16px 64px}
+a{color:var(--accent)}
+h1{font-size:28px;font-weight:600;margin:0 0 4px;line-height:1.3}
+h2{font-size:21px;font-weight:600;margin:44px 0 10px;padding-top:12px;border-top:1px solid var(--line)}
+.byline{color:var(--muted);font-size:14px;margin-bottom:24px}
+.back{font-size:14px;color:var(--muted);text-decoration:none}
+.lead{font-weight:500}
+.callout{background:var(--soft);border-left:3px solid var(--accent);padding:12px 16px;margin:16px 0}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14.5px}
+th,td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{font-weight:600;color:var(--muted);font-size:13.5px}
+.tablewrap{overflow-x:auto}
+.chart{position:relative;width:100%;height:340px;margin:18px 0 6px}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:12.5px;color:var(--muted);margin-top:14px}
+.legend span{display:flex;align-items:center;gap:6px}
+.legend i{display:inline-block;width:24px;height:0;border-top-width:2px}
+.caption{font-size:12.5px;color:var(--muted);margin:0 0 12px}
+.stars{letter-spacing:2px;color:var(--warn);white-space:nowrap}
+ul,ol{padding-left:22px}
+li{margin:4px 0}
+.sources li{font-size:14px}
+footer{margin-top:48px;font-size:13px;color:var(--muted)}
+</style>
+</head>
+<body>
+<main>
+<a class="back" href="../">← YoungKwon Jo's GitHub Pages</a>
+<h1>암호 해독 기대시간 추세 보고서 (2026.12)</h1>
+<div class="byline">기준일 2026년 12월 8일 · 조영권 · 양자컴퓨터 · AI · GPU 계산력과 RSA/ECC 해독 전망</div>
+
+<h2>요약</h2>
+<p class="lead">ECC-256(비트코인·이더리움 서명)을 깨는 양자컴퓨터는 기준 시나리오에서 2031~33년(큐비트 수 교차는 2029~30년), 누적 확률 50%는 2033~34년으로 추정한다.</p>
+<ul>
+<li><b>필요 자원:</b> RSA-2048 해독 필요 물리 큐비트는 2012년 10억 개 → 2026년 10월 2.26만 개로 줄었다. 2025년 이후 1년 반 동안 약 40분의 1이 됐다.</li>
+<li><b>보유 능력:</b> 논리 큐비트 최고 기록은 96개(2026년 1월)이고, ECC-256 해독 필요량은 약 1,200개다. 남은 거리는 약 12배다.</li>
+<li><b>새 변수:</b> 2026년 12월 Anthropic·OpenAI가 기존 암호의 수학적 약점을 공개적으로 언급했다. 양자와 별개인 AI 경로가 생겼고, 그 크기는 확인되지 않는다.</li>
+<li><b>방어:</b> 브라우저 트래픽의 약 70%가 양자내성 키 교환을 쓰지만, 서명과 원 서버 쪽 전환은 거의 되지 않았다.</li>
+</ul>
+
+<h2>핵심 이슈: AI·GPU 계산력으로 지금 깨지는 범위</h2>
+<div class="callout">AI가 GPU 활용 장벽을 없애면서 RSA-1024는 이미 실용적으로 깰 수 있는 수준이 됐다. RSA-2048과 ECC-256은 계산력만으로는 깨지지 않는다.</div>
+<div class="tablewrap"><table>
+<tr><th>대상</th><th>RSA-896 대비 계산량</th><th>비용</th><th>판정</th></tr>
+<tr><td>RSA-1024</td><td>약 30배 (약 900 GPU-년)</td><td>약 2,800만 달러 (GPU-시간당 3.5달러)</td><td>국가·대형 클러스터면 지금 가능</td></tr>
+<tr><td>RSA-2048</td><td>약 350억 배 (약 1조 GPU-년)</td><td>약 3.2경 달러</td><td>현재 불가. 계산력 연 2~3배 증가 시 2040년대 (작성자 가정)</td></tr>
+<tr><td>ECC-256</td><td>약 2<sup>128</sup>회 연산 (작성자 계산)</td><td>전 세계 GPU로 약 10억 년</td><td>계산력으로는 영구 불가. 양자 또는 수학 돌파만 가능</td></tr>
+</table></div>
+<ul>
+<li>2026년 9월 기록: RSA-260(862비트, Cognition, 13.5 GPU-년)에 이어 RSA-896(Anthropic Weis, GPU 최대 2,048개, 10일, 30 GPU-년)까지 한 달 사이 연속 경신됐다.</li>
+<li>AI의 역할은 새 수학이 아니라 엔지니어링이었다. 기존 도구(CADO-NFS)를 GPU로 옮겨, 전문가만 하던 작업을 엔지니어 한 명이 할 수 있게 됐다. 기록마다 비용은 기존 계산량 곡선이 예측한 그대로다.</li>
+<li>RSA-1024를 아직 쓰는 레거시 시스템은 지금 바로 노출돼 있다. RSA-1024는 2013년 신규 사용이 금지됐지만 남아 있는 곳이 있다.</li>
+<li>RSA-2048의 실제 위험은 나중에 깨질 때가 아니라 지금 녹화돼 저장되는 통신이다. RSA는 2035년 금지 예정이라, 그 이후 깨져도 과거 데이터가 풀린다.</li>
+<li>계산력 경로의 걸림돌: GNFS 마지막 단계(대형 행렬 계산)는 GPU를 늘려도 잘 빨라지지 않고, 전력 한계가 성장률을 제약한다.</li>
+<li>별개 위험: AI가 새 알고리즘을 찾으면 이 표의 계산량 자체가 바뀐다. 12월 5일 공동성명이 그 가능성을 처음 공개적으로 언급했다(근거 4).</li>
+</ul>
+
+<h2>근거 1: 필요 자원 추정치의 추세</h2>
+<p class="lead">해독에 필요한 자원은 14년간 약 4만분의 1로 줄었고, 2025년 이후 감소 속도가 오히려 빨라졌다.</p>
+<div class="legend"><span><i style="border-top:2px solid var(--accent)"></i>실제 추정 기록</span><span><i style="border-top:2px dashed #9a9a9a"></i>예상 (하한 5천 가정)</span></div>
+<div class="chart"><canvas id="c1" role="img" aria-label="RSA-2048 해독 필요 물리 큐비트 추세와 예상"></canvas></div>
+<p class="caption">출처: Gidney 2019·2025, Pinnacle 2026.2, Alice &amp; Bob 2026.10 추정 · 2028년 이후는 작성자 예상 · 로그 축</p>
+<ul>
+<li>감소의 출처는 하드웨어가 아니라 알고리즘과 오류정정 코드다. 같은 물리 가정에서 숫자만 줄었다.</li>
+<li>2026년 두 값(Pinnacle 10만, Alice &amp; Bob 2.26만)은 실제 하드웨어로 검증되지 않은 아키텍처 가정이다.</li>
+<li>ECC-256(비트코인 서명)은 RSA보다 쉽다. 2026년 3월 Google 추정은 논리 큐비트 1,200~1,450개, 물리 큐비트 50만 개 미만, 실행 수 분이다. 이론상 개인키 1개를 약 9분에 풀어 전송 중 거래를 가로챌 수 있다.</li>
+<li>예상선은 연 감소율이 둔화되어 5천 개에서 멈춘다는 가정이다. 논리 큐비트 수천 개에 오류정정 비용을 더한 하한이다.</li>
+</ul>
+
+<h2>근거 2: 하드웨어 진척</h2>
+<p class="lead">논리 큐비트 보유량은 2026년 96개로, ECC-256 해독 필요량(약 1,200개)의 약 12분의 1이다. 2024년 11월부터 2026년 1월까지 14개월 동안 4배로 늘었다.</p>
+<div class="legend">
+<span><i style="border-top:2.5px solid var(--accent)"></i>보유 기록</span>
+<span><i style="border-top:2px dotted var(--accent);opacity:.55"></i>빠름 연 3배</span>
+<span><i style="border-top:2px dashed var(--accent)"></i>기준 연 1.8배</span>
+<span><i style="border-top:2px dashed var(--accent);opacity:.55"></i>느림 연 1.15배</span>
+<span><i style="border-top:2px solid #777"></i>ECC-256 필요량</span>
+<span><i style="border-top:2px dashed #777"></i>필요량 예상 (하한 600)</span>
+</div>
+<div class="chart" style="height:380px"><canvas id="c2" role="img" aria-label="논리 큐비트 보유와 ECC-256 해독 필요량의 기록과 2050년까지 예상"></canvas></div>
+<p class="caption">보유: Quantinuum 2024.4, Atom·Microsoft 2024.11, QuEra 2026.1 · 필요: Roetteler 2017(미확인), Google 2026.3 · 2026년 이후 작성자 예상 · 교차: 빠름 2028.1, 기준 2029.8, 느림 2039.1</p>
+<ul>
+<li>품질도 오르고 있다. Quantinuum Helios는 2026년 10월 오류정정 1회당 논리 오류율 5×10<sup>-6</sup>을 기록했다.</li>
+<li>IBM 로드맵 목표는 2029년 논리 큐비트 200개로, 실적 추세보다 느리다.</li>
+<li>한계: 시연용 논리 큐비트 96개는 오류 검출 위주의 짧은 회로이고, 해독에는 수천만 번의 연산을 버티는 논리 큐비트가 필요하다.</li>
+</ul>
+
+<h2>근거 3: 기대시간 전망의 변화</h2>
+<p class="lead">전문가와 대형 기업 모두 예상 시점을 앞당기고 있다. 통념은 2030년대 중반에서 2029~2035년 구간으로 이동했다.</p>
+<div class="tablewrap"><table>
+<tr><th>주체</th><th>시점</th><th>내용</th></tr>
+<tr><td>Anthropic·OpenAI</td><td>2026.12</td><td>자사 시스템 양자내성 전환을 "수년 뒤"에서 2027년 상반기로 앞당김</td></tr>
+<tr><td>미국 행정명령</td><td>2026.6</td><td>연방기관 고위험 시스템 2030~31년까지 전환</td></tr>
+<tr><td>GRI 전문가 설문(7판)</td><td>2026.4 공개</td><td>10년 내 등장 확률 28~49%, 설문 역사상 최고. 2023년판은 약 31%</td></tr>
+<tr><td>Google</td><td>2026.3</td><td>자사 전환 마감 2029년. NSA 목표 2033년보다 이름</td></tr>
+<tr><td>NIST IR 8547</td><td>2026.11 최종</td><td>RSA 2030년 이후 비권장, 2035년 이후 금지</td></tr>
+</table></div>
+<ul>
+<li>GRI 설문은 2026년 2월 Pinnacle 등 최신 결과를 반영하지 못했다. 응답자 다수는 공개되지 않은 국가·기업 연구가 시점을 2년 이상 앞당길 수 있다고 봤다.</li>
+<li>기업 일정은 Q-Day 예측 자체가 아니라 대비 마감이다. 다만 하드웨어를 직접 만드는 Google이 가장 이른 날짜를 잡았다는 점이 신호다.</li>
+</ul>
+
+<h2>근거 4: 방어 측 암호학과 AI 암호분석</h2>
+<p class="lead">양자내성 키 교환은 대중화 단계에 들어섰지만, 서명 전환은 시작 단계다. 2026년 11~12월에는 AI가 암호를 분석하는 능력이 새 변수로 등장했다.</p>
+<p><b>전환 진척</b></p>
+<ul>
+<li>NIST 양자내성 표준(ML-KEM, ML-DSA, SLH-DSA) 확정: 2024년 8월.</li>
+<li>Cloudflare 기준 브라우저 트래픽의 약 70%가 하이브리드 ML-KEM을 사용한다. 원 서버는 약 15%다.</li>
+<li>양자내성 서명이 들어간 X.509 인증서는 2026년 측정 연구에서 관찰되지 않았다.</li>
+</ul>
+<p><b>AI 암호분석 사건</b></p>
+<div class="tablewrap"><table>
+<tr><th>날짜</th><th>사건</th><th>의미</th></tr>
+<tr><td>2026.12.5</td><td>Anthropic·OpenAI 공동성명: 기존 암호 일부에서 수학적 약점 발견. 양자내성 표준과는 무관</td><td>대상 알고리즘과 실제 공격 가능성은 비공개</td></tr>
+<tr><td>2026.11.30</td><td>Anthropic, 구조화 격자(ML-KEM·ML-DSA 기반) 양자 공격 논문 4편 공개</td><td>실제 쓰는 키 크기에서는 기존 방법보다 느림. 장기 신뢰는 하락</td></tr>
+<tr><td>2026.11 하순</td><td>"AI 연구소가 RSA-2048을 깼다" 루머</td><td>증거 없음. 독립 검토단(CIRG, 암호학자 21명) 구성</td></tr>
+<tr><td>2026.9.19</td><td>AI 도움으로 RSA-896 소인수분해 (공개 기록)</td><td>RSA-2048까지 1,152비트 남음</td></tr>
+</table></div>
+<ul>
+<li>공동성명은 "양자내성 표준으로 옮기면 이 약점이 없다"고 했다. 따라서 약점은 RSA·ECC·DH 같은 기존 공개키 암호에 있을 가능성이 높다(추론, 확인 안 됨).</li>
+<li>검토단은 전환을 계속하되 가장 높은 보안 등급과 하이브리드 방식을 권고했다.</li>
+</ul>
+
+<h2>로직: 두 곡선이 만나는 시점</h2>
+<p class="lead">해독 가능 시점 = 보유 논리 큐비트 곡선이 필요 논리 큐비트 곡선을 넘는 해. 물리 큐비트 수는 아키텍처마다 단위가 달라, 비교 기준을 논리 큐비트로 통일했다.</p>
+<ol>
+<li>보유 곡선: 2026년 96개에서 출발해 연 성장률 세 가지를 가정한다.
+<ul>
+<li>빠름 연 3배: 2024년 11월 24개 → 2026년 1월 96개 실적(약 14개월 4배)을 연장.</li>
+<li>기준 연 1.8배: 실적보다 둔화를 가정.</li>
+<li>느림 연 1.15배: IBM 로드맵(2029년 200개, 연 약 1.3배)보다 느린 정체 시나리오.</li>
+</ul></li>
+<li>필요 곡선: ECC-256은 2026년 3월 Google 추정 1,200개에서 출발해 연 8%씩 줄고 600개에서 멈춘다고 가정한다. 알고리즘 개선에는 하한이 있다는 판단이다.</li>
+<li>교차 시점을 시나리오별로 구하고, 품질·연속 가동을 갖춘 실제 해독기까지 1~3년 지연을 더한 뒤, 시나리오 가중치로 누적 확률 곡선을 만든다.</li>
+</ol>
+<p><b>가정의 약점</b></p>
+<ul>
+<li>논리 큐비트 수만 보고 오류율·연산 속도·연속 가동 시간은 무시했다. 실제로는 9,000만 회 수준의 Toffoli 게이트를 오류 없이 돌려야 한다.</li>
+<li>시연용 논리 큐비트(오류 검출만, 짧은 회로)와 해독용 논리 큐비트는 품질이 다르다. 이 때문에 "빠름"은 과대평가일 수 있다.</li>
+<li>AI 고전 암호분석 경로와 비공개 연구는 곡선에 넣지 않았다(근거 부족).</li>
+</ul>
+
+<h2>예상: 시나리오와 누적 확률</h2>
+<p class="lead">기준 시나리오에서 큐비트 수는 2029~30년에 교차하고, 실제 해독기는 2031~33년에 나온다. 누적 확률 50%는 2033~34년이다. 아래 수치는 모두 작성자 추정이다.</p>
+<div class="tablewrap"><table>
+<tr><th>시나리오</th><th>가정</th><th>큐비트 수 교차</th><th>실제 해독기 (지연 1~3년)</th><th>가중치</th></tr>
+<tr><td>빠름</td><td>논리 큐비트 연 3배</td><td>2028년</td><td>2029~31년</td><td>25%</td></tr>
+<tr><td>기준</td><td>연 1.8배</td><td>2029~30년</td><td>2031~33년</td><td>35%</td></tr>
+<tr><td>느림</td><td>연 1.15배</td><td>2039년</td><td>2040~42년</td><td>30%</td></tr>
+<tr><td>실패</td><td>확장 중 공학적 벽(배선·냉각·디코더)</td><td>—</td><td>2050년 이후</td><td>10%</td></tr>
+</table></div>
+<div class="chart" style="height:320px"><canvas id="c3" role="img" aria-label="ECC-256 해독 가능 양자컴퓨터 등장 누적 확률 추정"></canvas></div>
+<p class="caption">작성자 추정 · 시나리오 가중치 기반, 전체가 예상치 · AI 고전 경로와 비공개 연구는 제외</p>
+<p><b>별점 (★ 높을수록 위협이 큼)</b></p>
+<div class="tablewrap"><table>
+<tr><th>요인</th><th>별점</th></tr>
+<tr><td>알고리즘 개선 속도 (필요 자원 감소)</td><td class="stars">★★★★★</td></tr>
+<tr><td>AI 기반 고전 암호분석</td><td class="stars">★★★★☆</td></tr>
+<tr><td>전환 지연 (서명·원 서버·레거시)</td><td class="stars">★★★★☆</td></tr>
+<tr><td>하드웨어 진척 (논리 큐비트 수)</td><td class="stars">★★★☆☆</td></tr>
+<tr><td>양자내성 암호 자체의 약점</td><td class="stars">★★☆☆☆</td></tr>
+<tr><td>공개되지 않은 국가·연구소 진척</td><td class="stars">?</td></tr>
+</table></div>
+<p><b>확률이 붙은 단일 사건</b></p>
+<ul>
+<li>12월 5일 성명의 약점이 RSA·ECC·DH 계열에 있을 확률: 약 70%</li>
+<li>같은 약점으로 2027년 안에 실제 공격이 공개될 확률: 약 10%</li>
+<li>비공개 연구를 반영하면 확률 곡선 전체가 왼쪽으로 약 2년 이동한다.</li>
+</ul>
+
+<h2>반증 조건과 감시 지표</h2>
+<p class="lead">2028년 논리 큐비트 기록이 시나리오를 가르는 첫 분기점이다.</p>
+<div class="tablewrap"><table>
+<tr><th>관찰되면</th><th>수정 방향</th></tr>
+<tr><td>2028년 논리 큐비트 300개 미만</td><td>"느림"으로 이동, 50% 시점 2038년 이후로</td></tr>
+<tr><td>2028년 논리 큐비트 1,000개 이상</td><td>"빠름"으로 이동, 50% 시점 2030년 전후로</td></tr>
+<tr><td>RSA-1024 공개 소인수분해</td><td>AI·고전 경로 현실화, 양자 곡선과 별도로 위험 상향</td></tr>
+<tr><td>12월 5일 약점의 대상 공개 + "실용 불가" 확인</td><td>AI 경로 별점 하향</td></tr>
+<tr><td>qLDPC·cat 큐비트 추정이 실제 하드웨어 검증에 실패</td><td>2026년 필요량 감소분 무효, 물리 큐비트 곡선 상향</td></tr>
+<tr><td>비트코인 양자내성 업그레이드(BIP) 확정</td><td>암호화폐 측 위험 하향</td></tr>
+</table></div>
+<p><b>확인 못 한 항목</b></p>
+<ul>
+<li>12월 5일 공동성명이 말한 약점의 대상 알고리즘과 공격 비용</li>
+<li>12월 2일 미국 정부 발표의 구체 내용</li>
+<li>국가 기관(미국·중국)의 비공개 양자 진척</li>
+<li>2017년 ECC-256 필요량 2,330개는 Roetteler 등 추정을 기억으로 기재, 원문 미확인</li>
+</ul>
+
+<h2>출처</h2>
+<ul class="sources">
+<li><a href="https://arxiv.org/abs/2505.15917v1">Gidney 2025, arXiv:2505.15917</a></li>
+<li><a href="https://blog.google/security/tracking-cost-of-quantum-factori/">Google: Tracking the Cost of Quantum Factoring</a></li>
+<li><a href="https://postquantum.com/post-quantum/4099-qubits-rsa/">PostQuantum: 4,099 Qubits (2026.6 업데이트)</a></li>
+<li><a href="https://thequantuminsider.com/2026/10/29/alice-bob-22593-qubits-break-rsa-2048/">Quantum Insider: Alice &amp; Bob 22,593 qubits</a></li>
+<li><a href="https://research.google/blog/safeguarding-cryptocurrency-by-disclosing-quantum-vulnerabilities-responsibly/">Google Research: ECDLP-256 추정 공개</a></li>
+<li><a href="https://arxiv.org/abs/2603.28846">Babbush 외 2026, arXiv:2603.28846</a></li>
+<li><a href="https://cointelegraph.com/news/quantum-computers-need-far-less-power-crack-crypto-says-google">Cointelegraph: 9분 개인키 추정</a></li>
+<li><a href="https://quantumzeitgeist.com/quantum-logical-qubit-leaderboard/">Quantum Logical-Qubit Leaderboard</a></li>
+<li><a href="https://postquantum.com/industry-news/quantinuum-color-code-helios/">PostQuantum: Quantinuum Helios 기록</a></li>
+<li><a href="https://postquantum.com/security-pqc/quantum-threat-timeline-report-2025/">PostQuantum: GRI 2025 보고서 분석</a></li>
+<li><a href="https://globalriskinstitute.org/mp-files/executive-summary-quantum-threat-timeline-report-2023.pdf/">GRI 2023 요약</a></li>
+<li><a href="https://www.hsbc.com/news-and-views/views/hsbc-views/increasing-focus-on-quantum-timelines-demands-a-disciplined-response">HSBC: 2026.6 미국 행정명령</a></li>
+<li><a href="https://www.techspot.com/news/111856-google-sets-2029-deadline-quantum-safe-encryption-years.html">TechSpot: Google 2029 마감</a></li>
+<li><a href="https://blog.cloudflare.com/post-quantum-visibility/">Cloudflare: 양자내성 트래픽 비율</a></li>
+<li><a href="https://arxiv.org/pdf/2606.16473">arXiv: 2026 인터넷 PQC 준비도 측정</a></li>
+<li><a href="https://anthropic.com/news/joint-statement-cryptography">Anthropic·OpenAI 공동성명</a></li>
+<li><a href="https://www.aljazeera.com/economy/2026/12/1/anthropic-unveils-algorithm-that-could-theoretically-break-post-quantum-enc">Al Jazeera: Anthropic 격자 논문</a></li>
+<li><a href="https://www.mobileworldlive.com/ai-cloud/anthropic-ai-model-exposes-encryption-weaknesses/">Mobile World Live: CIRG 권고</a></li>
+<li><a href="https://hackernoon.com/did-ai-break-rsa-2048-heres-what-the-evidence-actually-says">HackerNoon: RSA-2048 루머 검증</a></li>
+<li><a href="https://fourweekmba.com/ai-broke-rsa-checked-ai-aided-records-1152-bits-short/">FourWeekMBA: AI 보조 기록 1,152비트 차이</a></li>
+<li><a href="https://postquantum.com/security-pqc/rsa-896-factored-claude-gpus/">PostQuantum: RSA-896 Factored With Claude</a></li>
+<li><a href="https://byteiota.com/rsa-896-cracked-with-claude-audit-your-rsa-1024-keys-now/">Byteiota: RSA-1024 감사 권고와 비용 추정</a></li>
+<li><a href="https://officechai.com/ai/claude-helped-factor-rsa-896-a-270-digit-encryption-challenge-says-anthropic-engineer/">OfficeChai: RSA-260·RSA-896 계산량</a></li>
+</ul>
+<footer>예상치(점선, 확률, 별점)는 작성자 추정이며 투자·보안 판단의 근거로 단독 사용하지 마세요. · Built with <a href="https://claude.ai/claude-code">Claude Code</a></footer>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<script>
+(function(){
+  var dark = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches;
+  var tick = dark ? '#9c9c9c' : '#666666', grid = dark ? '#2e2e2e' : '#e7e7e7';
+  var blue = dark ? '#4b9bf0' : '#257de0', grey = dark ? '#8a8a8a' : '#9a9a9a', req = dark ? '#aaaaaa' : '#666666';
+  function rgba(hex, a){ var n = parseInt(hex.slice(1),16); return 'rgba(' + (n>>16&255) + ',' + (n>>8&255) + ',' + (n&255) + ',' + a + ')'; }
+  function fmtKo(v){ if (v >= 1e8) return (v/1e8) + '억'; if (v >= 1e4) return (Math.round(v/1e3)/10) + '만'; return Math.round(v).toLocaleString('ko-KR'); }
+  function ds(label, data, color, dash, pts, width){ return {label:label, data:data, borderColor:color, backgroundColor:color, borderWidth:width||2, borderDash:dash||[], pointRadius:pts?4:0, pointHoverRadius:5, showLine:true, tension:0}; }
+  function logOpts(xmin, xmax, ymin, ymax, unit){
+    return {responsive:true, maintainAspectRatio:false, interaction:{mode:'nearest', intersect:false},
+      plugins:{legend:{display:false}, tooltip:{callbacks:{label:function(c){ return c.dataset.label + ' ' + c.parsed.x + ': ' + Math.round(c.parsed.y).toLocaleString('ko-KR') + unit; }}}},
+      scales:{x:{type:'linear', min:xmin, max:xmax, ticks:{color:tick, stepSize:5, callback:function(v){return v;}}, grid:{display:false}},
+              y:{type:'logarithmic', min:ymin, max:ymax, ticks:{color:tick, callback:function(v){ var l = Math.log10(v); return Math.abs(l - Math.round(l)) < 1e-9 ? fmtKo(v) : ''; }}, grid:{color:grid}}}};
+  }
+
+  new Chart(document.getElementById('c1'), {type:'scatter', data:{datasets:[
+    ds('실제 추정', [{x:2012,y:1e9},{x:2019,y:2e7},{x:2025.4,y:1e6},{x:2026.1,y:1e5},{x:2026.8,y:22593}], blue, [], true, 2.5),
+    ds('예상', [{x:2026.8,y:22593},{x:2028,y:12000},{x:2030,y:8000},{x:2035,y:6000},{x:2040,y:5000},{x:2050,y:5000}], grey, [6,4], false)
+  ]}, options:logOpts(2010, 2050, 1e3, 1e10, '개')});
+
+  var yrs = [2026,2028,2030,2032,2034,2036,2038,2040,2042,2044,2046,2048,2050];
+  function P(a){ return a.map(function(v,i){ return {x:yrs[i], y:v}; }); }
+  var o2 = logOpts(2016, 2050, 1, 1e5, '개');
+  new Chart(document.getElementById('c2'), {type:'scatter', data:{datasets:[
+    ds('보유 기록', [{x:2024.3,y:4},{x:2024.9,y:24},{x:2026,y:96}], blue, [], true, 2.5),
+    ds('빠름 연 3배', P([96,864,7776,69984,1e5,1e5,1e5,1e5,1e5,1e5,1e5,1e5,1e5]), rgba(blue,.55), [2,3]),
+    ds('기준 연 1.8배', P([96,311,1008,3265,10580,34272,1e5,1e5,1e5,1e5,1e5,1e5,1e5]), blue, [6,4]),
+    ds('느림 연 1.15배', P([96,127,168,222,294,388,514,679,898,1188,1571,2078,2748]), rgba(blue,.55), [12,4]),
+    ds('ECC-256 필요량', [{x:2017,y:2330},{x:2026,y:1200}], req, [], true),
+    ds('필요량 예상', [{x:2026,y:1200},{x:2028,y:1016},{x:2030,y:860},{x:2032,y:728},{x:2034,y:616},{x:2036,y:600},{x:2050,y:600}], req, [6,4]),
+    {label:'교차', data:[{x:2028.1,y:990},{x:2029.8,y:875},{x:2039.1,y:600}], type:'scatter', showLine:false, pointRadius:6, pointHoverRadius:7, backgroundColor:blue, borderColor:dark?'#141414':'#ffffff', borderWidth:2}
+  ]}, options:o2});
+
+  var probs = [1,8,22,40,54,64,71,77,81,85,88,90,92];
+  new Chart(document.getElementById('c3'), {type:'scatter', data:{datasets:[
+    {label:'누적 확률', data:P(probs), showLine:true, borderColor:blue, backgroundColor:rgba(blue,.08), fill:'origin', borderWidth:2, borderDash:[6,4], pointRadius:3, pointBackgroundColor:blue, tension:0},
+    {label:'50% 기준', data:[{x:2026,y:50},{x:2050,y:50}], showLine:true, borderColor:grey, borderDash:[3,3], borderWidth:1, pointRadius:0},
+    {label:'50% 도달', data:[{x:2033.4,y:50}], showLine:false, pointRadius:6, backgroundColor:blue, borderColor:dark?'#141414':'#ffffff', borderWidth:2}
+  ]}, options:{responsive:true, maintainAspectRatio:false,
+    plugins:{legend:{display:false}, tooltip:{callbacks:{label:function(c){ return c.dataset.label + ' ' + c.parsed.x + '년: ' + c.parsed.y + '%'; }}}},
+    scales:{x:{type:'linear', min:2026, max:2050, ticks:{color:tick, stepSize:4, callback:function(v){return v;}}, grid:{display:false}},
+            y:{min:0, max:100, ticks:{color:tick, stepSize:25, callback:function(v){return v + '%';}}, grid:{color:grid}}}}});
+})();
+</script>
+</body>
+</html>
