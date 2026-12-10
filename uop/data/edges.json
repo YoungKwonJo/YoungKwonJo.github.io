@@ -875,6 +875,10 @@
       {
         "id": "src_fhfa_conservatorship_history",
         "loc": "History"
+      },
+      {
+        "id": "src_eo14438_fr",
+        "loc": "§4(a)"
       }
     ],
     "checked": "2026-12-10"
@@ -900,6 +904,40 @@
       {
         "id": "src_fhfa_conservatorship_history",
         "loc": "Treasury support"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "eo_housing_fhfa",
+    "from": "president",
+    "to": "fhfa",
+    "layer": "supervise",
+    "subtype": "direct",
+    "label": "행정명령 14438(2026-10-22) — FHFA 청장에게 패니메이·프레디맥의 모기지보험 해지 시범(조건부)·소유권보험 시범 상시화를 지시",
+    "basis": "decree",
+    "status": "sourced",
+    "sources": [
+      {
+        "id": "src_eo14438_fr",
+        "loc": "§2(a), §4(a)"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "apt_farmer_mac",
+    "from": "president",
+    "to": "farmer_mac",
+    "layer": "appoint",
+    "subtype": "appoint",
+    "label": "이사 15명 중 5명 임명 (상원 인준, 최소 2명은 농·목축 경험자, 같은 정당 3명 이하)",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_12usc2279aa2_govinfo",
+        "loc": "12 U.S.C. §2279aa-2"
       }
     ],
     "checked": "2026-12-10"
@@ -1207,6 +1245,10 @@
         "loc": "FSP"
       },
       {
+        "id": "src_tx_edc_48051_official",
+        "loc": "§48.051(a)"
+      },
+      {
         "id": "src_tx_edc_48051",
         "loc": "§48.051(a)"
       },
@@ -1266,6 +1308,10 @@
     "basis": "law",
     "status": "sourced",
     "sources": [
+      {
+        "id": "src_tx_edc_49_official",
+        "loc": "§49.002, §49.151"
+      },
       {
         "id": "src_tx_edc_49002",
         "loc": "§49.002"
@@ -1546,6 +1592,14 @@
     "basis": "law"
   },
   {
+    "id": "h_ginnie_mae",
+    "from": "hud",
+    "to": "ginnie_mae",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
     "id": "h_lausd",
     "from": "ca_k14",
     "to": "lausd",
@@ -1558,7 +1612,7 @@
     "from": "states_all",
     "to": "tx_state",
     "layer": "hierarchy",
-    "status": "sourced",
+    "status": "verified",
     "basis": "law"
   },
   {

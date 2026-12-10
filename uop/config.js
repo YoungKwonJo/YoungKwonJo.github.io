@@ -58,7 +58,7 @@ window.UOP_CONFIG = {
     { id: "tx", label: "대표 주 2: 텍사스 학교 재원", layer: "money", ids: [
       "rel_tx_fsp", "rel_tx_ptax", "rel_tx_reduce" ] },
     { id: "gse", label: "주택 정부지원기업 (패니메이·프레디맥)", layer: "supervise", ids: [
-      "apt_fhfa", "sup_fhfa_ge", "sup_fhfa_fhlb", "con_fhfa_ge", "rel_treasury_ge" ] },
+      "apt_fhfa", "sup_fhfa_ge", "sup_fhfa_fhlb", "con_fhfa_ge", "rel_treasury_ge", "eo_housing_fhfa", "apt_farmer_mac" ] },
     { id: "transfer", label: "연방→주·지방으로 가는 돈", layer: "money", subtype: "transfer" }
   ],
   subtypeLabel: {
