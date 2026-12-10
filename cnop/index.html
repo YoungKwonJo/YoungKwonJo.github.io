@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>중국 국가운영 구조</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="title">
+    <h1>중국 국가운영 구조</h1>
+    <span class="asof" id="asof"></span>
+  </div>
+  <div class="controls">
+    <div class="timeline" id="mode" role="toolbar" aria-label="보기 방식"></div>
+    <div class="timeline" id="hops" role="toolbar" aria-label="관계 단계"></div>
+    <div class="timeline" id="timeline" role="toolbar" aria-label="시점"></div>
+    <div class="presets" id="presets" role="toolbar" aria-label="질문으로 보기"></div>
+    <input id="search" type="search" placeholder="기관 이름 검색" list="names" aria-label="기관 이름 검색">
+    <datalist id="names"></datalist>
+    <label class="toggle"><input type="checkbox" id="showHier" checked> 소속선</label>
+    <label class="toggle"><input type="checkbox" id="showBudget" checked> 예산 규모</label>
+    <label class="toggle" title="돈·세금 선 위에서 점이 돈이 가는 쪽으로 흐릅니다"><input type="checkbox" id="showFlow" checked> 돈 흐름 방향</label>
+  </div>
+</header>
+<main>
+  <section class="map" id="map" aria-label="구조 지도">
+    <svg id="svg" role="img" aria-label="기관과 관계 지도"></svg>
+    <div class="zoom">
+      <button id="zin" aria-label="확대">＋</button>
+      <button id="zout" aria-label="축소">－</button>
+      <button id="zfit" aria-label="전체 보기">⤢</button>
+      <button id="tsUp" aria-label="글자 크게" title="글자 크게">가+</button>
+      <button id="tsDown" aria-label="글자 작게" title="글자 작게">가-</button>
+    </div>
+  </section>
+  <aside class="panel" id="panel" aria-live="polite"></aside>
+</main>
+<script src="config.js"></script>
+<script src="data/bundle.js" onerror="void 0"></script>
+<script src="app.js"></script>
+</body>
+</html>
