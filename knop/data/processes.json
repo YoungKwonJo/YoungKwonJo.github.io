@@ -1,0 +1,344 @@
+[
+  {
+    "id": "proc_basic_pension",
+    "name": "기초연금이 노인에게 닿기까지",
+    "layer": "money",
+    "cycle": "annual",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_basic_pension_act"
+      },
+      {
+        "id": "src_subsidy_act"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "name": "국가가 보조금 대상·기준보조율을 정하고 예산에 편성",
+        "actor": "mopb",
+        "target": "mohw",
+        "basis": "law",
+        "sources": [
+          {
+            "id": "src_subsidy_act",
+            "loc": "제9조·제10조"
+          }
+        ]
+      },
+      {
+        "order": 2,
+        "name": "보건복지부가 비용의 40~90%를 국고보조",
+        "actor": "mohw",
+        "target": "local_basic_all",
+        "relation": "rel_basic_pension_subsidy",
+        "basis": "law",
+        "sources": [
+          {
+            "id": "src_basic_pension_act",
+            "loc": "제25조 제1항"
+          }
+        ]
+      },
+      {
+        "order": 3,
+        "name": "시·도가 나머지 중 자기 몫을 시·군·구에 분담",
+        "actor": "local_metro_all",
+        "target": "local_basic_all",
+        "relation": "rel_basic_pension_metro_share",
+        "basis": "law",
+        "sources": [
+          {
+            "id": "src_basic_pension_act",
+            "loc": "제25조 제2항"
+          }
+        ]
+      },
+      {
+        "order": 4,
+        "name": "시·군·구가 수급자에게 지급",
+        "actor": "local_basic_all",
+        "target": "basic_pension_recipients",
+        "relation": "rel_basic_pension_pay",
+        "basis": "law",
+        "sources": [
+          {
+            "id": "src_basic_pension_act",
+            "loc": "제25조"
+          }
+        ]
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "proc_budget_cycle",
+    "name": "국가 예산 편성·심의·배정 주기",
+    "layer": "money",
+    "cycle": "annual",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_national_finance_act"
+      },
+      {
+        "id": "src_constitution",
+        "loc": "제54조"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "name": "중기사업계획서 제출",
+        "actor": "ministries_all",
+        "target": "mopb",
+        "timing": "매년 1월 31일까지",
+        "basis": "law",
+        "sources": [
+          {
+            "id": "src_national_finance_act",
+            "loc": "제28조"
+          }
+        ]
+      },
+      {
+        "order": 2,
+        "name": "예산안편성지침 통보 (국무회의 심의, 대통령 승인 후)",
+        "actor": "mopb",
+        "target": "ministries_all",
+        "timing": "매년 3월 31일까지",
+        "basis": "law",
+        "sources": [
+          {
+            "id": "src_national_finance_act",
+            "loc": "제29조 제1항"
+          }
+        ]
+      },
+      {
+        "order": 3,
+        "name": "예산요구서 제출",
+        "actor": "ministries_all",
+        "target": "mopb",
+        "timing": "매년 5월 31일까지",
+        "relation": "rel_budget_request",
+        "basis": "law",
+        "sources": [
+          {
+            "id": "src_national_finance_act",
+            "loc": "제31조 제1항"
+          }
+        ]
+      },
+      {
+        "order": 4,
+        "name": "예산안 편성, 국무회의 심의, 대통령 승인",
+        "actor": "mopb",
+        "target": "cabinet_council",
+        "basis": "law",
+        "sources": [
+          {
+            "id": "src_national_finance_act",
+            "loc": "제32조"
+          }
+        ]
+      },
+      {
+        "order": 5,
+        "name": "정부 예산안 국회 제출",
+        "actor": "president",
+        "target": "national_assembly",
+        "timing": "회계연도 개시 120일 전까지 (헌법상 한도는 90일 전)",
+        "relation": "rel_budget_submit",
+        "basis": "law",
+        "sources": [
+          {
+            "id": "src_national_finance_act",
+            "loc": "제33조"
+          },
+          {
+            "id": "src_constitution",
+            "loc": "제54조 제2항"
+          }
+        ]
+      },
+      {
+        "order": 6,
+        "name": "국회 심의·의결",
+        "actor": "national_assembly",
+        "timing": "회계연도 개시 30일 전까지 (12월 2일)",
+        "basis": "constitution",
+        "sources": [
+          {
+            "id": "src_constitution",
+            "loc": "제54조 제2항"
+          }
+        ]
+      },
+      {
+        "order": 7,
+        "name": "예산배정요구서 제출",
+        "actor": "ministries_all",
+        "target": "mopb",
+        "timing": "예산 확정 후",
+        "basis": "law",
+        "sources": [
+          {
+            "id": "src_national_finance_act",
+            "loc": "제42조"
+          }
+        ]
+      },
+      {
+        "order": 8,
+        "name": "분기별 예산배정계획 작성, 국무회의 심의, 대통령 승인, 국회 제출",
+        "actor": "mopb",
+        "target": "national_assembly",
+        "basis": "law",
+        "sources": [
+          {
+            "id": "src_national_finance_act",
+            "loc": "제43조 제1항, 제2항"
+          }
+        ]
+      },
+      {
+        "order": 9,
+        "name": "예산 배정 (필요 시 조정·유보, 집행 보류 가능)",
+        "actor": "mopb",
+        "target": "ministries_all",
+        "relation": "rel_allocate_moe",
+        "basis": "law",
+        "sources": [
+          {
+            "id": "src_national_finance_act",
+            "loc": "제43조 제5항, 제6항"
+          }
+        ]
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "proc_school_funding",
+    "name": "학교 운영비가 학교에 닿기까지",
+    "layer": "money",
+    "cycle": "annual",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_local_edu_grant_act"
+      },
+      {
+        "id": "src_elem_sec_edu_act"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "name": "납세자가 내국세·교육세 납부",
+        "actor": "taxpayers",
+        "target": "tax_internal",
+        "relation": "rel_pay_internal_tax",
+        "basis": "constitution",
+        "sources": [
+          {
+            "id": "src_constitution",
+            "loc": "제38조"
+          }
+        ]
+      },
+      {
+        "order": 2,
+        "name": "국세청이 부과·징수해 국고로",
+        "actor": "nts",
+        "target": "national_treasury",
+        "relation": "rel_route_nts_treasury",
+        "basis": "law",
+        "sources": [
+          {
+            "id": "src_gov_org_act",
+            "loc": "제30조"
+          }
+        ]
+      },
+      {
+        "order": 3,
+        "name": "국가 예산 주기를 거쳐 교육부 예산(교부금 포함) 확정·배정",
+        "actor": "mopb",
+        "target": "moe",
+        "relation": "rel_allocate_moe",
+        "basis": "law",
+        "sources": [
+          {
+            "id": "src_national_finance_act",
+            "loc": "제43조"
+          }
+        ]
+      },
+      {
+        "order": 4,
+        "name": "지방교육재정교부금 교부 (내국세의 20.79% 등)",
+        "actor": "moe",
+        "target": "edu_special_account",
+        "relation": "rel_grant_edu",
+        "basis": "law",
+        "sources": [
+          {
+            "id": "src_local_edu_grant_act",
+            "loc": "제3조"
+          }
+        ]
+      },
+      {
+        "order": 5,
+        "name": "시·도가 지방교육세·담배소비세·시도세 일부를 교육비특별회계로 전출",
+        "actor": "local_metro_all",
+        "target": "edu_special_account",
+        "relation": "rel_metro_transfer_edu",
+        "timing": "월별 징수액의 90% 이상을 다음 달 말까지, 분기 정산",
+        "basis": "law",
+        "sources": [
+          {
+            "id": "src_local_edu_grant_act",
+            "loc": "제11조"
+          }
+        ]
+      },
+      {
+        "order": 6,
+        "name": "교육감이 교육비특별회계에서 학교회계로 전입",
+        "actor": "education_offices_all",
+        "target": "school_account",
+        "relation": "rel_school_transfer",
+        "basis": "law",
+        "sources": [
+          {
+            "id": "src_elem_sec_edu_act",
+            "loc": "제30조의2 제2항"
+          }
+        ]
+      },
+      {
+        "order": 7,
+        "name": "학교장이 예산안 편성, 학교운영위원회 심의",
+        "actor": "school_steering_committees",
+        "target": "school_account",
+        "relation": "rel_review_school_budget",
+        "timing": "학교 회계연도(3월 1일) 시작 30일 전 제출, 5일 전까지 심의",
+        "basis": "law",
+        "sources": [
+          {
+            "id": "src_elem_sec_edu_act",
+            "loc": "제30조의3"
+          }
+        ]
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  }
+]

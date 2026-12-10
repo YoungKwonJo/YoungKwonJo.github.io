@@ -1,0 +1,2638 @@
+[
+  {
+    "id": "rel_budget_request",
+    "from": "ministries_all",
+    "to": "mopb",
+    "layer": "money",
+    "subtype": "budget",
+    "label": "예산요구서 제출",
+    "basis": "law",
+    "status": "verified",
+    "checked": "2026-12-10",
+    "sources": [
+      {
+        "id": "src_national_finance_act",
+        "loc": "제31조 제1항 (매년 5월 31일까지 기획예산처장관에게 제출)"
+      }
+    ]
+  },
+  {
+    "id": "rel_budget_submit",
+    "from": "president",
+    "to": "national_assembly",
+    "layer": "money",
+    "subtype": "budget",
+    "label": "정부 예산안 제출",
+    "basis": "constitution",
+    "status": "verified",
+    "checked": "2026-12-10",
+    "sources": [
+      {
+        "id": "src_constitution",
+        "loc": "제54조 제2항 (회계연도 개시 90일 전까지 제출)"
+      }
+    ]
+  },
+  {
+    "id": "rel_budget_indep_na",
+    "from": "national_assembly",
+    "to": "mopb",
+    "layer": "money",
+    "subtype": "budget",
+    "label": "독립기관 예산 요구 (국회)",
+    "protected": true,
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_national_finance_act",
+        "loc": "제6조 제1항, 제40조"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_budget_indep_sc",
+    "from": "supreme_court",
+    "to": "mopb",
+    "layer": "money",
+    "subtype": "budget",
+    "label": "독립기관 예산 요구 (대법원)",
+    "protected": true,
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_national_finance_act",
+        "loc": "제6조 제1항, 제40조"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_budget_indep_cc",
+    "from": "constitutional_court",
+    "to": "mopb",
+    "layer": "money",
+    "subtype": "budget",
+    "label": "독립기관 예산 요구 (헌법재판소)",
+    "protected": true,
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_national_finance_act",
+        "loc": "제6조 제1항, 제40조"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_budget_indep_nec",
+    "from": "nec",
+    "to": "mopb",
+    "layer": "money",
+    "subtype": "budget",
+    "label": "독립기관 예산 요구 (중앙선관위)",
+    "protected": true,
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_national_finance_act",
+        "loc": "제6조 제1항, 제40조"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_budget_bai",
+    "from": "bai",
+    "to": "mopb",
+    "layer": "money",
+    "subtype": "budget",
+    "label": "감사원 예산 요구",
+    "protected": true,
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_national_finance_act",
+        "loc": "제41조"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "chk_impeach_motion",
+    "from": "national_assembly",
+    "to": "president",
+    "layer": "check",
+    "subtype": "impeach",
+    "label": "탄핵소추 의결 (대통령·총리·국무위원·법관 등)",
+    "basis": "constitution",
+    "sources": [
+      {
+        "id": "src_constitution",
+        "loc": "제65조 제1항·제2항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "chk_impeach_trial",
+    "from": "constitutional_court",
+    "to": "president",
+    "layer": "check",
+    "subtype": "impeach",
+    "label": "탄핵심판",
+    "basis": "constitution",
+    "sources": [
+      {
+        "id": "src_constitution",
+        "loc": "제111조 제1항 제2호"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "chk_na_inspection",
+    "from": "national_assembly",
+    "to": "ministries_all",
+    "layer": "check",
+    "subtype": "inspect",
+    "label": "국정감사·국정조사",
+    "basis": "constitution",
+    "sources": [
+      {
+        "id": "src_constitution",
+        "loc": "제61조 제1항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "chk_dismissal_recommend",
+    "from": "national_assembly",
+    "to": "pm",
+    "layer": "check",
+    "subtype": "inspect",
+    "label": "국무총리·국무위원 해임건의",
+    "basis": "constitution",
+    "sources": [
+      {
+        "id": "src_constitution",
+        "loc": "제63조"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "chk_consent_pm",
+    "from": "national_assembly",
+    "to": "pm",
+    "layer": "check",
+    "subtype": "consent",
+    "label": "국무총리 임명동의",
+    "basis": "constitution",
+    "sources": [
+      {
+        "id": "src_constitution",
+        "loc": "제86조 제1항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "chk_consent_bai",
+    "from": "national_assembly",
+    "to": "bai",
+    "layer": "check",
+    "subtype": "consent",
+    "label": "감사원장 임명동의",
+    "basis": "constitution",
+    "sources": [
+      {
+        "id": "src_constitution",
+        "loc": "제98조 제2항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "chk_consent_sc",
+    "from": "national_assembly",
+    "to": "supreme_court",
+    "layer": "check",
+    "subtype": "consent",
+    "label": "대법원장·대법관 임명동의",
+    "basis": "constitution",
+    "sources": [
+      {
+        "id": "src_constitution",
+        "loc": "제104조 제1항·제2항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "chk_consent_cc",
+    "from": "national_assembly",
+    "to": "constitutional_court",
+    "layer": "check",
+    "subtype": "consent",
+    "label": "헌법재판소장 임명동의, 재판관 3인 선출",
+    "basis": "constitution",
+    "sources": [
+      {
+        "id": "src_constitution",
+        "loc": "제111조 제3항·제4항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "chk_appoint_sc",
+    "from": "president",
+    "to": "supreme_court",
+    "layer": "check",
+    "subtype": "appoint",
+    "label": "대법원장·대법관 임명",
+    "basis": "constitution",
+    "sources": [
+      {
+        "id": "src_constitution",
+        "loc": "제104조 제1항·제2항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "chk_appoint_cc",
+    "from": "president",
+    "to": "constitutional_court",
+    "layer": "check",
+    "subtype": "appoint",
+    "label": "헌법재판관 9인 임명 (3인은 국회 선출, 3인은 대법원장 지명)",
+    "basis": "constitution",
+    "sources": [
+      {
+        "id": "src_constitution",
+        "loc": "제111조 제2항·제3항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "chk_nominate_cc",
+    "from": "supreme_court",
+    "to": "constitutional_court",
+    "layer": "check",
+    "subtype": "appoint",
+    "label": "헌법재판관 3인 지명",
+    "basis": "constitution",
+    "sources": [
+      {
+        "id": "src_constitution",
+        "loc": "제111조 제3항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "chk_nec_president",
+    "from": "president",
+    "to": "nec",
+    "layer": "check",
+    "subtype": "appoint",
+    "label": "중앙선관위 위원 3인 임명",
+    "basis": "constitution",
+    "sources": [
+      {
+        "id": "src_constitution",
+        "loc": "제114조 제2항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "chk_nec_na",
+    "from": "national_assembly",
+    "to": "nec",
+    "layer": "check",
+    "subtype": "appoint",
+    "label": "중앙선관위 위원 3인 선출",
+    "basis": "constitution",
+    "sources": [
+      {
+        "id": "src_constitution",
+        "loc": "제114조 제2항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "chk_nec_sc",
+    "from": "supreme_court",
+    "to": "nec",
+    "layer": "check",
+    "subtype": "appoint",
+    "label": "중앙선관위 위원 3인 지명",
+    "basis": "constitution",
+    "sources": [
+      {
+        "id": "src_constitution",
+        "loc": "제114조 제2항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "chk_veto",
+    "from": "president",
+    "to": "national_assembly",
+    "layer": "check",
+    "subtype": "veto",
+    "label": "법률안 재의요구 (거부권)",
+    "basis": "constitution",
+    "sources": [
+      {
+        "id": "src_constitution",
+        "loc": "제53조 제2항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "chk_bai_audit",
+    "from": "bai",
+    "to": "ministries_all",
+    "layer": "check",
+    "subtype": "audit",
+    "label": "회계검사·직무감찰",
+    "basis": "constitution",
+    "sources": [
+      {
+        "id": "src_constitution",
+        "loc": "제97조"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "chk_bai_report",
+    "from": "bai",
+    "to": "national_assembly",
+    "layer": "check",
+    "subtype": "audit",
+    "label": "결산 검사 결과 보고 (대통령과 차년도 국회)",
+    "basis": "constitution",
+    "sources": [
+      {
+        "id": "src_constitution",
+        "loc": "제99조"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "chk_judicial_review",
+    "from": "supreme_court",
+    "to": "ministries_all",
+    "layer": "check",
+    "subtype": "review",
+    "label": "명령·규칙·처분의 위헌·위법 최종 심사",
+    "basis": "constitution",
+    "sources": [
+      {
+        "id": "src_constitution",
+        "loc": "제107조 제2항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "chk_constitutional_review",
+    "from": "constitutional_court",
+    "to": "national_assembly",
+    "layer": "check",
+    "subtype": "review",
+    "label": "법률의 위헌 여부 심판 (법원 제청)",
+    "basis": "constitution",
+    "sources": [
+      {
+        "id": "src_constitution",
+        "loc": "제111조 제1항 제1호"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_bok_surplus",
+    "from": "bok",
+    "to": "national_treasury",
+    "layer": "money",
+    "subtype": "surplus",
+    "label": "한국은행 이익금 납부 (결산 순이익 처분 후 나머지)",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_bok_act",
+        "loc": "제99조 제1~3항 (순이익의 30% 적립, 정부 승인 적립금 후 나머지는 정부 세입으로 납부)"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_treasury_bok_custody",
+    "from": "national_treasury",
+    "to": "bok",
+    "layer": "money",
+    "subtype": "deposit",
+    "label": "국고금 예치·출납 (한국은행이 국고금 예수기관)",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_bok_act",
+        "loc": "제71조 (국고금 예수기관)"
+      },
+      {
+        "id": "src_treasury_funds_act",
+        "loc": "제12조 (수납: 한국은행·금고은행), 제36조 (한국은행의 국고금 출납)"
+      },
+      {
+        "id": "src_treasury_funds_act",
+        "loc": "제30조 제4·5항 (재정경제부장관이 월별 세부자금계획을 한국은행에 통지)"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_bok_gov_credit",
+    "from": "bok",
+    "to": "national_treasury",
+    "layer": "money",
+    "subtype": "credit",
+    "label": "한국은행 대정부 여신 (일시차입·당좌대출·국채 직접 인수)",
+    "rate": "이율·조건은 금융통화위원회가 정함",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_bok_act",
+        "loc": "제75조 제1~3항 (여신과 직접 인수 국채 총액은 국회가 의결한 기채 한도 이내)"
+      },
+      {
+        "id": "src_treasury_funds_act",
+        "loc": "제32조 제1항 (재정증권 발행·한국은행 일시차입), 제32조 제6항 (일시차입은 지체 없이 상환)"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_bond_issue",
+    "from": "gov_bond_market",
+    "to": "national_treasury",
+    "layer": "money",
+    "subtype": "bond",
+    "label": "국채 발행대금 (국회 의결 → 재정경제부장관 발행 → 공개시장)",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_national_bond_act",
+        "loc": "제5조 제1·2항 (국회 의결을 받아 재정경제부장관이 발행, 공개시장 발행 원칙)"
+      },
+      {
+        "id": "src_national_bond_act",
+        "loc": "제15조 제1·2항 (한국은행이 발행 사무 처리, 발행 대금 출납은 국고금 관리법 준용)"
+      }
+    ],
+    "amounts": [
+      {
+        "year": 2025,
+        "value": 2262000,
+        "unit": "억원",
+        "source": "src_news_bond_issue_2025"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_bond_repay",
+    "from": "national_treasury",
+    "to": "gov_bond_market",
+    "layer": "money",
+    "subtype": "bond",
+    "label": "국채 원금 상환·이자 지급",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_national_bond_act",
+        "loc": "제11조 (발행 때 정한 대로 원금 상환·이자 지급)"
+      },
+      {
+        "id": "src_national_bond_act",
+        "loc": "제15조 제1항 (한국은행이 상환 사무 처리)"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_bok_openmarket",
+    "from": "bok",
+    "to": "gov_bond_market",
+    "layer": "money",
+    "subtype": "openmarket",
+    "label": "공개시장 조작 (국채 매입으로 돈 풀기, 매각으로 돈 거두기)",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_bok_act",
+        "loc": "제68조 제1항 (통화신용정책 수행을 위한 국채 등의 공개시장 매매·대차)"
+      },
+      {
+        "id": "src_bok_act",
+        "loc": "제28조 제6호 (공개시장 국채 매매 기본사항은 금융통화위원회 의결)"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_banks_reserve",
+    "from": "banks_all",
+    "to": "bok",
+    "layer": "money",
+    "subtype": "reserve",
+    "label": "지급준비금 예치 (예금채무에 지급준비율 적용)",
+    "rate": "지급준비율은 금융통화위원회가 정함 (제28조 제2호, 제56조)",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_bok_act",
+        "loc": "제55조 제1·2항 (금융기관은 예금채무 등에 지급준비율을 적용한 금액 이상을 지급준비금으로 보유, 이자 지급 가능)"
+      },
+      {
+        "id": "src_bok_act",
+        "loc": "제11조 (금융기관 = 은행법상 은행과 은행지주회사)"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_bok_banks_lend",
+    "from": "bok",
+    "to": "banks_all",
+    "layer": "money",
+    "subtype": "credit",
+    "label": "한국은행 여신 (어음 재할인, 국채 등 담보 대출)",
+    "rate": "기준·이자율은 금융통화위원회가 정함 (제28조 제3호)",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_bok_act",
+        "loc": "제64조 제1항 (금융기관에 대한 재할인·할인·매매, 1년 이내 담보대출)"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_households_deposit",
+    "from": "households_firms",
+    "to": "banks_all",
+    "layer": "money",
+    "subtype": "deposit",
+    "label": "예금 (은행업 = 불특정 다수에게서 예금을 받음)",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_banking_act",
+        "loc": "제2조 제1항 제1호"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_banks_loan",
+    "from": "banks_all",
+    "to": "households_firms",
+    "layer": "money",
+    "subtype": "loan",
+    "label": "대출 (예금·채권으로 조달한 자금을 대출)",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_banking_act",
+        "loc": "제2조 제1항 제1호"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_households_invest",
+    "from": "households_firms",
+    "to": "securities_all",
+    "layer": "money",
+    "subtype": "invest",
+    "label": "투자자금 (증권 매매·중개 위탁, 증권 청약)",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_capital_markets_act",
+        "loc": "제6조 제2항·제3항 (타인의 계산 또는 자기의 계산으로 금융투자상품 매매·중개, 청약)"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_securities_raise",
+    "from": "securities_all",
+    "to": "households_firms",
+    "layer": "money",
+    "subtype": "raise",
+    "label": "증권 발행·인수로 기업 자금조달",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_capital_markets_act",
+        "loc": "제6조 제2항 (투자매매업: 증권의 발행·인수)"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_public_dividend",
+    "from": "public_institutions_all",
+    "to": "national_treasury",
+    "layer": "money",
+    "subtype": "dividend",
+    "label": "정부출자기관 배당 (2026년분 2조 7,951억원, 40개 기관)",
+    "amounts": [
+      {
+        "year": 2026,
+        "value": 27951,
+        "unit": "억원",
+        "source": "src_news_gov_dividend_2026"
+      }
+    ],
+    "basis": "practice",
+    "sources": [
+      {
+        "id": "src_news_gov_dividend_2026",
+        "loc": "산업은행 8,806억·기업은행 5,968억·수출입은행 4,762억·인천국제공항공사 3,194억·한국전력 1,802억"
+      }
+    ],
+    "status": "sourced",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "sup_fsc_banks",
+    "from": "fsc",
+    "to": "banks_all",
+    "layer": "supervise",
+    "subtype": "license",
+    "label": "은행업 인가",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_banking_act",
+        "loc": "제8조 제1항 (은행업을 경영하려는 자는 금융위원회의 인가)"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "sup_fsc_securities",
+    "from": "fsc",
+    "to": "securities_all",
+    "layer": "supervise",
+    "subtype": "license",
+    "label": "금융투자업 인가",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_capital_markets_act",
+        "loc": "제12조 제1항 (금융투자업은 금융위원회로부터 인가)"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "sup_fss_banks",
+    "from": "fss",
+    "to": "banks_all",
+    "layer": "supervise",
+    "subtype": "examine",
+    "label": "은행 검사·제재",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_fsc_act",
+        "loc": "제37조 제1·2호, 제38조 제1호 (은행법에 따른 인가를 받아 설립된 은행)"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "sup_fss_securities",
+    "from": "fss",
+    "to": "securities_all",
+    "layer": "supervise",
+    "subtype": "examine",
+    "label": "금융투자업자 검사·제재",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_fsc_act",
+        "loc": "제37조 제1·2호, 제38조 제2호 (금융투자업자)"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "sup_bok_fss",
+    "from": "bok",
+    "to": "fss",
+    "layer": "supervise",
+    "subtype": "inspect_request",
+    "label": "한국은행의 금융기관 검사·공동검사 요구",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_bok_act",
+        "loc": "제88조 제1·2항 (통화신용정책 수행에 필요하면 금융감독원에 검사 요구, 금융감독원은 이에 따라야 함)"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "sup_committee_soe",
+    "from": "public_inst_committee",
+    "to": "soe_all",
+    "layer": "supervise",
+    "subtype": "evaluate",
+    "label": "공기업 경영실적 평가",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_public_inst_act",
+        "loc": "제48조 제1항 (공공기관운영위원회가 공기업·준정부기관의 경영실적을 평가)"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "chk_appoint_bok",
+    "from": "president",
+    "to": "bok",
+    "layer": "check",
+    "subtype": "appoint",
+    "label": "한국은행 총재 임명 (국무회의 심의·국회 인사청문)",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_bok_act",
+        "loc": "제33조 제1항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "chk_appoint_mpc",
+    "from": "president",
+    "to": "mpc",
+    "layer": "check",
+    "subtype": "appoint",
+    "label": "금융통화위원 임명 (재정경제부장관 등 5곳 추천 포함)",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_bok_act",
+        "loc": "제13조 제1항·제3항 (위원 7명, 제3~7호 위원은 추천기관의 추천을 받아 대통령이 임명)"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "chk_recommend_mpc_mofe",
+    "from": "mofe",
+    "to": "mpc",
+    "layer": "check",
+    "subtype": "recommend",
+    "label": "금융통화위원 1명 추천 (재정경제부장관)",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_bok_act",
+        "loc": "제13조 제1항 제3호"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "chk_recommend_mpc_fsc",
+    "from": "fsc",
+    "to": "mpc",
+    "layer": "check",
+    "subtype": "recommend",
+    "label": "금융통화위원 1명 추천 (금융위원회 위원장)",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_bok_act",
+        "loc": "제13조 제1항 제5호"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "chk_appoint_kdb",
+    "from": "president",
+    "to": "kdb",
+    "layer": "check",
+    "subtype": "appoint",
+    "label": "산업은행 회장 임면 (금융위원회 위원장 제청)",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_kdb_act",
+        "loc": "제13조 제1항 (회장은 금융위원회 위원장의 제청으로 대통령이 임면)"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "sup_fsc_kdb",
+    "from": "fsc",
+    "to": "kdb",
+    "layer": "supervise",
+    "subtype": "approve",
+    "label": "이사·감사 임면, 정관·업무방법서·업무계획 승인",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_kdb_act",
+        "loc": "제13조 제2·3항 (이사는 회장 제청으로, 감사는 금융위원회가 임면), 제6조 제2항 (정관 변경 인가), 제21조 (업무방법서 승인), 제22조 제1항 (업무계획 승인 후 국회 소관 상임위원회 보고)"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "chk_appoint_ibk",
+    "from": "president",
+    "to": "ibk",
+    "layer": "check",
+    "subtype": "appoint",
+    "label": "기업은행 은행장 임면 (금융위원회 위원장 제청)",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_ibk_act",
+        "loc": "제26조 제1항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "chk_appoint_koreaexim",
+    "from": "president",
+    "to": "koreaexim",
+    "layer": "check",
+    "subtype": "appoint",
+    "label": "수출입은행 은행장 임면 (재정경제부장관 제청)",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_koreaexim_act",
+        "loc": "제11조 제1항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "sup_mofe_koreaexim",
+    "from": "mofe",
+    "to": "koreaexim",
+    "layer": "supervise",
+    "subtype": "approve",
+    "label": "전무이사·이사·감사 임면",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_koreaexim_act",
+        "loc": "제11조 제2·3항 (전무이사·이사는 은행장 제청으로, 감사는 재정경제부장관이 임면)"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_capital_kdb",
+    "from": "national_treasury",
+    "to": "kdb",
+    "layer": "money",
+    "subtype": "capital",
+    "label": "정부 출자 (자본금의 51% 이상)",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_kdb_act",
+        "loc": "제5조 제1항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_capital_koreaexim",
+    "from": "national_treasury",
+    "to": "koreaexim",
+    "layer": "money",
+    "subtype": "capital",
+    "label": "정부 출자 (자본금 25조원 중 일부, 시기·방법은 대통령령)",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_koreaexim_act",
+        "loc": "제4조"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_kdb_supply",
+    "from": "kdb",
+    "to": "households_firms",
+    "layer": "money",
+    "subtype": "loan",
+    "label": "산업·인프라·구조조정 자금 공급 (대출, 증권 인수·투자, 채무 보증)",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_kdb_act",
+        "loc": "제18조 제1항 (자금 공급 분야 1~8호), 제2항 (대출·어음 할인, 증권 인수·투자, 보증, 산업금융채권 발행 등 자금 조달)"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_ibk_supply",
+    "from": "ibk",
+    "to": "households_firms",
+    "layer": "money",
+    "subtype": "loan",
+    "label": "중소기업 신용 공급 (설립 목적)",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_ibk_act",
+        "loc": "제1조 (중소기업자에 대한 효율적인 신용제도 확립)"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_koreaexim_supply",
+    "from": "koreaexim",
+    "to": "households_firms",
+    "layer": "money",
+    "subtype": "loan",
+    "label": "수출입·해외투자·해외자원개발 금융 제공",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_koreaexim_act",
+        "loc": "제1조"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_dividend_kdb",
+    "from": "kdb",
+    "to": "national_treasury",
+    "layer": "money",
+    "subtype": "dividend",
+    "label": "산업은행 정부 배당 (2026년분 8,806억원)",
+    "amounts": [
+      {
+        "year": 2026,
+        "value": 8806,
+        "unit": "억원",
+        "source": "src_news_gov_dividend_2026"
+      }
+    ],
+    "basis": "practice",
+    "sources": [
+      {
+        "id": "src_news_gov_dividend_2026",
+        "loc": "산업은행 8,806억원 (2,949억원은 옛 정책금융 펀드 모펀드 자본 회수분 포함)"
+      }
+    ],
+    "status": "sourced",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_dividend_ibk",
+    "from": "ibk",
+    "to": "national_treasury",
+    "layer": "money",
+    "subtype": "dividend",
+    "label": "기업은행 정부 배당 (2026년분 5,968억원)",
+    "amounts": [
+      {
+        "year": 2026,
+        "value": 5968,
+        "unit": "억원",
+        "source": "src_news_gov_dividend_2026"
+      }
+    ],
+    "basis": "practice",
+    "sources": [
+      {
+        "id": "src_news_gov_dividend_2026",
+        "loc": "기업은행 5,968억원"
+      }
+    ],
+    "status": "sourced",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_dividend_koreaexim",
+    "from": "koreaexim",
+    "to": "national_treasury",
+    "layer": "money",
+    "subtype": "dividend",
+    "label": "수출입은행 정부 배당 (2026년분 4,762억원)",
+    "amounts": [
+      {
+        "year": 2026,
+        "value": 4762,
+        "unit": "억원",
+        "source": "src_news_gov_dividend_2026"
+      }
+    ],
+    "basis": "practice",
+    "sources": [
+      {
+        "id": "src_news_gov_dividend_2026",
+        "loc": "수출입은행 4,762억원"
+      }
+    ],
+    "status": "sourced",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_capital_soe",
+    "from": "national_treasury",
+    "to": "soe_all",
+    "layer": "money",
+    "subtype": "capital",
+    "label": "정부 출자 (현물출자는 국무회의 심의·대통령 승인)",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_state_property_act",
+        "loc": "제60조 (일반재산 현물출자 사유), 제61조 제3항 (총괄청 계획 → 국무회의 심의 → 대통령 승인)"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_corp_tax_soe",
+    "from": "soe_all",
+    "to": "tax_corporate",
+    "layer": "tax",
+    "subtype": "remit",
+    "label": "법인세 신고·납부 (공기업도 법인)",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_corporate_tax_act",
+        "loc": "제3조 제1항, 제60조 제1항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_corp_tax_banks",
+    "from": "banks_all",
+    "to": "tax_corporate",
+    "layer": "tax",
+    "subtype": "remit",
+    "label": "법인세 신고·납부",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_corporate_tax_act",
+        "loc": "제3조 제1항, 제60조 제1항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_corp_tax_securities",
+    "from": "securities_all",
+    "to": "tax_corporate",
+    "layer": "tax",
+    "subtype": "remit",
+    "label": "법인세 신고·납부",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_corporate_tax_act",
+        "loc": "제3조 제1항, 제60조 제1항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_corp_tax_firms",
+    "from": "households_firms",
+    "to": "tax_corporate",
+    "layer": "tax",
+    "subtype": "remit",
+    "label": "법인세 신고·납부 (기업)",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_corporate_tax_act",
+        "loc": "제3조 제1항, 제60조 제1항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_route_corp_tax_nts",
+    "from": "tax_corporate",
+    "to": "nts",
+    "layer": "tax",
+    "subtype": "route",
+    "label": "납세지 관할 세무서장에게 신고",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_corporate_tax_act",
+        "loc": "제60조 제1항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_premium_banks",
+    "from": "banks_all",
+    "to": "kdic",
+    "layer": "money",
+    "subtype": "pay",
+    "label": "예금보험료 납부 (예금 잔액 × 1천분의 5 이내 요율)",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_deposit_insurance_act",
+        "loc": "제2조 제1호 가목 (은행이 부보금융회사), 제30조 제1항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_premium_securities",
+    "from": "securities_all",
+    "to": "kdic",
+    "layer": "money",
+    "subtype": "pay",
+    "label": "예금보험료 납부",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_deposit_insurance_act",
+        "loc": "제2조 제1호 사목 (투자매매·중개업자가 부보금융회사), 제30조 제1항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_kdic_payout",
+    "from": "kdic",
+    "to": "households_firms",
+    "layer": "money",
+    "subtype": "pay",
+    "label": "부보금융회사가 지급 못 할 때 보험금 지급",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_deposit_insurance_act",
+        "loc": "제32조 제1항 (보험금은 예금 등 채권 합계에서 채무를 뺀 금액)"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_msb_buy",
+    "from": "banks_all",
+    "to": "bok",
+    "layer": "money",
+    "subtype": "bond",
+    "label": "통화안정증권 매입 (한은이 공개시장에서 발행, 시중 자금 흡수)",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_bok_act",
+        "loc": "제69조 제1항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_msb_redeem",
+    "from": "bok",
+    "to": "banks_all",
+    "layer": "money",
+    "subtype": "bond",
+    "label": "통화안정증권 환매·상환",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_bok_act",
+        "loc": "제69조 제2항 (환매, 금융통화위원회가 필요하다고 인정할 때 추첨상환)"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_pd_bond_bid",
+    "from": "pd_all",
+    "to": "gov_bond_market",
+    "layer": "money",
+    "subtype": "bond",
+    "label": "국고채 입찰 참여·인수",
+    "basis": "practice",
+    "sources": [
+      {
+        "id": "src_news_pd_cartel_2026",
+        "loc": "국고채 입찰 150건에 응찰 (2020-01~2023-06)"
+      }
+    ],
+    "status": "sourced",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "sup_ftc_pd_cartel",
+    "from": "ftc",
+    "to": "pd_all",
+    "layer": "supervise",
+    "subtype": "examine",
+    "label": "입찰 담합 제재 (2026-11 시정명령·과징금, 일부 고발)",
+    "basis": "law",
+    "amounts": [
+      {
+        "year": 2026,
+        "value": 16265.75,
+        "unit": "억원",
+        "source": "src_news_pd_cartel_2026"
+      }
+    ],
+    "sources": [
+      {
+        "id": "src_news_pd_cartel_2026",
+        "loc": "과징금 합계 1조 6,265억 7,500만원"
+      }
+    ],
+    "status": "sourced",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_local_shared_tax_metro",
+    "from": "mois",
+    "to": "local_metro_all",
+    "layer": "money",
+    "subtype": "transfer",
+    "label": "지방교부세 (보통·특별·부동산·소방안전)",
+    "purpose": "지방 재량(목적 미상)",
+    "rate": "보통·특별: 내국세(일부 제외)의 1만분의 1,924 (+정산액), 보통 97%·특별 3%. 부동산교부세: 종합부동산세 전액. 소방안전교부세: 담배 개별소비세의 45%",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_local_shared_tax_act",
+        "loc": "제4조 제1항·제2항"
+      },
+      {
+        "id": "src_local_shared_tax_act",
+        "loc": "제6조 (보통교부세: 행정안전부장관이 결정·통지)"
+      },
+      {
+        "id": "src_local_shared_tax_act",
+        "loc": "제9조 (특별교부세)"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_local_shared_tax_basic",
+    "from": "mois",
+    "to": "local_basic_all",
+    "layer": "money",
+    "subtype": "transfer",
+    "label": "지방교부세 (시·군)",
+    "purpose": "지방 재량(목적 미상)",
+    "rate": "보통교부세는 기준재정수입액이 수요액에 못 미치는 단체에 미달액 기초로 교부",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_local_shared_tax_act",
+        "loc": "제6조 제1항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_adjust_grant",
+    "from": "local_metro_all",
+    "to": "local_basic_all",
+    "layer": "money",
+    "subtype": "transfer",
+    "label": "조정교부금 (시·군, 자치구)",
+    "purpose": "지방 재량(목적 미상)",
+    "rate": "시·군: 시·군에서 징수한 광역세 등의 27% (인구 50만 이상 시 등은 47%). 자치구: 보통세 수입의 일정액 (대통령령·조례)",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_local_finance_act",
+        "loc": "제29조 제1항"
+      },
+      {
+        "id": "src_local_finance_act",
+        "loc": "제29조의2 제1항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_national_subsidy",
+    "from": "ministries_all",
+    "to": "local_metro_all",
+    "layer": "money",
+    "subtype": "transfer",
+    "label": "국고보조금 (보조사업별)",
+    "purpose": "사업별 지정",
+    "rate": "사업별 기준보조율 (보조금법 시행령 별표) ± 차등보조율",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_subsidy_act",
+        "loc": "제9조 (대상·기준보조율은 대통령령, 금액은 매년 예산)"
+      },
+      {
+        "id": "src_subsidy_act",
+        "loc": "제10조 제1항 (차등보조율: 기획예산처장관)"
+      },
+      {
+        "id": "src_subsidy_act",
+        "loc": "제17조 (교부 결정: 중앙관서의 장)"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "sup_designate_public",
+    "from": "public_inst_committee",
+    "to": "public_institutions_all",
+    "layer": "supervise",
+    "subtype": "designate",
+    "label": "공공기관 지정·구분",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_public_inst_act",
+        "loc": "제4조 제1항, 제5조"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_basic_pension_subsidy",
+    "from": "mohw",
+    "to": "local_basic_all",
+    "layer": "money",
+    "subtype": "transfer",
+    "label": "기초연금 국고보조",
+    "purpose": "보건·복지·고용",
+    "rate": "지급 비용의 40~90% (노인인구 비율·재정 여건에 따라 대통령령)",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_basic_pension_act",
+        "loc": "제25조 제1항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_basic_pension_metro_share",
+    "from": "local_metro_all",
+    "to": "local_basic_all",
+    "layer": "money",
+    "subtype": "transfer",
+    "label": "기초연금 지방 분담 (시·도 몫)",
+    "purpose": "보건·복지·고용",
+    "rate": "국가 부담 외 나머지를 시·도와 시·군·구가 조례로 분담 (보건복지부장관과 협의)",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_basic_pension_act",
+        "loc": "제25조 제2항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_basic_pension_pay",
+    "from": "local_basic_all",
+    "to": "basic_pension_recipients",
+    "layer": "money",
+    "subtype": "transfer",
+    "label": "기초연금 지급",
+    "purpose": "보건·복지·고용",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_basic_pension_act",
+        "loc": "제25조"
+      }
+    ],
+    "status": "sourced",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_pay_internal_tax",
+    "from": "taxpayers",
+    "to": "tax_internal",
+    "layer": "tax",
+    "subtype": "pay",
+    "label": "내국세 납부",
+    "basis": "constitution",
+    "sources": [
+      {
+        "id": "src_constitution",
+        "loc": "제38조"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_route_internal_tax_nts",
+    "from": "tax_internal",
+    "to": "nts",
+    "layer": "tax",
+    "subtype": "route",
+    "label": "부과·징수",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_gov_org_act",
+        "loc": "제30조 제3항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_route_nts_treasury",
+    "from": "nts",
+    "to": "national_treasury",
+    "layer": "tax",
+    "subtype": "route",
+    "label": "국고 세입",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_gov_org_act",
+        "loc": "제30조 제1항, 제3항"
+      }
+    ],
+    "status": "sourced"
+  },
+  {
+    "id": "rel_allocate_moe",
+    "from": "mopb",
+    "to": "moe",
+    "layer": "money",
+    "subtype": "allocate",
+    "label": "예산 배정 (분기별)",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_national_finance_act",
+        "loc": "제42조, 제43조"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_grant_edu",
+    "from": "moe",
+    "to": "edu_special_account",
+    "layer": "money",
+    "subtype": "transfer",
+    "label": "지방교육재정교부금",
+    "purpose": "교육",
+    "rate": "내국세(일부 제외) 총액의 1만분의 2,079 + 교육세 세입 일부. 보통교부금 97%, 특별교부금 3% (교육세 몫은 전액 보통)",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_local_edu_grant_act",
+        "loc": "제3조 (재원·비율), 제5조 제1항·제2항 (교육부장관이 보통교부금을 총액으로 교부하고 교육감에게 통지)"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_route_local_edu_tax",
+    "from": "tax_local_education",
+    "to": "metro_general_account",
+    "layer": "tax",
+    "subtype": "route",
+    "label": "시·도 세입",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_local_edu_grant_act",
+        "loc": "제11조 제2항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_route_tobacco_tax",
+    "from": "tax_tobacco_consumption",
+    "to": "metro_general_account",
+    "layer": "tax",
+    "subtype": "route",
+    "label": "시·도 세입",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_local_edu_grant_act",
+        "loc": "제11조 제2항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_route_metro_tax",
+    "from": "tax_metro_general",
+    "to": "metro_general_account",
+    "layer": "tax",
+    "subtype": "route",
+    "label": "시·도 세입",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_local_edu_grant_act",
+        "loc": "제11조 제2항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_metro_transfer_edu",
+    "from": "metro_general_account",
+    "to": "edu_special_account",
+    "layer": "money",
+    "subtype": "transfer",
+    "label": "법정전입금",
+    "purpose": "교육",
+    "rate": "지방교육세 전액 + 담배소비세 45%(도 제외) + 시·도세 총액의 10%(서울)·5%(광역시·경기)·3.6%(그 밖의 도·특별자치도)",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_local_edu_grant_act",
+        "loc": "제11조 제2항, 제4항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_school_transfer",
+    "from": "edu_special_account",
+    "to": "school_account",
+    "layer": "money",
+    "subtype": "transfer",
+    "label": "학교운영비 전입금",
+    "purpose": "교육",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_elem_sec_edu_act",
+        "loc": "제30조의2 제2항 제1호"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_review_school_budget",
+    "from": "school_steering_committees",
+    "to": "school_account",
+    "layer": "check",
+    "subtype": "review",
+    "label": "예산안 심의",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_elem_sec_edu_act",
+        "loc": "제30조의3 제3항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_pay_vat",
+    "from": "taxpayers",
+    "to": "tax_vat",
+    "layer": "tax",
+    "subtype": "pay",
+    "label": "부가가치세 + 지방소비세 합산 신고·납부",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_local_tax_act",
+        "loc": "제70조 제1항·제2항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_route_vat_nts",
+    "from": "tax_vat",
+    "to": "nts",
+    "layer": "tax",
+    "subtype": "route",
+    "label": "세무서가 부가세·지방소비세 함께 징수",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_gov_org_act",
+        "loc": "제30조 제3항"
+      },
+      {
+        "id": "src_local_tax_act",
+        "loc": "제68조 (세무서장·세관장이 지방소비세 특별징수의무자)"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_split_local_consumption",
+    "from": "tax_vat",
+    "to": "tax_local_consumption",
+    "layer": "tax",
+    "subtype": "route",
+    "label": "지방소비세 몫 분리",
+    "rate": "부가가치세 과세표준의 1천분의 253 (25.3%)",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_local_tax_act",
+        "loc": "제69조 제2항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_route_local_consumption",
+    "from": "tax_local_consumption",
+    "to": "local_metro_all",
+    "layer": "tax",
+    "subtype": "route",
+    "label": "지방소비세 납입 (다음 달 20일까지, 납입관리자 경유)",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_local_tax_act",
+        "loc": "제71조 제1항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_route_cpt_nts",
+    "from": "tax_comprehensive_property",
+    "to": "nts",
+    "layer": "tax",
+    "subtype": "route",
+    "label": "부과·징수",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_gov_org_act",
+        "loc": "제30조 제3항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_cpt_to_local_shared",
+    "from": "tax_comprehensive_property",
+    "to": "mois",
+    "layer": "tax",
+    "subtype": "route",
+    "label": "부동산교부세 재원 (전액)",
+    "rate": "종합부동산세 총액 100%",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_local_shared_tax_act",
+        "loc": "제4조 제1항 제2호, 제2항 제4호"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_pay_customs",
+    "from": "taxpayers",
+    "to": "tax_customs",
+    "layer": "tax",
+    "subtype": "pay",
+    "label": "관세 납부",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_constitution",
+        "loc": "제38조"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_route_customs_kcs",
+    "from": "tax_customs",
+    "to": "kcs",
+    "layer": "tax",
+    "subtype": "route",
+    "label": "부과·징수",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_gov_org_act",
+        "loc": "제30조 제5항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_remit_income_tax",
+    "from": "taxpayers",
+    "to": "tax_income",
+    "layer": "tax",
+    "subtype": "remit",
+    "label": "원천징수 (지급하는 쪽이 떼어 냄)",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_income_tax_act",
+        "loc": "제127조 제1항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_route_income_tax_nts",
+    "from": "tax_income",
+    "to": "nts",
+    "layer": "tax",
+    "subtype": "route",
+    "label": "다음 달 10일까지 세무서·한국은행·체신관서에 납부",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_income_tax_act",
+        "loc": "제128조 제1항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_split_local_income",
+    "from": "tax_income",
+    "to": "tax_local_income",
+    "layer": "tax",
+    "subtype": "route",
+    "label": "지방소득세 동시 특별징수",
+    "rate": "원천징수 소득세의 100분의 10 (법인세분도 10%, 제103조의29)",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_local_tax_act",
+        "loc": "제103조의13 제1항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_route_local_income",
+    "from": "tax_local_income",
+    "to": "local_basic_all",
+    "layer": "tax",
+    "subtype": "route",
+    "label": "다음 달 10일까지 관할 지자체에 납부",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_local_tax_act",
+        "loc": "제103조의29 제3항"
+      }
+    ],
+    "status": "sourced",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "h_cabinet_council",
+    "from": "president",
+    "to": "cabinet_council",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "constitution"
+  },
+  {
+    "id": "h_national_security_council",
+    "from": "president",
+    "to": "national_security_council",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "constitution"
+  },
+  {
+    "id": "h_pm",
+    "from": "president",
+    "to": "pm",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "constitution"
+  },
+  {
+    "id": "h_bai",
+    "from": "president",
+    "to": "bai",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "constitution"
+  },
+  {
+    "id": "h_courts_all",
+    "from": "supreme_court",
+    "to": "courts_all",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "constitution"
+  },
+  {
+    "id": "h_presidential_secretariat",
+    "from": "president",
+    "to": "presidential_secretariat",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_national_security_office",
+    "from": "president",
+    "to": "national_security_office",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_presidential_security_service",
+    "from": "president",
+    "to": "presidential_security_service",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_nis",
+    "from": "president",
+    "to": "nis",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_kcc",
+    "from": "president",
+    "to": "kcc",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law",
+    "valid_from": "2025-10-01"
+  },
+  {
+    "id": "h_opm",
+    "from": "pm",
+    "to": "opm",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_pm_secretariat",
+    "from": "pm",
+    "to": "pm_secretariat",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_mopb",
+    "from": "pm",
+    "to": "mopb",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law",
+    "valid_from": "2026-01-02"
+  },
+  {
+    "id": "h_mpm",
+    "from": "pm",
+    "to": "mpm",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_moleg",
+    "from": "pm",
+    "to": "moleg",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_mfds",
+    "from": "pm",
+    "to": "mfds",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_nds",
+    "from": "pm",
+    "to": "nds",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law",
+    "valid_from": "2025-10-01"
+  },
+  {
+    "id": "h_moip",
+    "from": "pm",
+    "to": "moip",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law",
+    "valid_from": "2025-10-01"
+  },
+  {
+    "id": "h_ftc",
+    "from": "pm",
+    "to": "ftc",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_acrc",
+    "from": "pm",
+    "to": "acrc",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_fsc",
+    "from": "pm",
+    "to": "fsc",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_pipc",
+    "from": "pm",
+    "to": "pipc",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_nssc",
+    "from": "pm",
+    "to": "nssc",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_mofe",
+    "from": "president",
+    "to": "mofe",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law",
+    "valid_from": "2026-01-02"
+  },
+  {
+    "id": "h_msit",
+    "from": "president",
+    "to": "msit",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_moe",
+    "from": "president",
+    "to": "moe",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_mofa",
+    "from": "president",
+    "to": "mofa",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_mou",
+    "from": "president",
+    "to": "mou",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_moj",
+    "from": "president",
+    "to": "moj",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_mnd",
+    "from": "president",
+    "to": "mnd",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_mois",
+    "from": "president",
+    "to": "mois",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_mpva",
+    "from": "president",
+    "to": "mpva",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_mcst",
+    "from": "president",
+    "to": "mcst",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_mafra",
+    "from": "president",
+    "to": "mafra",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_moti",
+    "from": "president",
+    "to": "moti",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law",
+    "valid_from": "2025-10-01"
+  },
+  {
+    "id": "h_mohw",
+    "from": "president",
+    "to": "mohw",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_mcee",
+    "from": "president",
+    "to": "mcee",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law",
+    "valid_from": "2025-10-01"
+  },
+  {
+    "id": "h_moel",
+    "from": "president",
+    "to": "moel",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_mogef",
+    "from": "president",
+    "to": "mogef",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law",
+    "valid_from": "2025-10-01"
+  },
+  {
+    "id": "h_molit",
+    "from": "president",
+    "to": "molit",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_mof",
+    "from": "president",
+    "to": "mof",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_mss",
+    "from": "president",
+    "to": "mss",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_nts",
+    "from": "mofe",
+    "to": "nts",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_kcs",
+    "from": "mofe",
+    "to": "kcs",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_pps",
+    "from": "mofe",
+    "to": "pps",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_kasa",
+    "from": "msit",
+    "to": "kasa",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_oka",
+    "from": "mofa",
+    "to": "oka",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_pso",
+    "from": "moj",
+    "to": "pso",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law",
+    "valid_from": "2026-10-02"
+  },
+  {
+    "id": "h_mma",
+    "from": "mnd",
+    "to": "mma",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_dapa",
+    "from": "mnd",
+    "to": "dapa",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_knpa",
+    "from": "mois",
+    "to": "knpa",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_nfa",
+    "from": "mois",
+    "to": "nfa",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_scia",
+    "from": "mois",
+    "to": "scia",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law",
+    "valid_from": "2026-10-02"
+  },
+  {
+    "id": "h_kha",
+    "from": "mcst",
+    "to": "kha",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_rda",
+    "from": "mafra",
+    "to": "rda",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_kfs",
+    "from": "mafra",
+    "to": "kfs",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_kdca",
+    "from": "mohw",
+    "to": "kdca",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_kma",
+    "from": "mcee",
+    "to": "kma",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_macc",
+    "from": "molit",
+    "to": "macc",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_sda",
+    "from": "molit",
+    "to": "sda",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_kcg",
+    "from": "mof",
+    "to": "kcg",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_national_treasury",
+    "from": "mofe",
+    "to": "national_treasury",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_metro_general_account",
+    "from": "local_metro_all",
+    "to": "metro_general_account",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_edu_special_account",
+    "from": "education_offices_all",
+    "to": "edu_special_account",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_schools_all",
+    "from": "education_offices_all",
+    "to": "schools_all",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_school_account",
+    "from": "schools_all",
+    "to": "school_account",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_school_steering_committees",
+    "from": "schools_all",
+    "to": "school_steering_committees",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_mpc",
+    "from": "bok",
+    "to": "mpc",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_fss",
+    "from": "fsc",
+    "to": "fss",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_soe_all",
+    "from": "public_institutions_all",
+    "to": "soe_all",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_mosf",
+    "from": "president",
+    "to": "mosf",
+    "layer": "hierarchy",
+    "status": "outdated",
+    "basis": "law",
+    "valid_to": "2026-01-01"
+  },
+  {
+    "id": "h_kostat",
+    "from": "mosf",
+    "to": "kostat",
+    "layer": "hierarchy",
+    "status": "outdated",
+    "basis": "law",
+    "valid_to": "2025-09-30"
+  },
+  {
+    "id": "h_kipo",
+    "from": "motie",
+    "to": "kipo",
+    "layer": "hierarchy",
+    "status": "outdated",
+    "basis": "law",
+    "valid_to": "2025-09-30"
+  },
+  {
+    "id": "h_motie",
+    "from": "president",
+    "to": "motie",
+    "layer": "hierarchy",
+    "status": "outdated",
+    "basis": "law",
+    "valid_to": "2025-09-30"
+  },
+  {
+    "id": "h_me",
+    "from": "president",
+    "to": "me",
+    "layer": "hierarchy",
+    "status": "outdated",
+    "basis": "law",
+    "valid_to": "2025-09-30"
+  },
+  {
+    "id": "h_mogef_old",
+    "from": "president",
+    "to": "mogef_old",
+    "layer": "hierarchy",
+    "status": "outdated",
+    "basis": "law",
+    "valid_to": "2025-09-30"
+  },
+  {
+    "id": "h_spo",
+    "from": "moj",
+    "to": "spo",
+    "layer": "hierarchy",
+    "status": "outdated",
+    "basis": "law",
+    "valid_to": "2026-10-01"
+  },
+  {
+    "id": "h_kcc_old",
+    "from": "president",
+    "to": "kcc_old",
+    "layer": "hierarchy",
+    "status": "outdated",
+    "basis": "law",
+    "valid_to": "2025-09-30"
+  },
+  {
+    "id": "h_na_secretariat",
+    "from": "national_assembly",
+    "to": "na_secretariat",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_na_library",
+    "from": "national_assembly",
+    "to": "na_library",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_nabo",
+    "from": "national_assembly",
+    "to": "nabo",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_nars",
+    "from": "national_assembly",
+    "to": "nars",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_court_admin",
+    "from": "supreme_court",
+    "to": "court_admin",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_local_basic_all",
+    "from": "local_metro_all",
+    "to": "local_basic_all",
+    "layer": "hierarchy",
+    "status": "sourced",
+    "basis": "law"
+  },
+  {
+    "id": "h_education_offices_all",
+    "from": "local_metro_all",
+    "to": "education_offices_all",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_public_inst_committee",
+    "from": "mofe",
+    "to": "public_inst_committee",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  }
+]
