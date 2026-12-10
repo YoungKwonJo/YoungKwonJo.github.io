@@ -1,0 +1,1192 @@
+[
+  {
+    "id": "apt_ftc",
+    "from": "president",
+    "to": "ftc",
+    "layer": "appoint",
+    "subtype": "appoint",
+    "label": "위원 5명 임명 (상원 인준, 임기 7년)",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_15usc41_govinfo",
+        "loc": "15 U.S.C. §41"
+      },
+      {
+        "id": "src_15usc41_lii",
+        "loc": "15 U.S.C. §41"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "apt_sec",
+    "from": "president",
+    "to": "sec",
+    "layer": "appoint",
+    "subtype": "appoint",
+    "label": "위원 5명 임명 (상원 인준, 임기 5년)",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_15usc78d_govinfo",
+        "loc": "15 U.S.C. §78d(a)"
+      },
+      {
+        "id": "src_15usc78d_lii",
+        "loc": "15 U.S.C. §78d(a)"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "apt_fcc",
+    "from": "president",
+    "to": "fcc",
+    "layer": "appoint",
+    "subtype": "appoint",
+    "label": "위원 5명 임명 (상원 인준, 임기 5년, 위원장 지명)",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_47usc154_govinfo",
+        "loc": "47 U.S.C. §154"
+      },
+      {
+        "id": "src_47usc154_lii",
+        "loc": "47 U.S.C. §154"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "apt_fdic",
+    "from": "president",
+    "to": "fdic",
+    "layer": "appoint",
+    "subtype": "appoint",
+    "label": "이사 3명 임명 (상원 인준)",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_12usc1812_govinfo",
+        "loc": "12 U.S.C. §1812(a)"
+      },
+      {
+        "id": "src_12usc1812_lii",
+        "loc": "12 U.S.C. §1812(a)"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "apt_irs",
+    "from": "president",
+    "to": "irs",
+    "layer": "appoint",
+    "subtype": "appoint",
+    "label": "청장 임명 (상원 인준, 임기 5년)",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_26usc7803_govinfo",
+        "loc": "26 U.S.C. §7803(a)"
+      },
+      {
+        "id": "src_26usc7803_lii",
+        "loc": "26 U.S.C. §7803(a)"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "apt_nlrb",
+    "from": "president",
+    "to": "nlrb",
+    "layer": "appoint",
+    "subtype": "appoint",
+    "label": "위원 5명 임명 (상원 인준, 임기 5년)",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_29usc153_govinfo",
+        "loc": "29 U.S.C. §153(a)"
+      },
+      {
+        "id": "src_29usc153_lii",
+        "loc": "29 U.S.C. §153"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "apt_ferc",
+    "from": "president",
+    "to": "ferc",
+    "layer": "appoint",
+    "subtype": "appoint",
+    "label": "위원 5명 임명 (상원 인준, 임기 5년)",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_42usc7171_govinfo",
+        "loc": "42 U.S.C. §7171(b)"
+      },
+      {
+        "id": "src_42usc7171_lii",
+        "loc": "42 U.S.C. §7171"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "apt_cfpb",
+    "from": "president",
+    "to": "cfpb",
+    "layer": "appoint",
+    "subtype": "appoint",
+    "label": "국장 임명 (상원 인준, 임기 5년)",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_12usc5491_govinfo",
+        "loc": "12 U.S.C. §5491"
+      },
+      {
+        "id": "src_12usc5491_lii",
+        "loc": "12 U.S.C. §5491"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_ca_gf",
+    "from": "ca_general_fund",
+    "to": "ca_k14",
+    "layer": "money",
+    "subtype": "transfer",
+    "label": "일반회계 → K-14 (Prop 98 보장분, 2026-27 주지사 예산안)",
+    "purpose": "교육·훈련",
+    "basis": "law",
+    "status": "sourced",
+    "sources": [
+      {
+        "id": "src_lao_prop98_2026",
+        "loc": "2026-27"
+      }
+    ],
+    "checked": "2026-12-10",
+    "amounts": [
+      {
+        "year": 2027,
+        "value": 89877,
+        "unit": "백만달러",
+        "source": "src_lao_prop98_2026"
+      }
+    ]
+  },
+  {
+    "id": "rel_ca_ptax",
+    "from": "property_tax",
+    "to": "ca_k14",
+    "layer": "tax",
+    "subtype": "route",
+    "label": "지방 재산세 → K-14 (Prop 98 보장분, 2026-27)",
+    "purpose": "교육·훈련",
+    "basis": "law",
+    "status": "sourced",
+    "sources": [
+      {
+        "id": "src_lao_prop98_2026",
+        "loc": "2026-27"
+      }
+    ],
+    "checked": "2026-12-10",
+    "amounts": [
+      {
+        "year": 2027,
+        "value": 35604,
+        "unit": "백만달러",
+        "source": "src_lao_prop98_2026"
+      }
+    ]
+  },
+  {
+    "id": "chk_ca_prop98",
+    "from": "ca_state",
+    "to": "ca_k14",
+    "layer": "money",
+    "subtype": "guarantee",
+    "label": "Proposition 98: 일반회계 수입의 약 36.8% 등 3가지 테스트 중 큰 금액을 최소 보장",
+    "purpose": "교육·훈련",
+    "rate": "최소 보장 = 3개 테스트 중 큰 값 (2/3 의결로 정지 가능)",
+    "basis": "constitution",
+    "status": "sourced",
+    "sources": [
+      {
+        "id": "src_cde_prop98",
+        "loc": "Prop 98"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "chk_impeach_house",
+    "from": "house",
+    "to": "president",
+    "layer": "check",
+    "subtype": "impeach",
+    "label": "탄핵소추 (대통령·부통령·문관)",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_us_constitution",
+        "loc": "Art. I §2 cl.5; Art. II §4"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "chk_impeach_senate",
+    "from": "senate",
+    "to": "president",
+    "layer": "check",
+    "subtype": "impeach",
+    "label": "탄핵심판 (출석 2/3 유죄, 대통령 재판은 대법원장 주재)",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_us_constitution",
+        "loc": "Art. I §3 cl.6-7"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "chk_senate_consent",
+    "from": "senate",
+    "to": "president",
+    "layer": "check",
+    "subtype": "consent",
+    "label": "대사·대법관 등 임명 인준, 조약 비준 (출석 2/3)",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_us_constitution",
+        "loc": "Art. II §2 cl.2"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "chk_veto",
+    "from": "president",
+    "to": "congress",
+    "layer": "check",
+    "subtype": "veto",
+    "label": "법안 거부권 (10일, 일요일 제외)",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_us_constitution",
+        "loc": "Art. I §7 cl.2"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "chk_override",
+    "from": "congress",
+    "to": "president",
+    "layer": "check",
+    "subtype": "override",
+    "label": "양원 각 2/3로 거부권 무효화",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_us_constitution",
+        "loc": "Art. I §7 cl.2"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "chk_court_establish",
+    "from": "congress",
+    "to": "lower_courts",
+    "layer": "supervise",
+    "subtype": "establish",
+    "label": "하급 법원 설치 권한",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_us_constitution",
+        "loc": "Art. III §1"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "chk_appoint_judges",
+    "from": "president",
+    "to": "supreme_court",
+    "layer": "appoint",
+    "subtype": "appoint",
+    "label": "대법관 지명 (상원 인준)",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_us_constitution",
+        "loc": "Art. II §2 cl.2"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "apt_fed_board",
+    "from": "president",
+    "to": "fed_board",
+    "layer": "appoint",
+    "subtype": "appoint",
+    "label": "이사 임명 (상원 인준, 임기 14년, 한 연방준비구에서 1명 이하)",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_fra_s10_frb",
+        "loc": "Federal Reserve Act §10"
+      },
+      {
+        "id": "src_12usc241_lii",
+        "loc": "12 U.S.C. §241"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "apt_cbo_director",
+    "from": "congress",
+    "to": "cbo",
+    "layer": "appoint",
+    "subtype": "appoint",
+    "label": "처장 임명 (하원의장·상원 임시의장 공동, 임기 4년)",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_2usc601_ohr",
+        "loc": "2 U.S.C. §601(a)"
+      },
+      {
+        "id": "src_2usc601_lii",
+        "loc": "2 U.S.C. §601(a)"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "sup_fomc_banks",
+    "from": "fomc",
+    "to": "reserve_banks",
+    "layer": "supervise",
+    "subtype": "direct",
+    "label": "공개시장 운영 지시: 준비은행은 위원회가 정한 대로만 운영",
+    "basis": "law",
+    "status": "sourced",
+    "sources": [
+      {
+        "id": "src_12usc263_lii",
+        "loc": "§263"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_fed_hold_treasuries",
+    "from": "reserve_banks",
+    "to": "treasury_securities",
+    "layer": "money",
+    "subtype": "invest",
+    "label": "연준의 국채 보유 (2026-12-02)",
+    "basis": "law",
+    "status": "sourced",
+    "sources": [
+      {
+        "id": "src_fed_h41_20261203",
+        "loc": "H.4.1"
+      }
+    ],
+    "checked": "2026-12-10",
+    "amounts": [
+      {
+        "year": 2026,
+        "value": 4596.9,
+        "unit": "십억달러",
+        "source": "src_fed_h41_20261203"
+      }
+    ]
+  },
+  {
+    "id": "rel_fed_remit",
+    "from": "reserve_banks",
+    "to": "treasury",
+    "layer": "money",
+    "subtype": "remit",
+    "label": "순이익 → 재무부 (배당·잉여금 한도 초과분)",
+    "rate": "준비은행 순이익에서 주주 배당과 잉여금(총 한도 68.25억 달러)을 뺀 나머지를 재무부 일반회계로 (§289). 현재는 납부 중단: 이연자산 -230.0십억달러(2026-12-02)를 먼저 메워야 재개",
+    "basis": "law",
+    "status": "sourced",
+    "sources": [
+      {
+        "id": "src_12usc289_lii",
+        "loc": "§289(a)(3)"
+      },
+      {
+        "id": "src_fed_h41_20261203",
+        "loc": "H.4.1"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_medicaid_grant",
+    "from": "hhs",
+    "to": "states_all",
+    "layer": "money",
+    "subtype": "transfer",
+    "label": "Medicaid 연방 분담금 → 주 (FMAP 매칭)",
+    "purpose": "사회보장·메디케어·건강",
+    "rate": "주 지출의 일정 비율을 연방이 지급: FMAP = 100% − 주 비율(1인당 소득 제곱 비례, 45% 기준). 하한 50%, 상한 83% (§1396d(b))",
+    "basis": "law",
+    "status": "sourced",
+    "sources": [
+      {
+        "id": "src_42usc1396b_lii",
+        "loc": "§1396b(a)(1)"
+      },
+      {
+        "id": "src_42usc1396d_lii",
+        "loc": "§1396d(b)"
+      },
+      {
+        "id": "src_crs_r40638_grants",
+        "loc": "FY2023"
+      }
+    ],
+    "amounts": [
+      {
+        "year": 2023,
+        "value": 615.8,
+        "unit": "십억달러",
+        "source": "src_crs_r40638_grants"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_tax_individual",
+    "from": "taxpayers",
+    "to": "individual_income_tax",
+    "layer": "tax",
+    "subtype": "pay",
+    "label": "개인소득세 납부",
+    "rate": "과세소득에 누진세율 (§1)",
+    "basis": "law",
+    "status": "sourced",
+    "sources": [
+      {
+        "id": "src_26usc1_lii",
+        "loc": "§1"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_tax_payroll",
+    "from": "taxpayers",
+    "to": "payroll_tax",
+    "layer": "tax",
+    "subtype": "pay",
+    "label": "급여세 납부 (근로자 몫)",
+    "rate": "6.2% + 1.45% (+0.9%) (§3101)",
+    "basis": "law",
+    "status": "sourced",
+    "sources": [
+      {
+        "id": "src_26usc3101_lii",
+        "loc": "§3101"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_tax_corporate",
+    "from": "taxpayers",
+    "to": "corporate_income_tax",
+    "layer": "tax",
+    "subtype": "pay",
+    "label": "법인소득세 납부",
+    "rate": "21% (§11(b))",
+    "basis": "law",
+    "status": "sourced",
+    "sources": [
+      {
+        "id": "src_26usc11_lii",
+        "loc": "§11(b)"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_tax_customs",
+    "from": "taxpayers",
+    "to": "customs_duties",
+    "layer": "tax",
+    "subtype": "pay",
+    "label": "관세 납부 (수입품)",
+    "basis": "law",
+    "status": "sourced",
+    "sources": [
+      {
+        "id": "src_cbo_mbr_fy2025",
+        "loc": "Table 2"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_irs_individual",
+    "from": "individual_income_tax",
+    "to": "irs",
+    "layer": "tax",
+    "subtype": "route",
+    "label": "개인소득세 → 국세청 징수",
+    "basis": "law",
+    "status": "sourced",
+    "sources": [
+      {
+        "id": "src_26usc7801_lii",
+        "loc": "§7801(a)(1)"
+      },
+      {
+        "id": "src_cbo_mbr_fy2025",
+        "loc": "Table 2"
+      }
+    ],
+    "checked": "2026-12-10",
+    "amounts": [
+      {
+        "year": 2025,
+        "value": 2656,
+        "unit": "십억달러",
+        "source": "src_cbo_mbr_fy2025"
+      }
+    ]
+  },
+  {
+    "id": "rel_irs_payroll",
+    "from": "payroll_tax",
+    "to": "irs",
+    "layer": "tax",
+    "subtype": "route",
+    "label": "급여세 → 국세청 징수",
+    "basis": "law",
+    "status": "sourced",
+    "sources": [
+      {
+        "id": "src_26usc7801_lii",
+        "loc": "§7801(a)(1)"
+      },
+      {
+        "id": "src_cbo_mbr_fy2025",
+        "loc": "Table 2"
+      }
+    ],
+    "checked": "2026-12-10",
+    "amounts": [
+      {
+        "year": 2025,
+        "value": 1748,
+        "unit": "십억달러",
+        "source": "src_cbo_mbr_fy2025"
+      }
+    ]
+  },
+  {
+    "id": "rel_irs_corporate",
+    "from": "corporate_income_tax",
+    "to": "irs",
+    "layer": "tax",
+    "subtype": "route",
+    "label": "법인소득세 → 국세청 징수",
+    "basis": "law",
+    "status": "sourced",
+    "sources": [
+      {
+        "id": "src_26usc7801_lii",
+        "loc": "§7801(a)(1)"
+      },
+      {
+        "id": "src_cbo_mbr_fy2025",
+        "loc": "Table 2"
+      }
+    ],
+    "checked": "2026-12-10",
+    "amounts": [
+      {
+        "year": 2025,
+        "value": 452,
+        "unit": "십억달러",
+        "source": "src_cbo_mbr_fy2025"
+      }
+    ]
+  },
+  {
+    "id": "rel_treasury_customs",
+    "from": "customs_duties",
+    "to": "treasury",
+    "layer": "tax",
+    "subtype": "route",
+    "label": "관세 → 재무부",
+    "basis": "law",
+    "status": "sourced",
+    "sources": [
+      {
+        "id": "src_cbo_mbr_fy2025",
+        "loc": "Table 2"
+      }
+    ],
+    "checked": "2026-12-10",
+    "amounts": [
+      {
+        "year": 2025,
+        "value": 195,
+        "unit": "십억달러",
+        "source": "src_cbo_mbr_fy2025"
+      }
+    ]
+  },
+  {
+    "id": "rel_appropriation",
+    "from": "congress",
+    "to": "president",
+    "layer": "money",
+    "subtype": "appropriate",
+    "label": "세출예산법 (Appropriations made by Law) — 국고 지출의 전제",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_us_constitution",
+        "loc": "Art. I §9 cl.7"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_edu_property_tax",
+    "from": "property_tax",
+    "to": "school_districts",
+    "layer": "tax",
+    "subtype": "route",
+    "label": "지방 재산세 → 학교구",
+    "purpose": "교육·훈련",
+    "rate": "공립학교 총수입의 약 36%",
+    "basis": "law",
+    "status": "sourced",
+    "sources": [
+      {
+        "id": "src_nces_coe_revenue"
+      }
+    ],
+    "checked": "2026-12-10",
+    "amounts": [
+      {
+        "year": 2021,
+        "value": 343,
+        "unit": "십억달러",
+        "source": "src_nces_coe_revenue"
+      }
+    ]
+  },
+  {
+    "id": "rel_edu_state_aid",
+    "from": "states_all",
+    "to": "school_districts",
+    "layer": "money",
+    "subtype": "transfer",
+    "label": "주 교육 보조 → 학교구",
+    "purpose": "교육·훈련",
+    "rate": "공립학교 총수입의 약 46% (주 세입 포함 전체 주 몫)",
+    "basis": "law",
+    "status": "sourced",
+    "sources": [
+      {
+        "id": "src_nces_coe_revenue"
+      }
+    ],
+    "checked": "2026-12-10",
+    "amounts": [
+      {
+        "year": 2021,
+        "value": 437,
+        "unit": "십억달러",
+        "source": "src_nces_coe_revenue"
+      }
+    ]
+  },
+  {
+    "id": "rel_edu_federal",
+    "from": "education",
+    "to": "school_districts",
+    "layer": "money",
+    "subtype": "transfer",
+    "label": "연방 교육 보조 (Title I 등) → 학교구",
+    "purpose": "교육·훈련",
+    "rate": "공립학교 총수입의 약 11% (팬데믹 구호 포함)",
+    "basis": "law",
+    "status": "sourced",
+    "sources": [
+      {
+        "id": "src_nces_coe_revenue"
+      },
+      {
+        "id": "src_20usc3411_lii",
+        "loc": "§3411"
+      },
+      {
+        "id": "src_20usc6301_lii",
+        "loc": "§6301"
+      }
+    ],
+    "checked": "2026-12-10",
+    "amounts": [
+      {
+        "year": 2021,
+        "value": 101,
+        "unit": "십억달러",
+        "source": "src_nces_coe_revenue"
+      }
+    ]
+  },
+  {
+    "id": "rel_ss_oasi_tax",
+    "from": "payroll_tax",
+    "to": "oasi_fund",
+    "layer": "money",
+    "subtype": "fund",
+    "label": "급여세 → OASI 신탁기금 (100% 배정)",
+    "purpose": "소득보장",
+    "rate": "급여세 등 관련 세금 수입과 같은 금액을 기금에 배정 (§401(a))",
+    "basis": "law",
+    "status": "sourced",
+    "sources": [
+      {
+        "id": "src_42usc401_lii",
+        "loc": "§401(a)"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_ss_di_tax",
+    "from": "payroll_tax",
+    "to": "di_fund",
+    "layer": "money",
+    "subtype": "fund",
+    "label": "급여세 → DI 신탁기금",
+    "purpose": "소득보장",
+    "basis": "law",
+    "status": "sourced",
+    "sources": [
+      {
+        "id": "src_42usc401_lii",
+        "loc": "§401(b)"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_ss_oasi_invest",
+    "from": "oasi_fund",
+    "to": "treasury_securities",
+    "layer": "money",
+    "subtype": "invest",
+    "label": "OASI 적립금 → 미국 국채 시장(투자) (적립금 2025말)",
+    "purpose": "소득보장",
+    "basis": "law",
+    "status": "sourced",
+    "sources": [
+      {
+        "id": "src_42usc401_lii",
+        "loc": "§401(d)"
+      },
+      {
+        "id": "src_ssa_tr2026_summary",
+        "loc": "Summary"
+      }
+    ],
+    "checked": "2026-12-10",
+    "amounts": [
+      {
+        "year": 2025,
+        "value": 2338.3,
+        "unit": "십억달러",
+        "source": "src_ssa_tr2026_summary"
+      }
+    ]
+  },
+  {
+    "id": "rel_ss_di_invest",
+    "from": "di_fund",
+    "to": "treasury_securities",
+    "layer": "money",
+    "subtype": "invest",
+    "label": "DI 적립금 → 미국 국채 시장(투자) (적립금 2025말)",
+    "purpose": "소득보장",
+    "basis": "law",
+    "status": "sourced",
+    "sources": [
+      {
+        "id": "src_42usc401_lii",
+        "loc": "§401(d)"
+      },
+      {
+        "id": "src_ssa_tr2026_summary",
+        "loc": "Summary"
+      }
+    ],
+    "checked": "2026-12-10",
+    "amounts": [
+      {
+        "year": 2025,
+        "value": 223.0,
+        "unit": "십억달러",
+        "source": "src_ssa_tr2026_summary"
+      }
+    ]
+  },
+  {
+    "id": "rel_ss_oasi_payout",
+    "from": "oasi_fund",
+    "to": "beneficiaries",
+    "layer": "money",
+    "subtype": "payout",
+    "label": "OASI 급여 등 지출 (2025 비용)",
+    "purpose": "소득보장",
+    "basis": "law",
+    "status": "sourced",
+    "sources": [
+      {
+        "id": "src_ssa_tr2026_summary",
+        "loc": "Summary"
+      }
+    ],
+    "checked": "2026-12-10",
+    "amounts": [
+      {
+        "year": 2025,
+        "value": 1448.8,
+        "unit": "십억달러",
+        "source": "src_ssa_tr2026_summary"
+      }
+    ]
+  },
+  {
+    "id": "rel_ss_di_payout",
+    "from": "di_fund",
+    "to": "beneficiaries",
+    "layer": "money",
+    "subtype": "payout",
+    "label": "DI 급여 등 지출 (2025 비용)",
+    "purpose": "소득보장",
+    "basis": "law",
+    "status": "sourced",
+    "sources": [
+      {
+        "id": "src_ssa_tr2026_summary",
+        "loc": "Summary"
+      }
+    ],
+    "checked": "2026-12-10",
+    "amounts": [
+      {
+        "year": 2025,
+        "value": 160.7,
+        "unit": "십억달러",
+        "source": "src_ssa_tr2026_summary"
+      }
+    ]
+  },
+  {
+    "id": "h_ca_state",
+    "from": "states_all",
+    "to": "ca_state",
+    "layer": "hierarchy",
+    "status": "sourced",
+    "basis": "constitution"
+  },
+  {
+    "id": "h_ca_general_fund",
+    "from": "ca_state",
+    "to": "ca_general_fund",
+    "layer": "hierarchy",
+    "status": "sourced",
+    "basis": "law"
+  },
+  {
+    "id": "h_ca_k14",
+    "from": "ca_state",
+    "to": "ca_k14",
+    "layer": "hierarchy",
+    "status": "sourced",
+    "basis": "constitution"
+  },
+  {
+    "id": "h_house",
+    "from": "congress",
+    "to": "house",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "constitution"
+  },
+  {
+    "id": "h_senate",
+    "from": "congress",
+    "to": "senate",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "constitution"
+  },
+  {
+    "id": "h_vice_president",
+    "from": "president",
+    "to": "vice_president",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "constitution"
+  },
+  {
+    "id": "h_state",
+    "from": "president",
+    "to": "state",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_treasury",
+    "from": "president",
+    "to": "treasury",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_defense",
+    "from": "president",
+    "to": "defense",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_justice",
+    "from": "president",
+    "to": "justice",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_interior",
+    "from": "president",
+    "to": "interior",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_agriculture",
+    "from": "president",
+    "to": "agriculture",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_commerce",
+    "from": "president",
+    "to": "commerce",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_labor",
+    "from": "president",
+    "to": "labor",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_hhs",
+    "from": "president",
+    "to": "hhs",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_hud",
+    "from": "president",
+    "to": "hud",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_transportation",
+    "from": "president",
+    "to": "transportation",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_energy",
+    "from": "president",
+    "to": "energy",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_education",
+    "from": "president",
+    "to": "education",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_va",
+    "from": "president",
+    "to": "va",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_dhs",
+    "from": "president",
+    "to": "dhs",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_fomc",
+    "from": "fed",
+    "to": "fomc",
+    "layer": "hierarchy",
+    "status": "sourced",
+    "basis": "law"
+  },
+  {
+    "id": "h_reserve_banks",
+    "from": "fed",
+    "to": "reserve_banks",
+    "layer": "hierarchy",
+    "status": "sourced",
+    "basis": "law"
+  },
+  {
+    "id": "h_irs",
+    "from": "treasury",
+    "to": "irs",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_courts_of_appeals",
+    "from": "lower_courts",
+    "to": "courts_of_appeals",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_ferc",
+    "from": "energy",
+    "to": "ferc",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_cfpb",
+    "from": "fed",
+    "to": "cfpb",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_white_house_office",
+    "from": "president",
+    "to": "white_house_office",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_omb",
+    "from": "president",
+    "to": "omb",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_gao",
+    "from": "congress",
+    "to": "gao",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_cbo",
+    "from": "congress",
+    "to": "cbo",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_fed_board",
+    "from": "fed",
+    "to": "fed_board",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  }
+]

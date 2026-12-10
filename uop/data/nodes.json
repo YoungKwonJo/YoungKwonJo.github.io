@@ -1,0 +1,1061 @@
+[
+  {
+    "id": "ca_state",
+    "name": "캘리포니아주 정부 (State of California)",
+    "kind": "org",
+    "type": "주",
+    "branch": "local",
+    "parent": "states_all",
+    "role": "대표 주(M2-2). 주 헌법의 Proposition 98이 K-14 교육 최소 재원을 보장",
+    "basis": "constitution",
+    "status": "sourced",
+    "sources": [
+      {
+        "id": "src_cde_prop98",
+        "loc": "Prop 98"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "ca_general_fund",
+    "name": "캘리포니아 일반회계 (General Fund)",
+    "kind": "fund",
+    "type": "기금",
+    "branch": "local",
+    "parent": "ca_state",
+    "role": "주 일반 세입 회계. Prop 98 보장액 중 일반회계 부담분을 학교에 지급",
+    "basis": "law",
+    "status": "sourced",
+    "sources": [
+      {
+        "id": "src_lao_prop98_2026",
+        "loc": "Prop 98 guarantee table"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "ca_k14",
+    "name": "캘리포니아 K-14 교육기관 (학교구·지역대학구, 묶음)",
+    "kind": "group",
+    "type": "묶음",
+    "branch": "local",
+    "parent": "ca_state",
+    "role": "Prop 98 보장 대상: 유치원~고교(K-12)와 지역 전문대학(커뮤니티칼리지). K-12만의 금액은 분리 전",
+    "basis": "constitution",
+    "status": "sourced",
+    "sources": [
+      {
+        "id": "src_cde_prop98",
+        "loc": "Prop 98"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "congress",
+    "name": "연방의회 (Congress)",
+    "kind": "org",
+    "type": "국회",
+    "branch": "legislative",
+    "role": "입법권 (\"All legislative Powers herein granted shall be vested in a Congress\")",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_us_constitution",
+        "loc": "Art. I §1"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "house",
+    "name": "하원 (House of Representatives)",
+    "kind": "org",
+    "type": "국회기관",
+    "branch": "legislative",
+    "parent": "congress",
+    "role": "임기 2년, 국민이 선출. 탄핵소추권, 세입법안 선의권",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_us_constitution",
+        "loc": "Art. I §2; §7 cl.1"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "senate",
+    "name": "상원 (Senate)",
+    "kind": "org",
+    "type": "국회기관",
+    "branch": "legislative",
+    "parent": "congress",
+    "role": "주별 2명. 탄핵심판, 고위직 인준, 조약 비준(출석 2/3)",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_us_constitution",
+        "loc": "Art. I §3; Art. II §2"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "president",
+    "name": "대통령 (President)",
+    "kind": "org",
+    "type": "대통령",
+    "branch": "executive",
+    "head": "대통령",
+    "role": "행정권, 군 통수, 법 집행 책임, 법안 서명·거부",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_us_constitution",
+        "loc": "Art. II §1-3"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "vice_president",
+    "name": "부통령 (Vice President)",
+    "kind": "org",
+    "type": "직속기관",
+    "branch": "executive",
+    "parent": "president",
+    "role": "상원의장 (가부동수일 때만 투표), 대통령 유고 시 승계",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_us_constitution",
+        "loc": "Art. I §3; Art. II §1"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "supreme_court",
+    "name": "연방대법원 (Supreme Court)",
+    "kind": "org",
+    "type": "법원",
+    "branch": "judicial",
+    "role": "사법권. 법관은 \"during good Behaviour\" 재직. 구성은 대법원장 1 + 대법관 8 (28 U.S.C. §1)",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_us_constitution",
+        "loc": "Art. III §1"
+      },
+      {
+        "id": "src_28usc1_govinfo",
+        "loc": "28 U.S.C. §1"
+      },
+      {
+        "id": "src_28usc1_lii",
+        "loc": "28 U.S.C. §1"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "lower_courts",
+    "name": "하급 연방법원 (Inferior Courts)",
+    "kind": "org",
+    "type": "법원",
+    "branch": "judicial",
+    "role": "의회가 법률로 설치하는 하급 법원 (항소법원·지방법원 등 구체 목록은 M1에서 법률로 확인)",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_us_constitution",
+        "loc": "Art. III §1"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "state",
+    "name": "국무부 (Department of State)",
+    "kind": "org",
+    "type": "부",
+    "branch": "executive",
+    "parent": "president",
+    "role": "외교",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_5usc101_govinfo",
+        "loc": "5 U.S.C. §101"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "treasury",
+    "name": "재무부 (Department of the Treasury)",
+    "kind": "org",
+    "type": "부",
+    "branch": "executive",
+    "parent": "president",
+    "role": "연방 세법 집행 (26 U.S.C. §7801(a)(1))",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_5usc101_govinfo",
+        "loc": "5 U.S.C. §101"
+      },
+      {
+        "id": "src_26usc7801_lii",
+        "loc": "§7801(a)(1)"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "defense",
+    "name": "국방부 (Department of Defense)",
+    "kind": "org",
+    "type": "부",
+    "branch": "executive",
+    "parent": "president",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_5usc101_govinfo",
+        "loc": "5 U.S.C. §101"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "justice",
+    "name": "법무부 (Department of Justice)",
+    "kind": "org",
+    "type": "부",
+    "branch": "executive",
+    "parent": "president",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_5usc101_govinfo",
+        "loc": "5 U.S.C. §101"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "interior",
+    "name": "내무부 (Department of the Interior)",
+    "kind": "org",
+    "type": "부",
+    "branch": "executive",
+    "parent": "president",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_5usc101_govinfo",
+        "loc": "5 U.S.C. §101"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "agriculture",
+    "name": "농무부 (Department of Agriculture)",
+    "kind": "org",
+    "type": "부",
+    "branch": "executive",
+    "parent": "president",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_5usc101_govinfo",
+        "loc": "5 U.S.C. §101"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "commerce",
+    "name": "상무부 (Department of Commerce)",
+    "kind": "org",
+    "type": "부",
+    "branch": "executive",
+    "parent": "president",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_5usc101_govinfo",
+        "loc": "5 U.S.C. §101"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "labor",
+    "name": "노동부 (Department of Labor)",
+    "kind": "org",
+    "type": "부",
+    "branch": "executive",
+    "parent": "president",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_5usc101_govinfo",
+        "loc": "5 U.S.C. §101"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "hhs",
+    "name": "보건복지부 (Department of Health and Human Services)",
+    "kind": "org",
+    "type": "부",
+    "branch": "executive",
+    "parent": "president",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_5usc101_govinfo",
+        "loc": "5 U.S.C. §101"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "hud",
+    "name": "주택도시개발부 (Department of Housing and Urban Development)",
+    "kind": "org",
+    "type": "부",
+    "branch": "executive",
+    "parent": "president",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_5usc101_govinfo",
+        "loc": "5 U.S.C. §101"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "transportation",
+    "name": "교통부 (Department of Transportation)",
+    "kind": "org",
+    "type": "부",
+    "branch": "executive",
+    "parent": "president",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_5usc101_govinfo",
+        "loc": "5 U.S.C. §101"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "energy",
+    "name": "에너지부 (Department of Energy)",
+    "kind": "org",
+    "type": "부",
+    "branch": "executive",
+    "parent": "president",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_5usc101_govinfo",
+        "loc": "5 U.S.C. §101"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "education",
+    "name": "교육부 (Department of Education)",
+    "kind": "org",
+    "type": "부",
+    "branch": "executive",
+    "parent": "president",
+    "role": "1979년 법으로 설치 (20 U.S.C. §3411). 초·중등 연방 보조(ESEA Title I 등) 집행",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_5usc101_govinfo",
+        "loc": "5 U.S.C. §101"
+      },
+      {
+        "id": "src_20usc3411_lii",
+        "loc": "§3411"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "va",
+    "name": "보훈부 (Department of Veterans Affairs)",
+    "kind": "org",
+    "type": "부",
+    "branch": "executive",
+    "parent": "president",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_5usc101_govinfo",
+        "loc": "5 U.S.C. §101"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "dhs",
+    "name": "국토안보부 (Department of Homeland Security)",
+    "kind": "org",
+    "type": "부",
+    "branch": "executive",
+    "parent": "president",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_5usc101_govinfo",
+        "loc": "5 U.S.C. §101"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "fed",
+    "name": "연방준비제도 (Federal Reserve System)",
+    "kind": "org",
+    "type": "독립기관",
+    "branch": "independent",
+    "role": "중앙은행 체계: 이사회(Board of Governors) + 연방준비은행들 + 연방공개시장위원회",
+    "basis": "law",
+    "status": "sourced",
+    "sources": [
+      {
+        "id": "src_12usc241_lii",
+        "loc": "§241"
+      },
+      {
+        "id": "src_12usc263_lii",
+        "loc": "§263"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "fomc",
+    "name": "연방공개시장위원회 (FOMC)",
+    "kind": "org",
+    "type": "위원회",
+    "branch": "independent",
+    "parent": "fed",
+    "role": "이사 7명 + 연방준비은행 총재 5명(뉴욕은 상시, 나머지는 지역 그룹이 선출)으로 구성. 준비은행의 공개시장 운영은 이 위원회의 지시에 따라서만 가능",
+    "basis": "law",
+    "status": "sourced",
+    "sources": [
+      {
+        "id": "src_12usc263_lii",
+        "loc": "§263"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "reserve_banks",
+    "name": "연방준비은행 (Reserve Banks, 묶음)",
+    "kind": "group",
+    "type": "묶음",
+    "branch": "independent",
+    "parent": "fed",
+    "role": "지역 연방준비은행들. 공개시장 운영 실행, 국채 보유, 순이익 중 배당·잉여금 한도 초과분을 재무부로 이전",
+    "basis": "law",
+    "status": "sourced",
+    "sources": [
+      {
+        "id": "src_12usc263_lii",
+        "loc": "§263"
+      },
+      {
+        "id": "src_12usc289_lii",
+        "loc": "§289"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "treasury_securities",
+    "name": "미국 국채 (Treasury securities, 시장)",
+    "kind": "group",
+    "type": "묶음",
+    "branch": "public",
+    "role": "정부 차입의 증서. 연준·신탁기금·민간이 보유",
+    "basis": "law",
+    "status": "sourced",
+    "sources": [
+      {
+        "id": "src_fed_h41_20261203",
+        "loc": "H.4.1"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "irs",
+    "name": "국세청 (Internal Revenue Service)",
+    "kind": "org",
+    "type": "청",
+    "branch": "executive",
+    "parent": "treasury",
+    "role": "재무부 소속 청장(Commissioner)은 대통령이 상원 인준으로 임명, 임기 5년",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_26usc7803_govinfo",
+        "loc": "26 U.S.C. §7803(a)"
+      },
+      {
+        "id": "src_26usc7803_lii",
+        "loc": "26 U.S.C. §7803(a)"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "courts_of_appeals",
+    "name": "연방항소법원 13개 순회구 (Courts of Appeals)",
+    "kind": "org",
+    "type": "법원",
+    "branch": "judicial",
+    "parent": "lower_courts",
+    "role": "DC 순회구 + 제1~11순회구 + 연방순회구, 합 13개",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_28usc41_govinfo",
+        "loc": "28 U.S.C. §41"
+      },
+      {
+        "id": "src_28usc41_lii",
+        "loc": "28 U.S.C. §41"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "ftc",
+    "name": "연방거래위원회 (Federal Trade Commission)",
+    "kind": "org",
+    "type": "위원회",
+    "branch": "independent",
+    "role": "위원 5명, 대통령이 상원 인준으로 임명, 임기 7년, 같은 정당 3명 이하",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_15usc41_govinfo",
+        "loc": "15 U.S.C. §41"
+      },
+      {
+        "id": "src_15usc41_lii",
+        "loc": "15 U.S.C. §41"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "sec",
+    "name": "증권거래위원회 (Securities and Exchange Commission)",
+    "kind": "org",
+    "type": "위원회",
+    "branch": "independent",
+    "role": "위원 5명, 상원 인준, 임기 5년, 같은 정당 3명 이하",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_15usc78d_govinfo",
+        "loc": "15 U.S.C. §78d(a)"
+      },
+      {
+        "id": "src_15usc78d_lii",
+        "loc": "15 U.S.C. §78d(a)"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "fcc",
+    "name": "연방통신위원회 (Federal Communications Commission)",
+    "kind": "org",
+    "type": "위원회",
+    "branch": "independent",
+    "role": "위원 5명, 상원 인준, 임기 5년, 같은 정당 3명 이하",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_47usc154_govinfo",
+        "loc": "47 U.S.C. §154(a),(b),(c)"
+      },
+      {
+        "id": "src_47usc154_lii",
+        "loc": "47 U.S.C. §154"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "fdic",
+    "name": "연방예금보험공사 (FDIC)",
+    "kind": "org",
+    "type": "위원회",
+    "branch": "independent",
+    "role": "이사회 5명: 통화감독청장·CFPB 국장 + 대통령 임명 3명(상원 인준), 같은 정당 3명 이하",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_12usc1812_govinfo",
+        "loc": "12 U.S.C. §1812(a)"
+      },
+      {
+        "id": "src_12usc1812_lii",
+        "loc": "12 U.S.C. §1812(a)"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "nlrb",
+    "name": "전국노동관계위원회 (National Labor Relations Board)",
+    "kind": "org",
+    "type": "위원회",
+    "branch": "independent",
+    "role": "위원 5명(3명에서 확대), 대통령이 상원 인준으로 임명, 임기 5년(처음 추가된 2명은 5년·2년). 위원은 통지·청문 뒤 직무태만·비위 사유로만 해임 가능",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_29usc153_govinfo",
+        "loc": "29 U.S.C. §153(a)"
+      },
+      {
+        "id": "src_29usc153_lii",
+        "loc": "29 U.S.C. §153"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "ferc",
+    "name": "연방에너지규제위원회 (Federal Energy Regulatory Commission)",
+    "kind": "org",
+    "type": "위원회",
+    "branch": "independent",
+    "parent": "energy",
+    "role": "위원 5명, 상원 인준, 임기 5년, 같은 정당 3명 이하",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_42usc7171_govinfo",
+        "loc": "42 U.S.C. §7171(b)"
+      },
+      {
+        "id": "src_42usc7171_lii",
+        "loc": "42 U.S.C. §7171"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "cfpb",
+    "name": "소비자금융보호국 (Consumer Financial Protection Bureau)",
+    "kind": "org",
+    "type": "청",
+    "branch": "independent",
+    "parent": "fed",
+    "role": "연방준비제도 안의 독립 기관(bureau). 국장은 상원 인준, 임기 5년",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_12usc5491_govinfo",
+        "loc": "12 U.S.C. §5491"
+      },
+      {
+        "id": "src_12usc5491_lii",
+        "loc": "12 U.S.C. §5491"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "white_house_office",
+    "name": "백악관 사무실 (White House Office)",
+    "kind": "org",
+    "type": "직속기관",
+    "branch": "executive",
+    "parent": "president",
+    "role": "대통령이 백악관 사무실 직원을 임용하고 보수를 정함 (고위직 인원·보수 상한 있음)",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_3usc105_govinfo",
+        "loc": "3 U.S.C. §105(a)"
+      },
+      {
+        "id": "src_3usc105_lii",
+        "loc": "3 U.S.C. §105(a)"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "omb",
+    "name": "관리예산처 (Office of Management and Budget)",
+    "kind": "org",
+    "type": "직속기관",
+    "branch": "executive",
+    "parent": "president",
+    "role": "대통령실(Executive Office of the President) 안의 사무처. 대통령 예산안 작성은 별도 조문 확인 필요",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_31usc501_ohr",
+        "loc": "31 U.S.C. §501"
+      },
+      {
+        "id": "src_31usc501_lii",
+        "loc": "31 U.S.C. §501"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "gao",
+    "name": "회계감사원 (Government Accountability Office)",
+    "kind": "org",
+    "type": "국회기관",
+    "branch": "legislative",
+    "parent": "congress",
+    "role": "행정부처로부터 독립된 정부 기구",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_31usc702_ohr",
+        "loc": "31 U.S.C. §702(a)"
+      },
+      {
+        "id": "src_31usc702_lii",
+        "loc": "31 U.S.C. §702"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "cbo",
+    "name": "의회예산처 (Congressional Budget Office)",
+    "kind": "org",
+    "type": "국회기관",
+    "branch": "legislative",
+    "parent": "congress",
+    "role": "의회 소속 사무처. 처장은 하원의장과 상원 임시의장이 공동 임명, 임기 4년",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_2usc601_ohr",
+        "loc": "2 U.S.C. §601(a)"
+      },
+      {
+        "id": "src_2usc601_lii",
+        "loc": "2 U.S.C. §601(a)"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "fed_board",
+    "name": "연방준비제도 이사회 (Board of Governors of the Federal Reserve System)",
+    "kind": "org",
+    "type": "독립기관",
+    "branch": "independent",
+    "parent": "fed",
+    "role": "이사 7명, 대통령이 상원 인준으로 임명, 임기 14년",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_fra_s10_frb",
+        "loc": "Federal Reserve Act §10 (12 U.S.C. §241)"
+      },
+      {
+        "id": "src_12usc241_lii",
+        "loc": "12 U.S.C. §241"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "taxpayers",
+    "name": "납세자 (개인·기업)",
+    "kind": "actor",
+    "type": "납세자",
+    "branch": "private",
+    "role": "연방 소득세는 개인의 과세소득(26 U.S.C. §1)과 법인의 과세소득(§11)에 부과, 급여세는 근로자 임금에 부과(§3101)",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_26usc1_govinfo",
+        "loc": "§1(a)"
+      },
+      {
+        "id": "src_26usc11_govinfo",
+        "loc": "§11"
+      },
+      {
+        "id": "src_26usc3101_govinfo",
+        "loc": "§3101"
+      },
+      {
+        "id": "src_26usc1_lii",
+        "loc": "§1"
+      },
+      {
+        "id": "src_26usc11_lii",
+        "loc": "§11"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "individual_income_tax",
+    "name": "연방 개인소득세 (Individual income tax)",
+    "kind": "tax",
+    "type": "국세",
+    "branch": "private",
+    "role": "개인의 과세소득에 누진세율(구간표)로 부과",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_26usc1_govinfo",
+        "loc": "§1(a)"
+      },
+      {
+        "id": "src_26usc1_lii",
+        "loc": "§1"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "payroll_tax",
+    "name": "급여세 (Payroll taxes: Social Security·Medicare)",
+    "kind": "tax",
+    "type": "국세",
+    "branch": "private",
+    "role": "근로자 몫은 임금의 6.2%(사회보장) + 1.45%(메디케어), 고소득 추가 0.9%",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_26usc3101_govinfo",
+        "loc": "§3101(a),(b)"
+      },
+      {
+        "id": "src_26usc3101_lii",
+        "loc": "§3101"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "corporate_income_tax",
+    "name": "연방 법인소득세 (Corporate income tax)",
+    "kind": "tax",
+    "type": "국세",
+    "branch": "private",
+    "role": "과세소득의 21%",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_26usc11_govinfo",
+        "loc": "§11(b)"
+      },
+      {
+        "id": "src_26usc11_lii",
+        "loc": "§11(b)"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "customs_duties",
+    "name": "관세 (Customs duties)",
+    "kind": "tax",
+    "type": "국세",
+    "branch": "private",
+    "role": "FY2025 약 1,950억 달러 (관세 부과 법령·징수기관 조문은 아직 미확인)",
+    "basis": "law",
+    "status": "sourced",
+    "sources": [
+      {
+        "id": "src_cbo_mbr_fy2025",
+        "loc": "Table 2"
+      },
+      {
+        "id": "src_cbo_mbr_fy2025",
+        "loc": "Table 2"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "states_all",
+    "name": "50개 주 정부 (묶음)",
+    "kind": "group",
+    "type": "묶음",
+    "branch": "local",
+    "role": "주 정부 전체. 주마다 헌법·조직·교육재정 공식이 다름. 공립학교 수입의 약 46%를 주가 부담 (2020-21)",
+    "basis": "law",
+    "status": "sourced",
+    "sources": [
+      {
+        "id": "src_nces_coe_revenue",
+        "loc": "revenue by source"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "school_districts",
+    "name": "학교구 (묶음) (School districts)",
+    "kind": "group",
+    "type": "묶음",
+    "branch": "local",
+    "role": "공립 초·중등학교를 운영하는 지방 단위. 수입은 지방(재산세 중심)·주·연방으로 구성",
+    "basis": "law",
+    "status": "sourced",
+    "sources": [
+      {
+        "id": "src_nces_coe_revenue",
+        "loc": "revenue by source"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "property_tax",
+    "name": "재산세 (Property tax)",
+    "kind": "tax",
+    "type": "지방세",
+    "branch": "private",
+    "role": "지방 교육 수입의 대부분을 차지: 지방 수입의 약 83%, 전체 학교 수입의 약 36% (2020-21)",
+    "basis": "law",
+    "status": "sourced",
+    "sources": [
+      {
+        "id": "src_nces_coe_revenue",
+        "loc": "local revenue"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "oasi_fund",
+    "name": "노령·유족보험 신탁기금 (OASI Trust Fund)",
+    "kind": "fund",
+    "type": "기금",
+    "branch": "public",
+    "role": "사회보장 연금 재원. 급여세 상당액을 법에 따라 배정받고 남는 돈은 미국 국채에 투자. 2025년 말 적립금 $2,338.3B, 고갈 전망 2032년 4분기",
+    "basis": "law",
+    "status": "sourced",
+    "sources": [
+      {
+        "id": "src_42usc401_lii",
+        "loc": "42 U.S.C. §401(a)"
+      },
+      {
+        "id": "src_ssa_tr2026_summary",
+        "loc": "Summary"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "di_fund",
+    "name": "장애보험 신탁기금 (DI Trust Fund)",
+    "kind": "fund",
+    "type": "기금",
+    "branch": "public",
+    "role": "장애 급여 재원. 2025년 말 적립금 $223.0B, 2100년까지 고갈 없음으로 전망",
+    "basis": "law",
+    "status": "sourced",
+    "sources": [
+      {
+        "id": "src_42usc401_lii",
+        "loc": "42 U.S.C. §401(b)"
+      },
+      {
+        "id": "src_ssa_tr2026_summary",
+        "loc": "Summary"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "beneficiaries",
+    "name": "사회보장 수급자 (은퇴자·유족·장애인)",
+    "kind": "actor",
+    "type": "수급자",
+    "branch": "private",
+    "role": "신탁기금에서 급여를 받는 사람들",
+    "basis": "law",
+    "status": "sourced",
+    "sources": [
+      {
+        "id": "src_ssa_tr2026_summary",
+        "loc": "Summary"
+      }
+    ],
+    "checked": "2026-12-10"
+  }
+]
