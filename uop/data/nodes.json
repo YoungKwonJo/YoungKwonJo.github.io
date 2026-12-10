@@ -985,6 +985,83 @@
     "checked": "2026-12-10"
   },
   {
+    "id": "fhfa",
+    "name": "연방주택금융청 (Federal Housing Finance Agency, FHFA)",
+    "kind": "org",
+    "type": "독립기관",
+    "branch": "independent",
+    "role": "연방정부의 독립 기관. 청장(Director)은 대통령이 상원 인준으로 임명, 임기 5년. 패니메이·프레디맥·연방주택대출은행에 일반 규제권한",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_12usc4511_ohr",
+        "loc": "12 U.S.C. §4511"
+      },
+      {
+        "id": "src_12usc4512_ohr",
+        "loc": "12 U.S.C. §4512(b)"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "fannie_freddie",
+    "name": "패니메이·프레디맥 (Fannie Mae·Freddie Mac, 묶음)",
+    "kind": "group",
+    "type": "정부지원기업",
+    "branch": "private",
+    "role": "주택담보대출의 2차 시장(secondary market)을 만들어 안정시키려는 목적으로 설립된 기업들. FHFA의 감독·규제를 받음",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_12usc1716_ohr",
+        "loc": "12 U.S.C. §1716"
+      },
+      {
+        "id": "src_12usc4511_ohr",
+        "loc": "12 U.S.C. §4511"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "fhlbanks",
+    "name": "연방주택대출은행·금융국 (Federal Home Loan Banks·Office of Finance, 묶음)",
+    "kind": "group",
+    "type": "정부지원기업",
+    "branch": "private",
+    "role": "FHFA 청장의 일반 규제 대상",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_12usc4511_ohr",
+        "loc": "12 U.S.C. §4511"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "lausd",
+    "name": "로스앤젤레스 통합교육구 (Los Angeles Unified School District, LAUSD)",
+    "kind": "org",
+    "type": "학교구",
+    "branch": "local",
+    "parent": "ca_k14",
+    "role": "대표 학교구. 학생 52만 명 이상, 2025-26 예산 188억 달러(이사회 만장일치 승인 2025-06-24)",
+    "basis": "law",
+    "status": "sourced",
+    "sources": [
+      {
+        "id": "src_lausd_budget_2025_26",
+        "loc": "Newsroom 2025-06-24"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
     "id": "states_all",
     "name": "50개 주 정부 (묶음)",
     "kind": "group",

@@ -364,6 +364,46 @@
       "title": "TEA — Foundation School Program one-pager (March 2020)",
       "url": "https://tea.texas.gov/sites/default/files/foundation-school-program-one-pager.pdf",
       "grade": "B"
+    },
+    "src_tea_funding_transparency_2025": {
+      "title": "TEA — Public Education State Funding Transparency (December 2025)",
+      "url": "https://tea.texas.gov/about-tea/government-relations-and-legal/government-relations/public-education-state-funding-transparency-dec-2025-final-1.pdf",
+      "grade": "B"
+    },
+    "src_12usc4511_ohr": {
+      "title": "12 U.S.C. §4511 Federal Housing Finance Agency (OLRC U.S. Code)",
+      "url": "https://uscode.house.gov/us/usc/t12/s4511/",
+      "grade": "A"
+    },
+    "src_12usc4512_ohr": {
+      "title": "12 U.S.C. §4512 Director of FHFA (OLRC U.S. Code)",
+      "url": "https://uscode.house.gov/us/usc/t12/s4512/",
+      "grade": "A"
+    },
+    "src_12usc4617_ohr": {
+      "title": "12 U.S.C. §4617 Authority over critically undercapitalized regulated entities (OLRC U.S. Code)",
+      "url": "https://uscode.house.gov/us/usc/t12/s4617/",
+      "grade": "A"
+    },
+    "src_12usc1716_ohr": {
+      "title": "12 U.S.C. §1716 Congressional declaration of purposes, secondary market (OLRC U.S. Code)",
+      "url": "https://uscode.house.gov/us/usc/t12/s1716/",
+      "grade": "A"
+    },
+    "src_fhfa_conservatorship_history": {
+      "title": "FHFA — History of Fannie Mae and Freddie Mac Conservatorships",
+      "url": "https://www.fhfa.gov/history-fannie-mae-and-freddie-mac-conservatorships",
+      "grade": "B"
+    },
+    "src_lausd_budget_2025_26": {
+      "title": "LAUSD Newsroom — Los Angeles Unified Approves 2025-26 Budget Without Furloughs and Preserving Services",
+      "url": "https://www.lausd.org/apps/news/article/2085706",
+      "grade": "B"
+    },
+    "src_ca_budget_tk12_2025": {
+      "title": "California Budget Summary 2025-26 (Enacted) — TK-12 Education",
+      "url": "https://ebudget.ca.gov/2025-26/pdf/Enacted/BudgetSummary/TK-12Education.pdf",
+      "grade": "B"
     }
   }
 }
