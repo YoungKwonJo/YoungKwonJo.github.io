@@ -1,0 +1,299 @@
+{
+  "asof": "2026-12",
+  "purposes": [
+    "국방",
+    "사회보장·메디케어·건강",
+    "소득보장",
+    "교육·훈련",
+    "교통·인프라",
+    "이자(국채)",
+    "기타"
+  ],
+  "sources": {
+    "src_us_constitution": {
+      "title": "The Constitution of the United States (transcription)",
+      "url": "https://www.archives.gov/founding-docs/constitution-transcript",
+      "grade": "A"
+    },
+    "src_5usc101_govinfo": {
+      "title": "5 U.S.C. §101 Executive departments (U.S. Code 2023 edition)",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title5/html/USCODE-2023-title5-partI-chap1-sec101.htm",
+      "grade": "A"
+    },
+    "src_26usc7801_lii": {
+      "title": "26 U.S.C. §7801 Authority of Department of the Treasury",
+      "url": "https://www.law.cornell.edu/uscode/text/26/7801",
+      "grade": "B"
+    },
+    "src_31usc501_lii": {
+      "title": "31 U.S.C. §501 Office of Management and Budget",
+      "url": "https://www.law.cornell.edu/uscode/text/31/501",
+      "grade": "B"
+    },
+    "src_31usc702_lii": {
+      "title": "31 U.S.C. §702 Government Accountability Office",
+      "url": "https://www.law.cornell.edu/uscode/text/31/702",
+      "grade": "B"
+    },
+    "src_2usc601_lii": {
+      "title": "2 U.S.C. §601 Congressional Budget Office",
+      "url": "https://www.law.cornell.edu/uscode/text/2/601",
+      "grade": "B"
+    },
+    "src_12usc241_lii": {
+      "title": "12 U.S.C. §241 Board of Governors of the Federal Reserve System",
+      "url": "https://www.law.cornell.edu/uscode/text/12/241",
+      "grade": "B"
+    },
+    "src_26usc7803_lii": {
+      "title": "26 U.S.C. §7803 Commissioner of Internal Revenue",
+      "url": "https://www.law.cornell.edu/uscode/text/26/7803",
+      "grade": "B"
+    },
+    "src_28usc1_lii": {
+      "title": "28 U.S.C. §1 Number of justices; quorum",
+      "url": "https://www.law.cornell.edu/uscode/text/28/1",
+      "grade": "B"
+    },
+    "src_28usc41_lii": {
+      "title": "28 U.S.C. §41 Existing circuits",
+      "url": "https://www.law.cornell.edu/uscode/text/28/41",
+      "grade": "B"
+    },
+    "src_15usc41_lii": {
+      "title": "15 U.S.C. §41 Federal Trade Commission established",
+      "url": "https://www.law.cornell.edu/uscode/text/15/41",
+      "grade": "B"
+    },
+    "src_15usc78d_lii": {
+      "title": "15 U.S.C. §78d Securities and Exchange Commission",
+      "url": "https://www.law.cornell.edu/uscode/text/15/78d",
+      "grade": "B"
+    },
+    "src_47usc154_lii": {
+      "title": "47 U.S.C. §154 Federal Communications Commission",
+      "url": "https://www.law.cornell.edu/uscode/text/47/154",
+      "grade": "B"
+    },
+    "src_12usc1812_lii": {
+      "title": "12 U.S.C. §1812 FDIC Board of Directors",
+      "url": "https://www.law.cornell.edu/uscode/text/12/1812",
+      "grade": "B"
+    },
+    "src_12usc5491_lii": {
+      "title": "12 U.S.C. §5491 Establishment of the Bureau of Consumer Financial Protection",
+      "url": "https://www.law.cornell.edu/uscode/text/12/5491",
+      "grade": "B"
+    },
+    "src_29usc153_lii": {
+      "title": "29 U.S.C. §153 National Labor Relations Board",
+      "url": "https://www.law.cornell.edu/uscode/text/29/153",
+      "grade": "B"
+    },
+    "src_42usc7171_lii": {
+      "title": "42 U.S.C. §7171 Federal Energy Regulatory Commission",
+      "url": "https://www.law.cornell.edu/uscode/text/42/7171",
+      "grade": "B"
+    },
+    "src_3usc105_lii": {
+      "title": "3 U.S.C. §105 Assistance and services for the President",
+      "url": "https://www.law.cornell.edu/uscode/text/3/105",
+      "grade": "B"
+    },
+    "src_nces_coe_revenue": {
+      "title": "Condition of Education — Public School Revenue (2020-21)",
+      "url": "https://nces.ed.gov/programs/coe/indicator/cma/public-school-revenue",
+      "grade": "B"
+    },
+    "src_20usc3411_lii": {
+      "title": "20 U.S.C. §3411 Establishment of Department of Education",
+      "url": "https://www.law.cornell.edu/uscode/text/20/3411",
+      "grade": "B"
+    },
+    "src_20usc6301_lii": {
+      "title": "20 U.S.C. §6301 Statement of purpose (ESEA Title I, as amended by ESSA)",
+      "url": "https://www.law.cornell.edu/uscode/text/20/6301",
+      "grade": "B"
+    },
+    "src_cde_prop98": {
+      "title": "California Department of Education — Proposition 98 Primer / Basics",
+      "url": "https://www.cde.ca.gov/fg/fr/eb/prop98basics15.asp",
+      "grade": "B"
+    },
+    "src_lao_prop98_2026": {
+      "title": "LAO — Proposition 98 guarantee tables, Governor's Budget 2026-27 (January 2026)",
+      "url": "https://www.lao.ca.gov/Education/EdBudget/Details/1063",
+      "grade": "B"
+    },
+    "src_cbo_mbr_fy2025": {
+      "title": "CBO Monthly Budget Review: Summary for Fiscal Year 2025 (Table 2, Total Receipts)",
+      "url": "https://www.cbo.gov/system/files/2025-11/61307-MBR-FY25-final.pdf",
+      "grade": "B"
+    },
+    "src_26usc1_lii": {
+      "title": "26 U.S.C. §1 Tax imposed (individuals)",
+      "url": "https://www.law.cornell.edu/uscode/text/26/1",
+      "grade": "B"
+    },
+    "src_26usc3101_lii": {
+      "title": "26 U.S.C. §3101 Rate of tax (employees, FICA)",
+      "url": "https://www.law.cornell.edu/uscode/text/26/3101",
+      "grade": "B"
+    },
+    "src_26usc11_lii": {
+      "title": "26 U.S.C. §11 Tax imposed (corporations)",
+      "url": "https://www.law.cornell.edu/uscode/text/26/11",
+      "grade": "B"
+    },
+    "src_crs_r40638_grants": {
+      "title": "CRS R40638 — Federal Grants to State and Local Governments: Trends and Issues",
+      "url": "https://www.everycrsreport.com/reports/R40638.html",
+      "grade": "B"
+    },
+    "src_42usc1396b_lii": {
+      "title": "42 U.S.C. §1396b Payment to States (Medicaid)",
+      "url": "https://www.law.cornell.edu/uscode/text/42/1396b",
+      "grade": "B"
+    },
+    "src_42usc1396d_lii": {
+      "title": "42 U.S.C. §1396d(b) Federal medical assistance percentage (FMAP)",
+      "url": "https://www.law.cornell.edu/uscode/text/42/1396d",
+      "grade": "B"
+    },
+    "src_ssa_tr2026_summary": {
+      "title": "Status of the Social Security and Medicare Programs — Summary of the 2026 Annual Reports",
+      "url": "https://www.ssa.gov/oact/trsum/index.html",
+      "grade": "B"
+    },
+    "src_42usc401_lii": {
+      "title": "42 U.S.C. §401 Trust funds (Social Security)",
+      "url": "https://www.law.cornell.edu/uscode/text/42/401",
+      "grade": "B"
+    },
+    "src_12usc263_lii": {
+      "title": "12 U.S.C. §263 Federal Open Market Committee",
+      "url": "https://www.law.cornell.edu/uscode/text/12/263",
+      "grade": "B"
+    },
+    "src_12usc289_lii": {
+      "title": "12 U.S.C. §289 Distribution of earnings of Federal Reserve banks",
+      "url": "https://www.law.cornell.edu/uscode/text/12/289",
+      "grade": "B"
+    },
+    "src_fed_h41_20261203": {
+      "title": "Federal Reserve Statistical Release H.4.1, Factors Affecting Reserve Balances (2026-12-03)",
+      "url": "https://www.federalreserve.gov/releases/h41/current/h41.htm",
+      "grade": "B"
+    },
+    "src_31usc1105_lii": {
+      "title": "31 U.S.C. §1105 Budget contents and submission to Congress",
+      "url": "https://www.law.cornell.edu/uscode/text/31/1105",
+      "grade": "B"
+    },
+    "src_31usc1102_lii": {
+      "title": "31 U.S.C. §1102 Fiscal year",
+      "url": "https://www.law.cornell.edu/uscode/text/31/1102",
+      "grade": "B"
+    },
+    "src_2usc631_lii": {
+      "title": "2 U.S.C. §631 Timetable (Congressional Budget Act)",
+      "url": "https://www.law.cornell.edu/uscode/text/2/631",
+      "grade": "B"
+    },
+    "src_2usc632_lii": {
+      "title": "2 U.S.C. §632 Annual adoption of concurrent resolution on the budget",
+      "url": "https://www.law.cornell.edu/uscode/text/2/632",
+      "grade": "B"
+    },
+    "src_15usc41_govinfo": {
+      "title": "15 U.S.C. §41 Federal Trade Commission established (U.S. Code 2023 edition)",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap2-subchapI-sec41.htm",
+      "grade": "A"
+    },
+    "src_15usc78d_govinfo": {
+      "title": "15 U.S.C. §78d Securities and Exchange Commission (U.S. Code 2023 edition)",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap2B-sec78d.htm",
+      "grade": "A"
+    },
+    "src_29usc153_govinfo": {
+      "title": "29 U.S.C. §153 National Labor Relations Board (U.S. Code 2023 edition)",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title29/html/USCODE-2023-title29-chap7-subchapII-sec153.htm",
+      "grade": "A"
+    },
+    "src_28usc1_govinfo": {
+      "title": "28 U.S.C. §1 Number of justices; quorum (U.S. Code 2023 edition)",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title28/html/USCODE-2023-title28-partI-chap1-sec1.htm",
+      "grade": "A"
+    },
+    "src_28usc41_govinfo": {
+      "title": "28 U.S.C. §41 Existing circuits (U.S. Code 2023 edition)",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title28/html/USCODE-2023-title28-partI-chap3-sec41.htm",
+      "grade": "A"
+    },
+    "src_fra_s10_frb": {
+      "title": "Federal Reserve Act, Section 10: Board of Governors (Federal Reserve Board 공식 게시본)",
+      "url": "https://www.federalreserve.gov/aboutthefed/section10.htm",
+      "grade": "A"
+    },
+    "src_26usc7803_govinfo": {
+      "title": "26 U.S.C. §7803 Commissioner of Internal Revenue (U.S. Code 2023 edition)",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title26/html/USCODE-2023-title26-subtitleF-chap80-subchapA-sec7803.htm",
+      "grade": "A"
+    },
+    "src_3usc105_govinfo": {
+      "title": "3 U.S.C. §105 Assistance and services for the President (U.S. Code 2023 edition)",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title3/html/USCODE-2023-title3-chap2-sec105.htm",
+      "grade": "A"
+    },
+    "src_31usc501_ohr": {
+      "title": "31 U.S.C. §501 Office of Management and Budget (OLRC U.S. Code)",
+      "url": "https://uscode.house.gov/us/usc/t31/s501/",
+      "grade": "A"
+    },
+    "src_31usc702_ohr": {
+      "title": "31 U.S.C. §702 Government Accountability Office (OLRC U.S. Code)",
+      "url": "https://uscode.house.gov/us/usc/t31/s702/",
+      "grade": "A"
+    },
+    "src_2usc601_ohr": {
+      "title": "2 U.S.C. §601 Congressional Budget Office (OLRC U.S. Code)",
+      "url": "https://uscode.house.gov/us/usc/t2/s601/",
+      "grade": "A"
+    },
+    "src_47usc154_govinfo": {
+      "title": "47 U.S.C. §154 Federal Communications Commission (GPO govinfo U.S. Code)",
+      "url": "https://www.govinfo.gov/link/uscode/47/154?link-type=html",
+      "grade": "A"
+    },
+    "src_12usc1812_govinfo": {
+      "title": "12 U.S.C. §1812 FDIC Board of Directors (GPO govinfo U.S. Code)",
+      "url": "https://www.govinfo.gov/link/uscode/12/1812?link-type=html",
+      "grade": "A"
+    },
+    "src_42usc7171_govinfo": {
+      "title": "42 U.S.C. §7171 Federal Energy Regulatory Commission (GPO govinfo U.S. Code)",
+      "url": "https://www.govinfo.gov/link/uscode/42/7171?link-type=html",
+      "grade": "A"
+    },
+    "src_12usc5491_govinfo": {
+      "title": "12 U.S.C. §5491 Bureau of Consumer Financial Protection (GPO govinfo U.S. Code)",
+      "url": "https://www.govinfo.gov/link/uscode/12/5491?link-type=html",
+      "grade": "A"
+    },
+    "src_26usc1_govinfo": {
+      "title": "26 U.S.C. §1 Tax imposed (GPO govinfo U.S. Code)",
+      "url": "https://www.govinfo.gov/link/uscode/26/1?link-type=html",
+      "grade": "A"
+    },
+    "src_26usc11_govinfo": {
+      "title": "26 U.S.C. §11 Tax imposed on corporations (GPO govinfo U.S. Code)",
+      "url": "https://www.govinfo.gov/link/uscode/26/11?link-type=html",
+      "grade": "A"
+    },
+    "src_26usc3101_govinfo": {
+      "title": "26 U.S.C. §3101 Rate of tax, employees (GPO govinfo U.S. Code)",
+      "url": "https://www.govinfo.gov/link/uscode/26/3101?link-type=html",
+      "grade": "A"
+    }
+  }
+}

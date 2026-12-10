@@ -1,0 +1,235 @@
+[
+  {
+    "id": "proc_budget_cycle",
+    "name": "연방 예산 주기 (법정 일정)",
+    "layer": "money",
+    "cycle": "annual",
+    "basis": "law",
+    "status": "sourced",
+    "sources": [
+      {
+        "id": "src_31usc1105_lii",
+        "loc": "§1105(a)"
+      },
+      {
+        "id": "src_2usc631_lii",
+        "loc": "§631"
+      }
+    ],
+    "checked": "2026-12-10",
+    "steps": [
+      {
+        "order": 1,
+        "name": "대통령이 예산안(Budget of the U.S. Government)을 의회에 제출",
+        "actor": "president",
+        "target": "congress",
+        "timing": "1월 첫 월요일 이후 ~ 2월 첫 월요일까지",
+        "basis": "law",
+        "sources": [
+          {
+            "id": "src_31usc1105_lii",
+            "loc": "§1105(a)"
+          }
+        ]
+      },
+      {
+        "order": 2,
+        "name": "의회예산처(CBO)가 예산위원회에 보고서 제출",
+        "actor": "cbo",
+        "target": "congress",
+        "timing": "2월 15일",
+        "basis": "law",
+        "sources": [
+          {
+            "id": "src_2usc631_lii",
+            "loc": "§631"
+          }
+        ]
+      },
+      {
+        "order": 3,
+        "name": "상원 예산위원회가 예산결의안 보고",
+        "actor": "senate",
+        "target": "senate",
+        "timing": "4월 1일",
+        "basis": "law",
+        "sources": [
+          {
+            "id": "src_2usc631_lii",
+            "loc": "§631"
+          }
+        ]
+      },
+      {
+        "order": 4,
+        "name": "의회가 예산결의안(concurrent resolution on the budget) 처리 완료",
+        "actor": "congress",
+        "target": "congress",
+        "timing": "4월 15일까지",
+        "basis": "law",
+        "sources": [
+          {
+            "id": "src_2usc632_lii",
+            "loc": "§632(a)"
+          }
+        ]
+      },
+      {
+        "order": 5,
+        "name": "하원이 연간 세출예산 법안 심의 시작 가능",
+        "actor": "house",
+        "target": "house",
+        "timing": "5월 15일",
+        "basis": "law",
+        "sources": [
+          {
+            "id": "src_2usc631_lii",
+            "loc": "§631"
+          }
+        ]
+      },
+      {
+        "order": 6,
+        "name": "하원 세출위원회가 마지막 연간 세출예산 법안 보고",
+        "actor": "house",
+        "target": "house",
+        "timing": "6월 10일",
+        "basis": "law",
+        "sources": [
+          {
+            "id": "src_2usc631_lii",
+            "loc": "§631"
+          }
+        ]
+      },
+      {
+        "order": 7,
+        "name": "의회가 예산조정(reconciliation) 입법 처리 완료",
+        "actor": "congress",
+        "target": "congress",
+        "timing": "6월 15일",
+        "basis": "law",
+        "sources": [
+          {
+            "id": "src_2usc631_lii",
+            "loc": "§631"
+          }
+        ]
+      },
+      {
+        "order": 8,
+        "name": "하원이 연간 세출예산 법안 처리 완료",
+        "actor": "house",
+        "target": "senate",
+        "timing": "6월 30일",
+        "basis": "law",
+        "sources": [
+          {
+            "id": "src_2usc631_lii",
+            "loc": "§631"
+          }
+        ]
+      },
+      {
+        "order": 9,
+        "name": "세출예산법이 대통령에게 가서 서명으로 법이 됨 (거부 시 법안 입법 절차)",
+        "actor": "congress",
+        "target": "president",
+        "relation": "rel_appropriation",
+        "timing": "회계연도 시작 전(법정 목표 10월 1일)",
+        "basis": "law",
+        "sources": [
+          {
+            "id": "src_us_constitution",
+            "loc": "Art. I §7, §9 cl.7"
+          }
+        ]
+      },
+      {
+        "order": 10,
+        "name": "회계연도 시작 (Treasury의 회계연도)",
+        "actor": "treasury",
+        "timing": "10월 1일",
+        "basis": "law",
+        "sources": [
+          {
+            "id": "src_31usc1102_lii",
+            "loc": "§1102"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "proc_legislation",
+    "name": "법안이 법이 되는 과정 (헌법 규정 부분)",
+    "layer": "check",
+    "cycle": "event",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_us_constitution",
+        "loc": "Art. I §7"
+      }
+    ],
+    "checked": "2026-12-10",
+    "steps": [
+      {
+        "order": 1,
+        "name": "하원·상원이 같은 안을 각각 가결",
+        "actor": "house",
+        "target": "senate",
+        "basis": "constitution",
+        "sources": [
+          {
+            "id": "src_us_constitution",
+            "loc": "Art. I §7 cl.2"
+          }
+        ]
+      },
+      {
+        "order": 2,
+        "name": "대통령에게 송부 (서명하면 법이 됨)",
+        "actor": "senate",
+        "target": "president",
+        "basis": "constitution",
+        "sources": [
+          {
+            "id": "src_us_constitution",
+            "loc": "Art. I §7 cl.2"
+          }
+        ]
+      },
+      {
+        "order": 3,
+        "name": "거부하면 이의서와 함께 환부",
+        "actor": "president",
+        "target": "congress",
+        "relation": "chk_veto",
+        "timing": "10일 (일요일 제외)",
+        "basis": "constitution",
+        "sources": [
+          {
+            "id": "src_us_constitution",
+            "loc": "Art. I §7 cl.2"
+          }
+        ]
+      },
+      {
+        "order": 4,
+        "name": "양원 각 2/3 재의결이면 법이 됨",
+        "actor": "congress",
+        "target": "president",
+        "relation": "chk_override",
+        "basis": "constitution",
+        "sources": [
+          {
+            "id": "src_us_constitution",
+            "loc": "Art. I §7 cl.2"
+          }
+        ]
+      }
+    ]
+  }
+]
