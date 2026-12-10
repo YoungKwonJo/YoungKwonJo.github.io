@@ -1,0 +1,4436 @@
+[
+  {
+    "id": "rel_npc_sar",
+    "from": "npc",
+    "to": "admin_sar",
+    "layer": "supervise",
+    "subtype": "establish",
+    "label": "특별행정구 설립과 그 제도 결정",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_constitution_govcn",
+        "loc": "제31조; 제62조(14)"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_npc_provinces",
+    "from": "npc",
+    "to": "admin_province",
+    "layer": "supervise",
+    "subtype": "establish",
+    "label": "성·자치구·직할시의 건치 비준",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_constitution_govcn",
+        "loc": "제62조(13)"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_state_council_division",
+    "from": "state_council",
+    "to": "admin_prefecture",
+    "layer": "supervise",
+    "subtype": "establish",
+    "label": "성·자치구·직할시 구역 구분 비준, 자치주·현·자치현·시의 건치와 구역 구분 비준",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_constitution_govcn",
+        "loc": "제89조(15)"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_province_township",
+    "from": "admin_province",
+    "to": "admin_township",
+    "layer": "supervise",
+    "subtype": "establish",
+    "label": "성·직할시 정부가 향·민족향·진의 건치와 구역 구분 결정",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_constitution_govcn",
+        "loc": "제107조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_autonomous_finance",
+    "from": "autonomous_all",
+    "to": "admin_province",
+    "layer": "money",
+    "subtype": "autonomy",
+    "label": "민족자치지방은 지방 재정 관리 자치권: 국가 재정체제에서 자치지방 몫의 수입은 자치기관이 자주적으로 안배",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_constitution_govcn",
+        "loc": "제117조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_state_council_autonomous",
+    "from": "state_council",
+    "to": "autonomous_all",
+    "layer": "money",
+    "subtype": "support",
+    "label": "국가는 재정·물자·기술 면에서 소수민족 지역 경제·문화 건설을 지원",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_constitution_govcn",
+        "loc": "제122조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_province_county_gov",
+    "from": "admin_province",
+    "to": "admin_county",
+    "layer": "supervise",
+    "subtype": "direct",
+    "label": "지방 정부는 상급 행정기관에 책임지고 국무원 통일 영도 아래 (이중 책임)",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_constitution_govcn",
+        "loc": "제110조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_tax_people",
+    "from": "people",
+    "to": "tax_revenue",
+    "layer": "tax",
+    "subtype": "pay",
+    "label": "공민은 법에 따라 납세할 의무",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_constitution_govcn",
+        "loc": "제56조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_tax_treasury",
+    "from": "tax_revenue",
+    "to": "state_treasury",
+    "layer": "tax",
+    "subtype": "route",
+    "label": "정부의 전체 수입은 국고에 상납 (징수는 재정·세무·세관 등 수입 징수부문)",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_budget_law",
+        "loc": "제56조; 제62조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_tax_general",
+    "from": "tax_revenue",
+    "to": "budget_general",
+    "layer": "money",
+    "subtype": "fund",
+    "label": "일반공공예산 수입 = 세수·행정사업성 수비·국유자원(자산) 유상사용 수입·이전성 수입 등",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_budget_law",
+        "loc": "제27조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_tax_central",
+    "from": "tax_revenue",
+    "to": "budget_central",
+    "layer": "tax",
+    "subtype": "share",
+    "label": "분세제: 중앙·지방 수입 항목 구분은 국무원이 규정",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_budget_law",
+        "loc": "제15조; 제29조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_tax_local",
+    "from": "tax_revenue",
+    "to": "budget_local_all",
+    "layer": "tax",
+    "subtype": "share",
+    "label": "분세제: 지방 본급 수입",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_budget_law",
+        "loc": "제15조; 제29조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_budget_central_local",
+    "from": "budget_central",
+    "to": "budget_local_all",
+    "layer": "money",
+    "subtype": "transfer",
+    "label": "중앙의 세수 환부와 이전지급 (일반이전지급이 주체, 지역 간 기본 재력 균형, 하급이 통합 안배). 전용이전지급은 법률·행정법규·국무원 규정에 따라 설치",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_budget_law",
+        "loc": "제6조; 제16조; 제38조"
+      }
+    ],
+    "checked": "2026-12-10",
+    "amounts": [
+      {
+        "year": 2025,
+        "value": 101925.14,
+        "unit": "억위안",
+        "source": "src_cn_budget_report_2026"
+      }
+    ]
+  },
+  {
+    "id": "rel_budget_local_central",
+    "from": "budget_local_all",
+    "to": "budget_central",
+    "layer": "money",
+    "subtype": "remit",
+    "label": "지방이 중앙에 상해하는 수입",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_budget_law",
+        "loc": "제6조; 제7조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_budget_central_depts",
+    "from": "budget_central",
+    "to": "state_council_depts",
+    "layer": "money",
+    "subtype": "budget",
+    "label": "중앙 각 부문(직속기관 포함) 예산",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_budget_law",
+        "loc": "제6조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_budget_local_gov",
+    "from": "budget_local_all",
+    "to": "local_gov_all",
+    "layer": "money",
+    "subtype": "budget",
+    "label": "지방 각급 부문 예산과 하급 정부에 대한 환부·이전지급",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_budget_law",
+        "loc": "제7조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_budget_soe_general",
+    "from": "budget_soe_capital",
+    "to": "budget_general",
+    "layer": "money",
+    "subtype": "remit",
+    "label": "국유자본경영예산에서 일반공공예산으로 자금 조입",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_budget_law",
+        "loc": "제10조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_budget_general_insurance",
+    "from": "budget_general",
+    "to": "budget_social_insurance",
+    "layer": "money",
+    "subtype": "subsidy",
+    "label": "사회보험기금 수입에는 일반공공예산 안배가 포함",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_budget_law",
+        "loc": "제11조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_budget_mof_central",
+    "from": "mof",
+    "to": "budget_central",
+    "layer": "supervise",
+    "subtype": "budget",
+    "label": "국무원 재정부문이 중앙예산·결산 초안을 구체적으로 편성하고 중앙·지방 예산 집행을 구체 조직",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_budget_law",
+        "loc": "제25조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_budget_sc_central",
+    "from": "state_council",
+    "to": "budget_central",
+    "layer": "supervise",
+    "subtype": "budget",
+    "label": "국무원이 중앙예산 편성, 전인대에 중앙·지방 예산 초안 보고, 예산 집행 조직, 성급 예산 집계해 상무위에 보고",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_budget_law",
+        "loc": "제23조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_budget_npc_central",
+    "from": "npc",
+    "to": "budget_central",
+    "layer": "check",
+    "subtype": "approve",
+    "label": "중앙예산·집행 보고를 전인대가 심사·비준 (재정경제위가 사전 심사)",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_budget_law",
+        "loc": "제20조; 제22조; 제43조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_budget_npcsc_central",
+    "from": "npcsc",
+    "to": "budget_central",
+    "layer": "check",
+    "subtype": "approve",
+    "label": "상무위가 중앙·지방 예산 집행 감독, 중앙예산 조정안·결산 심사·비준",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_budget_law",
+        "loc": "제20조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_budget_local_npc",
+    "from": "local_npc_all",
+    "to": "budget_local_all",
+    "layer": "check",
+    "subtype": "approve",
+    "label": "본급 인민대표대회가 지방예산 심사·비준 (상무위는 집행 감독·조정안·결산 비준)",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_budget_law",
+        "loc": "제21조; 제43조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_budget_audit",
+    "from": "audit",
+    "to": "state_treasury",
+    "layer": "check",
+    "subtype": "audit",
+    "label": "정부 감사부문이 예산 집행·결산을 감사 감독, 결산 초안은 감사를 거쳐 심의",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_budget_law",
+        "loc": "제77조; 제89조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_budget_pboc_treasury",
+    "from": "pboc",
+    "to": "state_treasury",
+    "layer": "supervise",
+    "subtype": "operate",
+    "label": "중앙 국고 업무를 인민은행이 경리 (국고 자금 지배권은 재정부문)",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_budget_law",
+        "loc": "제59조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_people_local_npc",
+    "from": "people",
+    "to": "local_npc_all",
+    "layer": "appoint",
+    "subtype": "elect",
+    "label": "대표 선거 (현급 이하 직접선거, 그 위는 간접선거)",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_constitution_govcn",
+        "loc": "제2조; 제97조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_npc_president",
+    "from": "npc",
+    "to": "president",
+    "layer": "appoint",
+    "subtype": "elect",
+    "label": "주석·부주석 선거",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_constitution_govcn",
+        "loc": "제62조(4); 제79조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_npc_state_council",
+    "from": "npc",
+    "to": "state_council",
+    "layer": "appoint",
+    "subtype": "appoint",
+    "label": "총리 결정(주석 지명)·부총리 등 결정(총리 지명)",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_constitution_govcn",
+        "loc": "제62조(5)"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_president_state_council",
+    "from": "president",
+    "to": "state_council",
+    "layer": "appoint",
+    "subtype": "appoint",
+    "label": "총리·부총리·부장 등 임면 공포(전인대·상무위 결정에 따름)",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_constitution_govcn",
+        "loc": "제80조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_npc_cmc",
+    "from": "npc",
+    "to": "cmc",
+    "layer": "appoint",
+    "subtype": "elect",
+    "label": "군사위 주석 선거, 주석 지명으로 기타 구성원 결정",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_constitution_govcn",
+        "loc": "제62조(6)"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_npc_supervision",
+    "from": "npc",
+    "to": "supervision",
+    "layer": "appoint",
+    "subtype": "elect",
+    "label": "국가감찰위 주임 선거",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_constitution_govcn",
+        "loc": "제62조(7)"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_npc_spc",
+    "from": "npc",
+    "to": "spc",
+    "layer": "appoint",
+    "subtype": "elect",
+    "label": "최고인민법원장 선거",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_constitution_govcn",
+        "loc": "제62조(8)"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_npc_spp",
+    "from": "npc",
+    "to": "spp",
+    "layer": "appoint",
+    "subtype": "elect",
+    "label": "최고인민검찰원 검찰장 선거",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_constitution_govcn",
+        "loc": "제62조(9)"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_npc_npcsc",
+    "from": "npc",
+    "to": "npcsc",
+    "layer": "appoint",
+    "subtype": "elect",
+    "label": "상무위 구성원 선거·파면",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_constitution_govcn",
+        "loc": "제65조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_npcsc_npc",
+    "from": "npcsc",
+    "to": "npc",
+    "layer": "check",
+    "subtype": "report",
+    "label": "상무위는 전인대에 책임지고 보고",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_constitution_govcn",
+        "loc": "제69조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_npcsc_committees",
+    "from": "npcsc",
+    "to": "npc_committees",
+    "layer": "supervise",
+    "subtype": "direct",
+    "label": "폐회 중 전문위원회를 영도",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_constitution_govcn",
+        "loc": "제70조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_npcsc_state_council",
+    "from": "npcsc",
+    "to": "state_council",
+    "layer": "check",
+    "subtype": "inspect",
+    "label": "상무위가 국무원 감독, 헌법·법률에 어긋난 행정법규·결정·명령 철회",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_constitution_govcn",
+        "loc": "제67조(6)(7)"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_npcsc_cmc",
+    "from": "npcsc",
+    "to": "cmc",
+    "layer": "check",
+    "subtype": "inspect",
+    "label": "상무위가 중앙군사위 감독",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_constitution_govcn",
+        "loc": "제67조(6)"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_npcsc_supervision",
+    "from": "npcsc",
+    "to": "supervision",
+    "layer": "check",
+    "subtype": "inspect",
+    "label": "상무위가 국가감찰위 감독, 부주임·위원 임면",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_constitution_govcn",
+        "loc": "제67조(6)(11)"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_npcsc_spc",
+    "from": "npcsc",
+    "to": "spc",
+    "layer": "check",
+    "subtype": "inspect",
+    "label": "상무위가 최고법원 감독, 부원장·재판관 임면",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_constitution_govcn",
+        "loc": "제67조(6)(12)"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_npcsc_spp",
+    "from": "npcsc",
+    "to": "spp",
+    "layer": "check",
+    "subtype": "inspect",
+    "label": "상무위가 최고검찰원 감독, 부검찰장·검찰관 임면",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_constitution_govcn",
+        "loc": "제67조(6)(13)"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_npcsc_depts",
+    "from": "npcsc",
+    "to": "state_council_depts",
+    "layer": "appoint",
+    "subtype": "appoint",
+    "label": "전인대 폐회 중 총리 지명으로 부장·위원회 주임·심계장·비서장 결정",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_constitution_govcn",
+        "loc": "제67조(9)"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_npc_budget",
+    "from": "npc",
+    "to": "state_council",
+    "layer": "check",
+    "subtype": "approve",
+    "label": "국민경제계획·국가예산과 집행 보고 심사·승인",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_constitution_govcn",
+        "loc": "제62조(10)(11)"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_state_council_npc",
+    "from": "state_council",
+    "to": "npc",
+    "layer": "check",
+    "subtype": "report",
+    "label": "국무원은 전인대(폐회 중 상무위)에 책임지고 보고",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_constitution_govcn",
+        "loc": "제92조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_cmc_npc",
+    "from": "cmc",
+    "to": "npc",
+    "layer": "check",
+    "subtype": "report",
+    "label": "중앙군사위 주석은 전인대·상무위에 책임",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_constitution_govcn",
+        "loc": "제94조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_supervision_npc",
+    "from": "supervision",
+    "to": "npc",
+    "layer": "check",
+    "subtype": "report",
+    "label": "국가감찰위는 전인대·상무위에 책임",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_constitution_govcn",
+        "loc": "제126조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_spc_npc",
+    "from": "spc",
+    "to": "npc",
+    "layer": "check",
+    "subtype": "report",
+    "label": "최고인민법원은 전인대·상무위에 책임",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_constitution_govcn",
+        "loc": "제133조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_spp_npc",
+    "from": "spp",
+    "to": "npc",
+    "layer": "check",
+    "subtype": "report",
+    "label": "최고인민검찰원은 전인대·상무위에 책임",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_constitution_govcn",
+        "loc": "제138조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_audit_depts",
+    "from": "audit",
+    "to": "state_council_depts",
+    "layer": "check",
+    "subtype": "audit",
+    "label": "국무원 각 부문의 재정수지 심계 감독",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_constitution_govcn",
+        "loc": "제91조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_audit_local_gov",
+    "from": "audit",
+    "to": "local_gov_all",
+    "layer": "check",
+    "subtype": "audit",
+    "label": "지방 각급 정부의 재정수지 심계 감독 (지방 심계기관은 본급 정부와 상급 심계기관에 책임)",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_constitution_govcn",
+        "loc": "제91조; 제109조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_state_council_local_gov",
+    "from": "state_council",
+    "to": "local_gov_all",
+    "layer": "supervise",
+    "subtype": "direct",
+    "label": "국무원의 통일 영도, 중앙·성 행정기관 권한 구체 구분 규정",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_constitution_govcn",
+        "loc": "제89조(4); 제110조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_state_council_depts_dir",
+    "from": "state_council",
+    "to": "state_council_depts",
+    "layer": "supervise",
+    "subtype": "direct",
+    "label": "각 부·위원회의 임무·책임 규정과 통일 영도",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_constitution_govcn",
+        "loc": "제89조(3)"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_supervision_local",
+    "from": "supervision",
+    "to": "local_supervision_all",
+    "layer": "supervise",
+    "subtype": "direct",
+    "label": "국가감찰위가 지방 각급 감찰위를 영도",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_constitution_govcn",
+        "loc": "제125조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_spc_local_courts",
+    "from": "spc",
+    "to": "local_courts_all",
+    "layer": "supervise",
+    "subtype": "inspect",
+    "label": "최고법원이 지방·전문 법원의 심판 업무를 감독 (법원 간은 영도가 아닌 감독)",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_constitution_govcn",
+        "loc": "제132조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_spp_local_proc",
+    "from": "spp",
+    "to": "local_procuratorates_all",
+    "layer": "supervise",
+    "subtype": "direct",
+    "label": "최고검찰원이 지방·전문 검찰원을 영도",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_constitution_govcn",
+        "loc": "제137조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_local_npc_local_gov",
+    "from": "local_npc_all",
+    "to": "local_gov_all",
+    "layer": "appoint",
+    "subtype": "elect",
+    "label": "지방 인민대표대회가 본급 정부의 장 선거·파면",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_constitution_govcn",
+        "loc": "제101조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_local_gov_local_npc",
+    "from": "local_gov_all",
+    "to": "local_npc_all",
+    "layer": "check",
+    "subtype": "report",
+    "label": "지방 정부는 본급 인민대표대회에 책임지고 보고",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_constitution_govcn",
+        "loc": "제110조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_local_npc_supervision",
+    "from": "local_npc_all",
+    "to": "local_supervision_all",
+    "layer": "appoint",
+    "subtype": "elect",
+    "label": "현급 이상 인민대표대회가 본급 감찰위 주임·법원장·검찰장 선거·파면",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_constitution_govcn",
+        "loc": "제101조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_local_npc_courts",
+    "from": "local_npc_all",
+    "to": "local_courts_all",
+    "layer": "appoint",
+    "subtype": "elect",
+    "label": "본급 법원장 선거·파면, 법원은 산출한 권력기관에 책임",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_constitution_govcn",
+        "loc": "제101조; 제133조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_local_npc_proc",
+    "from": "local_npc_all",
+    "to": "local_procuratorates_all",
+    "layer": "appoint",
+    "subtype": "elect",
+    "label": "본급 검찰장 선거·파면 (상급 검찰장의 승인 절차 포함)",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_constitution_govcn",
+        "loc": "제101조; 제138조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_supervision_checks",
+    "from": "supervision",
+    "to": "spp",
+    "layer": "check",
+    "subtype": "coordinate",
+    "label": "감찰·검찰·심판·집행기관은 직무범죄 사건에서 상호 협조·상호 제약",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_constitution_govcn",
+        "loc": "제127조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_ccp_npc",
+    "from": "ccp",
+    "to": "npc",
+    "layer": "supervise",
+    "subtype": "lead",
+    "label": "당의 영도 → 전인대 (일반 원칙)",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_constitution_govcn",
+        "loc": "서문; 제1조 제2문"
+      },
+      {
+        "id": "src_cn_ccp_charter",
+        "loc": "총강: 당은 영도 핵심, 입법·사법·행정·감찰기관이 독립적으로 일하도록 보증"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_ccp_state_council",
+    "from": "ccp",
+    "to": "state_council",
+    "layer": "supervise",
+    "subtype": "lead",
+    "label": "당의 영도 → 국무원 (일반 원칙)",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_constitution_govcn",
+        "loc": "서문; 제1조 제2문"
+      },
+      {
+        "id": "src_cn_ccp_charter",
+        "loc": "총강: 당은 영도 핵심, 입법·사법·행정·감찰기관이 독립적으로 일하도록 보증"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_ccp_cmc",
+    "from": "ccp",
+    "to": "cmc",
+    "layer": "supervise",
+    "subtype": "lead",
+    "label": "당의 영도 → 중앙군사위 (일반 원칙)",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_constitution_govcn",
+        "loc": "서문; 제1조 제2문"
+      },
+      {
+        "id": "src_cn_ccp_charter",
+        "loc": "총강: 당은 영도 핵심, 입법·사법·행정·감찰기관이 독립적으로 일하도록 보증"
+      },
+      {
+        "id": "src_cn_ccp_charter",
+        "loc": "총강: 인민해방군에 대한 절대 영도"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_ccp_supervision",
+    "from": "ccp",
+    "to": "supervision",
+    "layer": "supervise",
+    "subtype": "lead",
+    "label": "당의 영도 → 국가감찰위 (일반 원칙)",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_constitution_govcn",
+        "loc": "서문; 제1조 제2문"
+      },
+      {
+        "id": "src_cn_ccp_charter",
+        "loc": "총강: 당은 영도 핵심, 입법·사법·행정·감찰기관이 독립적으로 일하도록 보증"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_ccp_spc",
+    "from": "ccp",
+    "to": "spc",
+    "layer": "supervise",
+    "subtype": "lead",
+    "label": "당의 영도 → 최고법원 (일반 원칙)",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_constitution_govcn",
+        "loc": "서문; 제1조 제2문"
+      },
+      {
+        "id": "src_cn_ccp_charter",
+        "loc": "총강: 당은 영도 핵심, 입법·사법·행정·감찰기관이 독립적으로 일하도록 보증"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_ccp_spp",
+    "from": "ccp",
+    "to": "spp",
+    "layer": "supervise",
+    "subtype": "lead",
+    "label": "당의 영도 → 최고검찰원 (일반 원칙)",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_constitution_govcn",
+        "loc": "서문; 제1조 제2문"
+      },
+      {
+        "id": "src_cn_ccp_charter",
+        "loc": "총강: 당은 영도 핵심, 입법·사법·행정·감찰기관이 독립적으로 일하도록 보증"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_edu_sc_province",
+    "from": "state_council",
+    "to": "admin_province",
+    "layer": "supervise",
+    "subtype": "direct",
+    "label": "의무교육은 국무원 영도, 성급 정부가 통할 기획·실시",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_compulsory_edu_law",
+        "loc": "제7조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_edu_province_county",
+    "from": "admin_province",
+    "to": "admin_county",
+    "layer": "supervise",
+    "subtype": "direct",
+    "label": "현급 정부가 주로 관리하는 체제",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_compulsory_edu_law",
+        "loc": "제7조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_edu_county_dept",
+    "from": "admin_county",
+    "to": "county_edu_dept",
+    "layer": "supervise",
+    "subtype": "direct",
+    "label": "현급 교육행정부문이 구체 업무 담당",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_compulsory_edu_law",
+        "loc": "제7조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_edu_dept_schools",
+    "from": "county_edu_dept",
+    "to": "schools_compulsory",
+    "layer": "supervise",
+    "subtype": "direct",
+    "label": "교장 임용, 입학·배치·학교 관리",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_compulsory_edu_law",
+        "loc": "제26조; 제32조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_edu_moe_schools",
+    "from": "moe",
+    "to": "schools_compulsory",
+    "layer": "supervise",
+    "subtype": "standard",
+    "label": "국무원 교육행정부문(교육부)이 교육제도·교육내용·과정 설정 결정",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_compulsory_edu_law",
+        "loc": "제35조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_edu_mof_standard",
+    "from": "mof",
+    "to": "schools_compulsory",
+    "layer": "money",
+    "subtype": "standard",
+    "label": "학생당 공용경비 기본 기준을 재정부문이 교육행정부문과 함께 제정 (성급은 이보다 낮지 않게 별도 기준 가능)",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_compulsory_edu_law",
+        "loc": "제43조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_edu_sc_transfer",
+    "from": "state_council",
+    "to": "admin_province",
+    "layer": "money",
+    "subtype": "transfer",
+    "label": "일반 이전지급 확대와 의무교육 전용 이전지급 규범화로 지방 의무교육 투입 지원",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_compulsory_edu_law",
+        "loc": "제46조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_edu_province_transfer",
+    "from": "admin_province",
+    "to": "admin_county",
+    "layer": "money",
+    "subtype": "transfer",
+    "label": "성급 정부도 이전지급 제도를 규범화해 하급 정부 의무교육 투입 지원, 상급 이전지급 자금을 의무교육에 쓰도록 보장",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_compulsory_edu_law",
+        "loc": "제46조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_edu_share",
+    "from": "admin_province",
+    "to": "admin_county",
+    "layer": "money",
+    "subtype": "share",
+    "label": "의무교육 경비는 각급 정부가 직책에 따라 공동 부담, 성급이 통할해 이행 보장. 농촌 의무교육 경비는 국무원 규정에 따라 항목별·비율별로 분담",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_compulsory_edu_law",
+        "loc": "제44조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_edu_county_schools",
+    "from": "admin_county",
+    "to": "schools_compulsory",
+    "layer": "money",
+    "subtype": "budget",
+    "label": "현급 정부가 예산 편성 시 농촌·취약 학교에 기울이되 균형 있게 배정. 교직원 급여·학생당 공용경비를 기준에 따라 적시 전액 지급",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_compulsory_edu_law",
+        "loc": "제42조; 제45조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_edu_special_fund",
+    "from": "admin_county",
+    "to": "schools_compulsory",
+    "layer": "money",
+    "subtype": "subsidy",
+    "label": "국무원·현급 이상 지방정부는 농촌·민족지역 의무교육 지원 전용 자금 설치 가능 (국무원은 성급 정부 경유)",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_compulsory_edu_law",
+        "loc": "제47조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_edu_audit",
+    "from": "audit",
+    "to": "county_edu_dept",
+    "layer": "check",
+    "subtype": "audit",
+    "label": "의무교육 경비의 심계감독·통계공고 제도 (현급 이상 정부가 구축)",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_compulsory_edu_law",
+        "loc": "제50조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_pb_sc_approve_cdb",
+    "from": "state_council",
+    "to": "cdb",
+    "layer": "supervise",
+    "subtype": "approve",
+    "label": "국무원이 인민은행의 청시를 받아 국가개발은행 개혁방안에 동의(회신 국함〔2015〕55호). 개혁 시점의 결정 경로이며 상시 지배 구조는 아님",
+    "basis": "decree",
+    "status": "sourced",
+    "sources": [
+      {
+        "id": "src_cn_policybank_reply_2015",
+        "loc": "국함〔2015〕55호 1항"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_pb_pboc_cdb",
+    "from": "pboc",
+    "to": "cdb",
+    "layer": "supervise",
+    "subtype": "coordinate",
+    "label": "인민은행이 유관 단위와 함께 국가개발은행의 개혁 추진·감독관리를 완비(회신 3항). 이후 감독 분담 변화(금융감독총국 등)는 미확인(Q-CN-23)",
+    "basis": "decree",
+    "status": "sourced",
+    "sources": [
+      {
+        "id": "src_cn_policybank_reply_2015",
+        "loc": "국함〔2015〕55호 3항"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_pb_sc_approve_eximbank",
+    "from": "state_council",
+    "to": "eximbank",
+    "layer": "supervise",
+    "subtype": "approve",
+    "label": "국무원이 인민은행의 청시를 받아 수출입은행 개혁방안에 동의(회신 국함〔2015〕56호). 개혁 시점의 결정 경로이며 상시 지배 구조는 아님",
+    "basis": "decree",
+    "status": "sourced",
+    "sources": [
+      {
+        "id": "src_cn_policybank_reply_2015",
+        "loc": "국함〔2015〕56호 1항"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_pb_pboc_eximbank",
+    "from": "pboc",
+    "to": "eximbank",
+    "layer": "supervise",
+    "subtype": "coordinate",
+    "label": "인민은행이 유관 단위와 함께 수출입은행의 개혁 추진·감독관리를 완비(회신 3항). 이후 감독 분담 변화(금융감독총국 등)는 미확인(Q-CN-23)",
+    "basis": "decree",
+    "status": "sourced",
+    "sources": [
+      {
+        "id": "src_cn_policybank_reply_2015",
+        "loc": "국함〔2015〕56호 3항"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_pb_sc_approve_adbc",
+    "from": "state_council",
+    "to": "adbc",
+    "layer": "supervise",
+    "subtype": "approve",
+    "label": "국무원이 인민은행의 청시를 받아 농업발전은행 개혁방안에 동의(회신 국함〔2014〕154호). 개혁 시점의 결정 경로이며 상시 지배 구조는 아님",
+    "basis": "decree",
+    "status": "sourced",
+    "sources": [
+      {
+        "id": "src_cn_policybank_reply_2015",
+        "loc": "국함〔2014〕154호 1항"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_pb_pboc_adbc",
+    "from": "pboc",
+    "to": "adbc",
+    "layer": "supervise",
+    "subtype": "coordinate",
+    "label": "인민은행이 유관 단위와 함께 농업발전은행의 개혁 추진·감독관리를 완비(회신 3항). 이후 감독 분담 변화(금융감독총국 등)는 미확인(Q-CN-23)",
+    "basis": "decree",
+    "status": "sourced",
+    "sources": [
+      {
+        "id": "src_cn_policybank_reply_2015",
+        "loc": "국함〔2014〕154호 3항"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_pboc_sc_lead",
+    "from": "state_council",
+    "to": "pboc",
+    "layer": "supervise",
+    "subtype": "lead",
+    "label": "인민은행은 국무원 영도 아래 통화정책 제정·집행, 금융 위험 방지·해소, 금융 안정 유지",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_pboc_law",
+        "loc": "제2조; 제7조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_pboc_sc_approve",
+    "from": "state_council",
+    "to": "pboc",
+    "layer": "check",
+    "subtype": "approve",
+    "label": "연간 통화 공급량·금리·환율과 국무원이 정하는 중요 사항의 결정은 국무원 승인 후 집행(그 밖의 통화정책 사항은 집행 후 국무원에 비안)",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_pboc_law",
+        "loc": "제5조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_pboc_npcsc_report",
+    "from": "pboc",
+    "to": "npcsc",
+    "layer": "check",
+    "subtype": "report",
+    "label": "인민은행은 전인대 상무위에 통화정책과 금융업 운영에 대한 업무 보고를 제출",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_pboc_law",
+        "loc": "제6조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_pboc_head_npc",
+    "from": "npc",
+    "to": "pboc",
+    "layer": "appoint",
+    "subtype": "appoint",
+    "label": "인민은행장 인선은 국무원 총리 제청에 따라 전인대가 결정(폐회 중에는 상무위), 국가주석이 임면. 부행장은 국무원 총리가 임면",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_pboc_law",
+        "loc": "제10조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_pboc_mpc",
+    "from": "pboc",
+    "to": "pboc_mpc",
+    "layer": "supervise",
+    "subtype": "establish",
+    "label": "인민은행이 통화정책위원회를 설치. 직책·구성·절차는 국무원이 규정해 상무위에 비안",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_pboc_law",
+        "loc": "제12조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_pboc_budget_mof",
+    "from": "mof",
+    "to": "pboc",
+    "layer": "check",
+    "subtype": "inspect",
+    "label": "인민은행 예산은 국무원 재정부문의 심사를 거쳐 중앙예산에 편입되고, 재정부문의 예산 집행 감독을 받음",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_pboc_law",
+        "loc": "제38조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_pboc_audit",
+    "from": "audit",
+    "to": "pboc",
+    "layer": "check",
+    "subtype": "audit",
+    "label": "인민은행 재무수지·회계는 국무원 감사기관의 감사와 재정부문의 감독을 받음",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_pboc_law",
+        "loc": "제40조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_pboc_profit_remit",
+    "from": "pboc",
+    "to": "budget_central",
+    "layer": "money",
+    "subtype": "remit",
+    "label": "수입에서 지출과 재정부문이 정한 비율의 총준비금을 뺀 순이익은 전부 중앙재정에 상납. 적자는 중앙재정이 보전",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_pboc_law",
+        "loc": "제39조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_pboc_bond_agent",
+    "from": "mof",
+    "to": "pboc",
+    "layer": "money",
+    "subtype": "agent",
+    "label": "인민은행은 재정부문을 대리해 금융기구에 국채·기타 정부채를 발행·상환 조직할 수 있음. 단, 정부 재정 당좌대월과 국채 직접 인수·총액 인수는 금지",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_pboc_law",
+        "loc": "제25조; 제29조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_si_agency_mohrss",
+    "from": "mohrss",
+    "to": "si_agency",
+    "layer": "supervise",
+    "subtype": "establish",
+    "label": "국무원 사회보험행정부문이 전국 사회보험 관리. 경판기관은 사회보험행정부문·편제관리기관의 승인을 받아 분지기구를 둘 수 있음",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_social_insurance_law",
+        "loc": "제7조; 제72조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_si_committee_agency",
+    "from": "si_supervise_committee",
+    "to": "si_agency",
+    "layer": "check",
+    "subtype": "inspect",
+    "label": "감독위원회가 기금 수지·관리·투자 상황을 파악, 경판기관은 정기 보고 의무. 위법에 대한 처리 건의권",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_social_insurance_law",
+        "loc": "제80조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_si_pay_pension",
+    "from": "people",
+    "to": "si_fund_pension",
+    "layer": "tax",
+    "subtype": "pay",
+    "label": "양로보험료: 사용자는 임금총액의 일정 비율, 직원은 본인 임금의 일정 비율을 납부(국가 규정 비율). 통합기금과 개인계정으로 기재 (원천징수는 사용자, 징수는 통일 징수)",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_social_insurance_law",
+        "loc": "제10~12조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_si_pay_medical",
+    "from": "people",
+    "to": "si_fund_medical",
+    "layer": "tax",
+    "subtype": "pay",
+    "label": "의료보험료: 사용자와 직원이 국가 규정에 따라 공동 납부 (원천징수는 사용자, 징수는 통일 징수)",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_social_insurance_law",
+        "loc": "제23조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_si_pay_injury",
+    "from": "people",
+    "to": "si_fund_injury",
+    "layer": "tax",
+    "subtype": "pay",
+    "label": "공상보험료: 사용자만 임금총액에 경판기관이 정한 요율을 곱해 납부(직원은 불납) (원천징수는 사용자, 징수는 통일 징수)",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_social_insurance_law",
+        "loc": "제33조; 제35조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_si_pay_unemp",
+    "from": "people",
+    "to": "si_fund_unemp",
+    "layer": "tax",
+    "subtype": "pay",
+    "label": "실업보험료: 사용자와 직원이 국가 규정에 따라 공동 납부 (원천징수는 사용자, 징수는 통일 징수)",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_social_insurance_law",
+        "loc": "제44조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_si_pay_maternity",
+    "from": "people",
+    "to": "si_fund_maternity",
+    "layer": "tax",
+    "subtype": "pay",
+    "label": "생육보험료: 사용자만 국가 규정에 따라 납부(직원은 불납) (원천징수는 사용자, 징수는 통일 징수)",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_social_insurance_law",
+        "loc": "제53조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_si_payout_pension",
+    "from": "si_fund_pension",
+    "to": "people",
+    "layer": "money",
+    "subtype": "payout",
+    "label": "양로보험 급여: 기본양로금(통합양로금+개인계정양로금), 사망 시 장례보조·유족연금 지급",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_social_insurance_law",
+        "loc": "제15~17조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_si_payout_medical",
+    "from": "si_fund_medical",
+    "to": "people",
+    "layer": "money",
+    "subtype": "payout",
+    "label": "의료보험 급여: 목록 범위 의료비 중 기금 지급분을 경판기관이 의료기관·약품 판매 단위와 직접 결제",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_social_insurance_law",
+        "loc": "제28~29조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_si_payout_injury",
+    "from": "si_fund_injury",
+    "to": "people",
+    "layer": "money",
+    "subtype": "payout",
+    "label": "공상보험 급여: 치료비·재활비·상병수당·산재 사망 보조금 등 지급",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_social_insurance_law",
+        "loc": "제38조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_si_payout_unemp",
+    "from": "si_fund_unemp",
+    "to": "people",
+    "layer": "money",
+    "subtype": "payout",
+    "label": "실업보험 급여: 가입 1년 이상 비자발 실직자에게 가입 기간에 따라 12·18·24개월 한도로 지급",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_social_insurance_law",
+        "loc": "제45~46조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_si_payout_maternity",
+    "from": "si_fund_maternity",
+    "to": "people",
+    "layer": "money",
+    "subtype": "payout",
+    "label": "생육보험 급여: 생육 의료비와 생육수당 지급",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_social_insurance_law",
+        "loc": "제54~56조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_si_subsidy_pension",
+    "from": "budget_general",
+    "to": "si_fund_pension",
+    "layer": "money",
+    "subtype": "subsidy",
+    "label": "기본양로보험기금 지급 부족 시 정부가 보조(현급 이상 정부). 국유기업·사업단위 직원의 가입 전 간주 가입 기간 보험료는 정부 부담",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_social_insurance_law",
+        "loc": "제13조; 제65조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_si_ncsf_fund",
+    "from": "budget_central",
+    "to": "ncsf",
+    "layer": "money",
+    "subtype": "fund",
+    "label": "전국사회보장기금은 중앙재정 예산 배정과 국무원이 승인한 기타 방식의 자금으로 구성",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_social_insurance_law",
+        "loc": "제71조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_si_npcsc_oversight",
+    "from": "npcsc",
+    "to": "budget_social_insurance",
+    "layer": "check",
+    "subtype": "inspect",
+    "label": "각급 인민대표대회 상무위가 본급 정부의 사회보험기금 수지·관리·투자·감독검사 전문 업무 보고를 청취·심의하고 집행 점검(执法检查)",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_social_insurance_law",
+        "loc": "제76조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_si_audit_oversight",
+    "from": "audit",
+    "to": "budget_social_insurance",
+    "layer": "check",
+    "subtype": "audit",
+    "label": "재정부문·감사기관이 각자 직책에 따라 기금 수지·관리·투자 감독",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_social_insurance_law",
+        "loc": "제78조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_si_mof_oversight",
+    "from": "mof",
+    "to": "budget_social_insurance",
+    "layer": "check",
+    "subtype": "inspect",
+    "label": "재정부문의 감독 (사회보험행정부문도 기금 감독검사와 처분 권한)",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_social_insurance_law",
+        "loc": "제78~79조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_si_mohrss_oversight",
+    "from": "mohrss",
+    "to": "budget_social_insurance",
+    "layer": "supervise",
+    "subtype": "inspect",
+    "label": "사회보험행정부문이 기금 수지·관리·투자 감독검사, 자료 열람·복사, 횡령 행위 제지·시정 명령, 결과 정기 공개",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_social_insurance_law",
+        "loc": "제79조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_ncsf_mof",
+    "from": "mof",
+    "to": "ncsf",
+    "layer": "check",
+    "subtype": "inspect",
+    "label": "국무원 재정부문·사회보험행정부문·감사기관이 전국사회보장기금 수지·관리·투자 운영 감독",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_social_insurance_law",
+        "loc": "제71조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_ncsf_mohrss",
+    "from": "mohrss",
+    "to": "ncsf",
+    "layer": "check",
+    "subtype": "inspect",
+    "label": "국무원 재정부문·사회보험행정부문·감사기관이 전국사회보장기금 수지·관리·투자 운영 감독",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_social_insurance_law",
+        "loc": "제71조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_ncsf_audit",
+    "from": "audit",
+    "to": "ncsf",
+    "layer": "check",
+    "subtype": "inspect",
+    "label": "국무원 재정부문·사회보험행정부문·감사기관이 전국사회보장기금 수지·관리·투자 운영 감독",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_social_insurance_law",
+        "loc": "제71조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_si_collect_sat_pension",
+    "from": "sat",
+    "to": "si_fund_pension",
+    "layer": "money",
+    "subtype": "route",
+    "label": "2018 기구개혁 방안은 기본 양로·기본 의료·실업보험 등 사회보험료를 세무부문이 통일 징수하도록 정함(양로보험료 징수 경로). 개편 전에는 사회보험 경판기구가 징수. 법 제59조는 '통일 징수'만 규정",
+    "basis": "decree",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_reform_2018",
+        "loc": "제46항"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_si_collect_sat_medical",
+    "from": "sat",
+    "to": "si_fund_medical",
+    "layer": "money",
+    "subtype": "route",
+    "label": "2018 기구개혁 방안은 기본 양로·기본 의료·실업보험 등 사회보험료를 세무부문이 통일 징수하도록 정함(의료보험료 징수 경로). 개편 전에는 사회보험 경판기구가 징수. 법 제59조는 '통일 징수'만 규정",
+    "basis": "decree",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_reform_2018",
+        "loc": "제46항"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_si_collect_sat_unemp",
+    "from": "sat",
+    "to": "si_fund_unemp",
+    "layer": "money",
+    "subtype": "route",
+    "label": "2018 기구개혁 방안은 기본 양로·기본 의료·실업보험 등 사회보험료를 세무부문이 통일 징수하도록 정함(실업보험료 징수 경로). 개편 전에는 사회보험 경판기구가 징수. 법 제59조는 '통일 징수'만 규정",
+    "basis": "decree",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_reform_2018",
+        "loc": "제46항"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_si_nhsa_medical",
+    "from": "nhsa",
+    "to": "si_fund_medical",
+    "layer": "supervise",
+    "subtype": "inspect",
+    "label": "국가의료보장국이 의료보험·생육보험·의료구조 제도의 정책·규획·표준을 세우고 관련 의료보장기금을 감독관리(인력자원사회보장부의 직능을 이전)",
+    "basis": "decree",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_reform_2018",
+        "loc": "제39항"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_si_nhsa_maternity",
+    "from": "nhsa",
+    "to": "si_fund_maternity",
+    "layer": "supervise",
+    "subtype": "inspect",
+    "label": "생육보험 제도를 국가의료보장국이 맡아 관련 기금을 감독관리(2018 방안 제39항, 인력자원사회보장부의 생육보험 직능 이전)",
+    "basis": "decree",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_reform_2018",
+        "loc": "제39항"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_si_mof_ncsf_2018",
+    "from": "mof",
+    "to": "ncsf",
+    "layer": "supervise",
+    "subtype": "establish",
+    "label": "전국사회보장기금이사회의 소속을 국무원 직속에서 재정부 관리로 조정. 기금 안전·보값증식의 주체 책임을 지는 기금 투자운영기구(행정 급별 미명시)",
+    "basis": "decree",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_reform_2018",
+        "loc": "제45항"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_ccp_congress_cc",
+    "from": "ccp_congress",
+    "to": "ccp_cc",
+    "layer": "appoint",
+    "subtype": "elect",
+    "label": "중앙위 선거",
+    "basis": "rule",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_charter",
+        "loc": "제20조(5)"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_ccp_congress_ccdi",
+    "from": "ccp_congress",
+    "to": "ccp_ccdi",
+    "layer": "appoint",
+    "subtype": "elect",
+    "label": "중앙기율검사위 선거",
+    "basis": "rule",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_charter",
+        "loc": "제20조(6)"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_ccp_cc_politburo",
+    "from": "ccp_cc",
+    "to": "ccp_politburo",
+    "layer": "appoint",
+    "subtype": "elect",
+    "label": "정치국·상무위·총서기 선거 (전체회의)",
+    "basis": "rule",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_charter",
+        "loc": "제23조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_ccp_pbsc_secretariat",
+    "from": "ccp_pbsc",
+    "to": "ccp_secretariat",
+    "layer": "appoint",
+    "subtype": "appoint",
+    "label": "서기처 성원 지명 (중앙위 전체회의 통과)",
+    "basis": "rule",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_charter",
+        "loc": "제23조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_ccp_cc_cmc",
+    "from": "ccp_cc",
+    "to": "ccp_cmc",
+    "layer": "appoint",
+    "subtype": "appoint",
+    "label": "당 중앙군사위 구성원 결정",
+    "basis": "rule",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_charter",
+        "loc": "제23조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_ccp_politburo_cc",
+    "from": "ccp_politburo",
+    "to": "ccp_cc",
+    "layer": "check",
+    "subtype": "report",
+    "label": "정치국은 중앙위 전체회의에 보고·감독 수용",
+    "basis": "rule",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_charter",
+        "loc": "제22조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_ccp_cc_ccdi",
+    "from": "ccp_cc",
+    "to": "ccp_ccdi",
+    "layer": "supervise",
+    "subtype": "direct",
+    "label": "중앙기율검사위는 중앙위 영도 아래 활동",
+    "basis": "rule",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_charter",
+        "loc": "제45조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_ccp_ccdi_cc",
+    "from": "ccp_ccdi",
+    "to": "ccp_cc",
+    "layer": "check",
+    "subtype": "inspect",
+    "label": "기율검사위는 당내 감독 전문기관 — 당 조직·영도간부의 권력 행사 감독 (위원 처분은 상무위 심의 거쳐 중앙 승인)",
+    "basis": "rule",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_charter",
+        "loc": "제42조; 제46조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_ccp_ccdi_state_council",
+    "from": "ccp_ccdi",
+    "to": "state_council",
+    "layer": "supervise",
+    "subtype": "dispatch",
+    "label": "당·국가기관에 기율검사조 전면 파견",
+    "basis": "rule",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_charter",
+        "loc": "제45조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_ccp_groups_ccp",
+    "from": "ccp",
+    "to": "ccp_party_groups",
+    "layer": "appoint",
+    "subtype": "appoint",
+    "label": "당조 성원은 설립을 승인한 당조직이 결정, 당조는 그 조직에 복종",
+    "basis": "rule",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_charter",
+        "loc": "제49조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_ccp_cyl",
+    "from": "ccp_cc",
+    "to": "ccp_cyl",
+    "layer": "supervise",
+    "subtype": "lead",
+    "label": "공청단 중앙위는 당 중앙위 영도를 받음",
+    "basis": "rule",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_charter",
+        "loc": "제51조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_groups_state_council",
+    "from": "ccp_party_groups",
+    "to": "state_council",
+    "layer": "supervise",
+    "subtype": "lead",
+    "label": "당조 → 국무원(정부): 현급 이상 국무원에 당조를 일반적으로 설치(당조는 비당 조직 영도기관에서 영도 작용)",
+    "basis": "practice",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_party_group_reg",
+        "loc": "제2·6·7조"
+      },
+      {
+        "id": "src_cn_ccp_charter",
+        "loc": "제48조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_groups_npcsc",
+    "from": "ccp_party_groups",
+    "to": "npcsc",
+    "layer": "supervise",
+    "subtype": "lead",
+    "label": "당조 → 전인대 상무위: 현급 이상 전인대 상무위에 당조를 일반적으로 설치(당조는 비당 조직 영도기관에서 영도 작용)",
+    "basis": "practice",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_party_group_reg",
+        "loc": "제2·6·7조"
+      },
+      {
+        "id": "src_cn_ccp_charter",
+        "loc": "제48조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_groups_spc",
+    "from": "ccp_party_groups",
+    "to": "spc",
+    "layer": "supervise",
+    "subtype": "lead",
+    "label": "당조 → 최고법원: 현급 이상 최고법원에 당조를 일반적으로 설치(당조는 비당 조직 영도기관에서 영도 작용)",
+    "basis": "practice",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_party_group_reg",
+        "loc": "제2·6·7조"
+      },
+      {
+        "id": "src_cn_ccp_charter",
+        "loc": "제48조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_groups_spp",
+    "from": "ccp_party_groups",
+    "to": "spp",
+    "layer": "supervise",
+    "subtype": "lead",
+    "label": "당조 → 최고검찰원: 현급 이상 최고검찰원에 당조를 일반적으로 설치(당조는 비당 조직 영도기관에서 영도 작용)",
+    "basis": "practice",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_party_group_reg",
+        "loc": "제2·6·7조"
+      },
+      {
+        "id": "src_cn_ccp_charter",
+        "loc": "제48조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_g_county_township",
+    "from": "party_county_cttee",
+    "to": "party_township_cttee",
+    "layer": "supervise",
+    "subtype": "lead",
+    "label": "신설·철폐와 책임자 조동·지정은 상급 당조직이 결정, 서기·부서기는 상급 승인. 상급은 하급이 정상적으로 직권을 행사하도록 보장하고 하급이 처리할 사항에는 특별한 사정이 없으면 간섭하지 않음",
+    "basis": "rule",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_charter",
+        "loc": "제13·15·31조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_g_township_admin",
+    "from": "party_township_cttee",
+    "to": "admin_township",
+    "layer": "supervise",
+    "subtype": "pair",
+    "label": "같은 급 평행 짝: 향·진·가도 당 기층위원회가 본 지역 기층 각종 조직을 통일 영도하고 행정조직·경제조직·자치조직의 직권 행사를 지지·보장",
+    "basis": "rule",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_charter",
+        "loc": "제33조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_g_village_committees",
+    "from": "party_village_org",
+    "to": "village_committees",
+    "layer": "supervise",
+    "subtype": "lead",
+    "label": "촌·사구 당조직이 본 지역 기층 조직·업무를 통일 영도하고 군중자치조직이 직권을 충분히 행사하도록 지지·보장",
+    "basis": "rule",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_charter",
+        "loc": "제33조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_g_township_village",
+    "from": "party_township_cttee",
+    "to": "party_village_org",
+    "layer": "supervise",
+    "subtype": "lead",
+    "label": "가도·향·진 기층위원회와 촌·사구 당조직은 함께 본 지역 기층 거버넌스를 이끎. 상급 당조직이 기층조직의 설립·조정·서기 승인",
+    "basis": "rule",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_charter",
+        "loc": "제13·31·33조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_g_village_branch",
+    "from": "party_village_org",
+    "to": "party_branch",
+    "layer": "supervise",
+    "subtype": "lead",
+    "label": "지부는 기초조직으로 지부대회가 입당·처분을 논의, 상급 기층위원회가 처분 승인",
+    "basis": "rule",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_charter",
+        "loc": "제34·42조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_g_organ_branch_party_group",
+    "from": "ccp_party_groups",
+    "to": "party_organ_branch",
+    "layer": "supervise",
+    "subtype": "lead",
+    "label": "당조는 영도기관과 직속 단위 당조직의 업무를 영도. 기관 기층 당조직은 업무 영도 없이 당원 관리·감독을 담당",
+    "basis": "rule",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_charter",
+        "loc": "제33·48조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_g_regional_prov",
+    "from": "party_prov_cttee",
+    "to": "party_regional_office",
+    "layer": "supervise",
+    "subtype": "establish",
+    "label": "성·자치구 당위가 몇 개 현·시 범위에 대표기관(지구위원회)을 파견하고 위임 범위에서 영도",
+    "basis": "rule",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_charter",
+        "loc": "제13·29조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_g_inspect_prov",
+    "from": "ccp_cc",
+    "to": "party_prov_cttee",
+    "layer": "check",
+    "subtype": "inspect",
+    "label": "당 중앙은 순시제도를 실시, 한 임기 안에 관리하는 지방·부문·기업사업단위 당조직에 순시 전면 커버(중앙 관련 부문·국가기관 당조도 필요에 따라 순시)",
+    "basis": "rule",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_charter",
+        "loc": "제14조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_g_inspect_pref",
+    "from": "party_prov_cttee",
+    "to": "party_pref_cttee",
+    "layer": "check",
+    "subtype": "inspect",
+    "label": "성·자치구·직할시 당위가 순시제도를 실시해 관리하는 지방·부문·기업사업단위 당조직에 순시 전면 커버",
+    "basis": "rule",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_charter",
+        "loc": "제14조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_g_inspect_county",
+    "from": "party_pref_cttee",
+    "to": "party_county_cttee",
+    "layer": "check",
+    "subtype": "inspect",
+    "label": "시(지·주·맹)·현(시·구·기) 당위는 순찰(巡察) 제도를 설치. 지급 당위가 현급을 포함한 하급을 순찰",
+    "basis": "rule",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_charter",
+        "loc": "제14조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_g_ccdi_local",
+    "from": "ccp_ccdi",
+    "to": "party_local_standing",
+    "layer": "check",
+    "subtype": "inspect",
+    "label": "지방 각급·기층 기율검사위원회는 같은 급 당위와 상급 기율위의 이중 영도. 같은 급 당·국가기관에 기율검사조 전면 파견(조장은 피파견 단위 당 영도조직 회의 참석)",
+    "basis": "rule",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_charter",
+        "loc": "제45·46조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_pl_cc_prov",
+    "from": "ccp_cc",
+    "to": "party_prov_cttee",
+    "layer": "supervise",
+    "subtype": "lead",
+    "label": "지방위원회는 당 중앙의 권위와 집중통일영도를 수호하고 그 결정에 복종. 지방 어떤 업무 배치도 당 중앙 정신 관철이 전제. 연 1회 전면 업무 보고",
+    "basis": "rule",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_local_reg",
+        "loc": "제4·15조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_pl_prov_pref",
+    "from": "party_prov_cttee",
+    "to": "party_pref_cttee",
+    "layer": "supervise",
+    "subtype": "lead",
+    "label": "상급 당위가 하급 위원 임명·해임, 서기·부서기·상무위 위원 승인·조정(임기 중 상무위 정원의 1/2 한도), 하급 당위 상무위 평가",
+    "basis": "rule",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_local_reg",
+        "loc": "제7·8·29조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_pl_pref_county",
+    "from": "party_pref_cttee",
+    "to": "party_county_cttee",
+    "layer": "supervise",
+    "subtype": "lead",
+    "label": "지급 당위가 현급 당위를 같은 방식으로 지도(상급 당위의 승인·평가·임면)",
+    "basis": "rule",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_local_reg",
+        "loc": "제7·8·29조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_pl_prov_admin",
+    "from": "party_prov_cttee",
+    "to": "admin_province",
+    "layer": "supervise",
+    "subtype": "pair",
+    "label": "같은 급 평행 짝: 성급 당위가 본급 인대·정부·정협·감찰위·법원·검찰원을 영도·협조(위원에 정부 구성원, 인대상무위·정협·법원·검찰원 주요 책임자 포함)",
+    "basis": "rule",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_local_reg",
+        "loc": "제5(5)·7·25조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_pl_pref_admin",
+    "from": "party_pref_cttee",
+    "to": "admin_prefecture",
+    "layer": "supervise",
+    "subtype": "pair",
+    "label": "같은 급 평행 짝: 지급 당위가 본급 인대·정부·정협·감찰위·법원·검찰원을 영도·협조",
+    "basis": "rule",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_local_reg",
+        "loc": "제5(5)·7·25조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_pl_county_admin",
+    "from": "party_county_cttee",
+    "to": "admin_county",
+    "layer": "supervise",
+    "subtype": "pair",
+    "label": "같은 급 평행 짝: 현급 당위가 본급 인대·정부·정협·감찰위·법원·검찰원을 영도·협조",
+    "basis": "rule",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_local_reg",
+        "loc": "제5(5)·7·25조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_pl_deputy_gov",
+    "from": "party_local_deputy_sec",
+    "to": "local_gov_all",
+    "layer": "supervise",
+    "subtype": "dual",
+    "label": "정부 정직을 맡은 당위 부서기가 정부 업무 전면을 주관하고 정부 당조 활동 조직 (겸임)",
+    "basis": "rule",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_local_reg",
+        "loc": "제12조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_pl_group_report",
+    "from": "ccp_party_groups",
+    "to": "party_local_standing",
+    "layer": "check",
+    "subtype": "report",
+    "label": "같은 급 당위 상무위가 인대상무위·정부·정협·법원·검찰원 당조와 기율검사·감찰위의 업무 보고 청취. 현급 이상 이들 당조는 본급 당위에 업무 보고",
+    "basis": "rule",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_local_reg",
+        "loc": "제11(7)조; 당조조례 제26조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_pl_rec_gov",
+    "from": "party_local_standing",
+    "to": "local_gov_all",
+    "layer": "appoint",
+    "subtype": "recommend",
+    "label": "간부 관리 권한에 따라 간부를 임면·관리하고 지방 국가기관·정협·인민단체·국유기업사업단위에 중요 간부를 추천",
+    "basis": "rule",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_local_reg",
+        "loc": "제5(4)·11(8)조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_pl_rec_npc",
+    "from": "party_local_standing",
+    "to": "local_npc_all",
+    "layer": "appoint",
+    "subtype": "recommend",
+    "label": "지방 국가기관(인대) 포함 중요 간부 추천. 법정 절차로 당 주장이 지방성 법규·정령이 되도록 함",
+    "basis": "rule",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_local_reg",
+        "loc": "제5(2)(4)조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_pl_rec_courts",
+    "from": "party_local_standing",
+    "to": "local_courts_all",
+    "layer": "appoint",
+    "subtype": "recommend",
+    "label": "지방 국가기관(법원) 중요 간부 추천, 법원이 법에 따라 독립 업무 수행하도록 지지·보장",
+    "basis": "rule",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_local_reg",
+        "loc": "제5(4)(5)조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_pl_rec_proc",
+    "from": "party_local_standing",
+    "to": "local_procuratorates_all",
+    "layer": "appoint",
+    "subtype": "recommend",
+    "label": "지방 국가기관(검찰원) 중요 간부 추천, 검찰원이 법에 따라 독립 업무 수행하도록 지지·보장",
+    "basis": "rule",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_local_reg",
+        "loc": "제5(4)(5)조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_pg_local_npc",
+    "from": "ccp_party_groups",
+    "to": "local_npc_all",
+    "layer": "supervise",
+    "subtype": "lead",
+    "label": "현급 이상 인대상무위에 일반적으로 당조 설치(시급 이상은 기관당조도). 당조는 당이 비당 조직에 영도를 실시하는 중요 조직 형식",
+    "basis": "rule",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_party_group_reg",
+        "loc": "제2·7(1)·10조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_pg_local_gov",
+    "from": "ccp_party_groups",
+    "to": "local_gov_all",
+    "layer": "supervise",
+    "subtype": "lead",
+    "label": "현급 이상 정부에 일반적으로 당조 설치. 당조 서기는 보통 본 단위 영도 주요 책임자",
+    "basis": "rule",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_party_group_reg",
+        "loc": "제7(1)·14조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_pg_local_courts",
+    "from": "ccp_party_groups",
+    "to": "local_courts_all",
+    "layer": "supervise",
+    "subtype": "lead",
+    "label": "현급 이상 법원에 일반적으로 당조 설치",
+    "basis": "rule",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_party_group_reg",
+        "loc": "제7(1)조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_pg_local_proc",
+    "from": "ccp_party_groups",
+    "to": "local_procuratorates_all",
+    "layer": "supervise",
+    "subtype": "lead",
+    "label": "현급 이상 검찰원에 일반적으로 당조 설치",
+    "basis": "rule",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_party_group_reg",
+        "loc": "제7(1)조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_pg_depts_gov",
+    "from": "ccp_party_groups",
+    "to": "pg_gov_depts",
+    "layer": "supervise",
+    "subtype": "lead",
+    "label": "정부 업무부문·파출기관·직속사업단위 당조는 정부 당조의 지도·독촉을 받음. 부문이 관리하는 단위 당조는 부문 당조의 지도·독촉",
+    "basis": "rule",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_party_group_reg",
+        "loc": "제24(2)(3)조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_pg_depts_orgs",
+    "from": "pg_gov_depts",
+    "to": "state_council_depts",
+    "layer": "supervise",
+    "subtype": "lead",
+    "label": "국무원 각 부·위원회 등 업무부문의 영도기관에 설치된 당조가 본 단위 업무와 당 건설을 영도(방향·대국·보장)",
+    "basis": "rule",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_party_group_reg",
+        "loc": "제2·7(2)·16조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_pg_soe_central",
+    "from": "pg_soe",
+    "to": "soe_central",
+    "layer": "supervise",
+    "subtype": "dual",
+    "label": "중관기업 영도기관에 당조 설치. 중대 경영관리 사항은 당조 토론을 거친 뒤 이사회·경리층이 결정(국유기업법·공사법과 정관에 맞춤)",
+    "basis": "rule",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_party_group_reg",
+        "loc": "제7(4)·20조"
+      },
+      {
+        "id": "src_cn_ccp_charter",
+        "loc": "제33조 (국유기업 당위(당조)는 방향·대국·보장 영도 작용, 중대사항 논의·결정)"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_pg_sasac_party",
+    "from": "sasac_party_cttee",
+    "to": "pg_soe",
+    "layer": "supervise",
+    "subtype": "lead",
+    "label": "국무원 국자위 당위가 중관기업 당건 일상 관리 책임",
+    "basis": "rule",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_party_group_reg",
+        "loc": "제24조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_pg_org_sasac_party",
+    "from": "ccp_org",
+    "to": "sasac_party_cttee",
+    "layer": "supervise",
+    "subtype": "lead",
+    "label": "중앙조직부가 전국 국유기업 당건 업무를 거시 지도하고 국자위 당위와 함께 중관기업 당건 구체 지도",
+    "basis": "rule",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_party_group_reg",
+        "loc": "제24조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_pg_sasac_dual",
+    "from": "sasac_party_cttee",
+    "to": "sasac",
+    "layer": "supervise",
+    "subtype": "dual",
+    "label": "국무원 국자위 당위와 국자위(정부 기관)는 같은 단위의 당·정 쌍둥이 조직",
+    "basis": "rule",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_party_group_reg",
+        "loc": "제24조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_c_ccdi_supervision",
+    "from": "ccp_ccdi",
+    "to": "supervision",
+    "layer": "supervise",
+    "subtype": "dual",
+    "label": "국가감찰위는 중앙기율위와 합서 근무: 한 벌의 업무기구, 두 개의 기관 명칭(纪检·监察 두 직책). 국가감찰위는 전인대가 구성",
+    "basis": "rule",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_reform_2018",
+        "loc": "(一)"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_c_org_staffing",
+    "from": "ccp_org",
+    "to": "cc_staffing",
+    "layer": "supervise",
+    "subtype": "dual",
+    "label": "중앙기구편제위 판공실은 중앙기구편제위의 사무기구로서 중앙조직부 归口 관리",
+    "basis": "rule",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_reform_2018",
+        "loc": "(九)"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_c_uf_seac",
+    "from": "ccp_uf",
+    "to": "seac",
+    "layer": "supervise",
+    "subtype": "lead",
+    "label": "국가민족사무위를 중앙통전부 归口 영도. 국가민족사무위는 여전히 국무원 구성부처. 통전부가 종교·화교 업무도 통일 관리(국가종교사무국·국무원 교무판공실 흡수)",
+    "basis": "rule",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_reform_2018",
+        "loc": "(十三)(十四)(十五)"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_c_publicity_cmg",
+    "from": "ccp_publicity",
+    "to": "cmg",
+    "layer": "supervise",
+    "subtype": "lead",
+    "label": "중앙라디오텔레비전총국(국무원 직속 사업단위)은 중앙선전부 归口 영도. 선전부가 신문출판·영화 관리 통일(국가신문출판서·국가영화국 간판)",
+    "basis": "rule",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_reform_2018",
+        "loc": "(十一)(十二)(三十六)"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_c_cac_office",
+    "from": "cc_cyber_cttee",
+    "to": "ccp_cac",
+    "layer": "supervise",
+    "subtype": "establish",
+    "label": "중앙사이버안전·정보화위의 사무기구가 판공실",
+    "basis": "rule",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_reform_2018",
+        "loc": "(四)"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_c_law_moj",
+    "from": "cc_law",
+    "to": "moj",
+    "layer": "supervise",
+    "subtype": "dual",
+    "label": "중앙전면의법치국위 판공실을 사법부에 설치",
+    "basis": "rule",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_reform_2018",
+        "loc": "(二)"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_c_audit_audit",
+    "from": "cc_audit",
+    "to": "audit",
+    "layer": "supervise",
+    "subtype": "dual",
+    "label": "중앙심계위 판공실을 심계서에 설치",
+    "basis": "rule",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_reform_2018",
+        "loc": "(三)"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_c_tech_most",
+    "from": "cc_tech",
+    "to": "most",
+    "layer": "supervise",
+    "subtype": "dual",
+    "label": "중앙과학기술위 사무기구 직책을 재편된 과학기술부가 통째로 담당",
+    "basis": "rule",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_reform_2023",
+        "loc": "(三)"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_c_edu_moe",
+    "from": "cc_edu",
+    "to": "moe",
+    "layer": "supervise",
+    "subtype": "dual",
+    "label": "중앙교육공작영도소조 비서조를 교육부에 설치",
+    "basis": "rule",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_reform_2018",
+        "loc": "(五)"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_c_finance_work",
+    "from": "cc_finance_work",
+    "to": "cc_finance",
+    "layer": "supervise",
+    "subtype": "dual",
+    "label": "중앙금융공작위는 중앙금융위 판공실과 합서 근무",
+    "basis": "rule",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_reform_2023",
+        "loc": "(二)"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_c_social_xinfang",
+    "from": "cc_social_work",
+    "to": "xinfang",
+    "layer": "supervise",
+    "subtype": "lead",
+    "label": "중앙사회공작부가 국가신방국을 통일 영도. 국가신방국은 국무원 직속기구로 전환",
+    "basis": "rule",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_reform_2023",
+        "loc": "(四)"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_c_nsc_politburo",
+    "from": "cc_nsc",
+    "to": "ccp_politburo",
+    "layer": "check",
+    "subtype": "report",
+    "label": "중앙국가안전위는 중앙정치국·상무위에 책임지고 보고",
+    "basis": "rule",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_nsc_2014",
+        "loc": "정치국 회의 보도(2014-01-24)"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_sc_pg_premier",
+    "from": "sc_party_group",
+    "to": "state_council",
+    "layer": "supervise",
+    "subtype": "dual",
+    "label": "국무원 총리가 국무원 당조 서기를 겸임(당정 겸직). 총리가 당조 회의를 주재하고 국무원 업무에 당 영도를 관철",
+    "basis": "practice",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_sc_party_group_2026",
+        "loc": "본문 첫 문단"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_sc_pg_depts",
+    "from": "sc_party_group",
+    "to": "pg_gov_depts",
+    "layer": "supervise",
+    "subtype": "lead",
+    "label": "정부 업무부문 당조는 정부 당조의 지도·독촉을 받음. 국무원 당조 → 국무원 각 부문 당조",
+    "basis": "rule",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_ccp_party_group_reg",
+        "loc": "제24(2)조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_soe_sc_sasac",
+    "from": "state_council",
+    "to": "sasac",
+    "layer": "supervise",
+    "subtype": "establish",
+    "label": "국무원 국유자산감독관리기구는 본급 정부의 위임에 따라 정부를 대표해 국가출자기업에 출자자 직책을 수행. 필요하면 다른 부문·기구에 위임도 가능",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_soe_law",
+        "loc": "제11조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_soe_sasac_central",
+    "from": "sasac",
+    "to": "soe_central",
+    "layer": "supervise",
+    "subtype": "investor",
+    "label": "출자자 권리: 자산 수익·중대 결정 참여·관리자 선택. 정관 제정·참여, 위임 주주대표 지시, 기업 경영 불간섭(출자자 직책 외)",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_soe_law",
+        "loc": "제12~14조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_soe_sasac_appoint",
+    "from": "sasac",
+    "to": "soe_central",
+    "layer": "appoint",
+    "subtype": "appoint",
+    "label": "국유독자기업 경리·재무책임자, 국유독자회사 이사장·이사·감사회 주석·감사를 임면. 지배·참여회사는 주주총회에 이사·감사 후보 제출. 연간·임기 업적 평가와 보수 기준 결정",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_soe_law",
+        "loc": "제22조; 제27조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_soe_sasac_report",
+    "from": "sasac",
+    "to": "state_council",
+    "layer": "check",
+    "subtype": "report",
+    "label": "출자자 직책 기구는 본급 정부에 책임지고 이행 상황·국유자산 총량·구조·수익을 보고하며 정부의 감독·평가를 받음. 중요 사항은 정부 승인을 받아야 함",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_soe_law",
+        "loc": "제12조; 제15조; 제34조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_soe_dividend",
+    "from": "soe_central",
+    "to": "budget_soe_capital",
+    "layer": "money",
+    "subtype": "dividend",
+    "label": "국가출자기업은 정관에 따라 출자자에게 이윤 분배. 국가가 받는 이윤·국유자산 양도수입·청산수입이 국유자본경영예산의 수입",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_soe_law",
+        "loc": "제18조; 제59조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_soe_budget_proposal",
+    "from": "sasac",
+    "to": "mof",
+    "layer": "supervise",
+    "subtype": "budget",
+    "label": "출자자 직책 기구는 재정부문에 자기 관할 국유자본경영예산 건의안을 제출, 재정부문이 예산 초안을 편성",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_soe_law",
+        "loc": "제61조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_soe_budget_mof",
+    "from": "mof",
+    "to": "budget_soe_capital",
+    "layer": "supervise",
+    "subtype": "budget",
+    "label": "국무원·지방 재정부문이 국유자본경영예산 초안 편성. 예산은 연도별 단독 편성하고 본급 정부 예산에 편입해 인민대표대회 비준. 지출은 수입 범위, 적자 불가",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_soe_law",
+        "loc": "제60~61조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_soe_npcsc",
+    "from": "npcsc",
+    "to": "sasac",
+    "layer": "check",
+    "subtype": "inspect",
+    "label": "각급 인민대표대회 상무위는 본급 정부의 출자자 직책 이행·국유자산 감독관리 상황에 대한 전문 업무 보고를 청취·심의하고 집행 점검",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_soe_law",
+        "loc": "제63조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_soe_audit",
+    "from": "audit",
+    "to": "soe_central",
+    "layer": "check",
+    "subtype": "audit",
+    "label": "감사기관은 국유자본경영예산 집행과 감사 대상인 국가출자기업을 감사. 출자자 직책 기구 이행도 정부가 감독",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_soe_law",
+        "loc": "제64~65조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_soe_local_sasac",
+    "from": "sasac_local",
+    "to": "soe_local",
+    "layer": "supervise",
+    "subtype": "investor",
+    "label": "지방 국유자산 감독기구가 지방 국가출자기업에 본급 정부를 대표해 출자자 직책을 수행",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_soe_law",
+        "loc": "제4조; 제11조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_soe_sasac_local_link",
+    "from": "sasac",
+    "to": "sasac_local",
+    "layer": "supervise",
+    "subtype": "establish",
+    "label": "지방 국유자산 감독기구는 국무원의 규정에 따라 지방정부가 설치(국무원은 설치 규정 제정). 지휘 관계가 아니라 본급 정부 소속",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cn_soe_law",
+        "loc": "제11조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "h_admin_province",
+    "from": "local_gov_all",
+    "to": "admin_province",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "constitution"
+  },
+  {
+    "id": "h_admin_prefecture",
+    "from": "admin_province",
+    "to": "admin_prefecture",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "constitution"
+  },
+  {
+    "id": "h_admin_county",
+    "from": "admin_prefecture",
+    "to": "admin_county",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "constitution"
+  },
+  {
+    "id": "h_admin_township",
+    "from": "admin_county",
+    "to": "admin_township",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "constitution"
+  },
+  {
+    "id": "h_admin_sar",
+    "from": "local_gov_all",
+    "to": "admin_sar",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "constitution"
+  },
+  {
+    "id": "h_autonomous_all",
+    "from": "local_gov_all",
+    "to": "autonomous_all",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "constitution"
+  },
+  {
+    "id": "h_village_committees",
+    "from": "admin_township",
+    "to": "village_committees",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "constitution"
+  },
+  {
+    "id": "h_budget_central",
+    "from": "state_council",
+    "to": "budget_central",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_state_treasury",
+    "from": "pboc",
+    "to": "state_treasury",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_npcsc",
+    "from": "npc",
+    "to": "npcsc",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "constitution"
+  },
+  {
+    "id": "h_npc_committees",
+    "from": "npc",
+    "to": "npc_committees",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "constitution"
+  },
+  {
+    "id": "h_state_council_depts",
+    "from": "state_council",
+    "to": "state_council_depts",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "constitution"
+  },
+  {
+    "id": "h_audit",
+    "from": "state_council",
+    "to": "audit",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "constitution"
+  },
+  {
+    "id": "h_county_edu_dept",
+    "from": "admin_county",
+    "to": "county_edu_dept",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_schools_compulsory",
+    "from": "admin_county",
+    "to": "schools_compulsory",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_pboc_mpc",
+    "from": "pboc",
+    "to": "pboc_mpc",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_pboc_branches",
+    "from": "pboc",
+    "to": "pboc_branches",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_si_fund_pension",
+    "from": "budget_social_insurance",
+    "to": "si_fund_pension",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_si_fund_medical",
+    "from": "budget_social_insurance",
+    "to": "si_fund_medical",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_si_fund_injury",
+    "from": "budget_social_insurance",
+    "to": "si_fund_injury",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_si_fund_unemp",
+    "from": "budget_social_insurance",
+    "to": "si_fund_unemp",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_si_fund_maternity",
+    "from": "budget_social_insurance",
+    "to": "si_fund_maternity",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_ccp_congress",
+    "from": "ccp",
+    "to": "ccp_congress",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "rule"
+  },
+  {
+    "id": "h_ccp_cc",
+    "from": "ccp_congress",
+    "to": "ccp_cc",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "rule"
+  },
+  {
+    "id": "h_ccp_politburo",
+    "from": "ccp_cc",
+    "to": "ccp_politburo",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "rule"
+  },
+  {
+    "id": "h_ccp_pbsc",
+    "from": "ccp_politburo",
+    "to": "ccp_pbsc",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "rule"
+  },
+  {
+    "id": "h_ccp_gensec",
+    "from": "ccp_pbsc",
+    "to": "ccp_gensec",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "rule"
+  },
+  {
+    "id": "h_ccp_secretariat",
+    "from": "ccp_pbsc",
+    "to": "ccp_secretariat",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "rule"
+  },
+  {
+    "id": "h_ccp_cmc",
+    "from": "ccp_cc",
+    "to": "ccp_cmc",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "rule"
+  },
+  {
+    "id": "h_ccp_ccdi",
+    "from": "ccp_congress",
+    "to": "ccp_ccdi",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "rule"
+  },
+  {
+    "id": "h_ccp_local_all",
+    "from": "ccp",
+    "to": "ccp_local_all",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "rule"
+  },
+  {
+    "id": "h_ccp_grassroots_all",
+    "from": "ccp",
+    "to": "ccp_grassroots_all",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "rule"
+  },
+  {
+    "id": "h_ccp_party_groups",
+    "from": "ccp",
+    "to": "ccp_party_groups",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "rule"
+  },
+  {
+    "id": "h_ccp_cyl",
+    "from": "ccp",
+    "to": "ccp_cyl",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "rule"
+  },
+  {
+    "id": "h_ccp_uf",
+    "from": "ccp",
+    "to": "ccp_uf",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_ccp_publicity",
+    "from": "ccp",
+    "to": "ccp_publicity",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_ccp_org",
+    "from": "ccp",
+    "to": "ccp_org",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_ccp_hkmo",
+    "from": "ccp",
+    "to": "ccp_hkmo",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_ccp_cto",
+    "from": "ccp",
+    "to": "ccp_cto",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_ccp_cac",
+    "from": "ccp",
+    "to": "ccp_cac",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_party_township_cttee",
+    "from": "ccp_grassroots_all",
+    "to": "party_township_cttee",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "rule"
+  },
+  {
+    "id": "h_party_village_org",
+    "from": "ccp_grassroots_all",
+    "to": "party_village_org",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "rule"
+  },
+  {
+    "id": "h_party_branch",
+    "from": "ccp_grassroots_all",
+    "to": "party_branch",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "rule"
+  },
+  {
+    "id": "h_party_organ_branch",
+    "from": "ccp_grassroots_all",
+    "to": "party_organ_branch",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "rule"
+  },
+  {
+    "id": "h_party_regional_office",
+    "from": "ccp_local_all",
+    "to": "party_regional_office",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "rule"
+  },
+  {
+    "id": "h_party_prov_cttee",
+    "from": "ccp_local_all",
+    "to": "party_prov_cttee",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "rule"
+  },
+  {
+    "id": "h_party_pref_cttee",
+    "from": "ccp_local_all",
+    "to": "party_pref_cttee",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "rule"
+  },
+  {
+    "id": "h_party_county_cttee",
+    "from": "ccp_local_all",
+    "to": "party_county_cttee",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "rule"
+  },
+  {
+    "id": "h_party_local_standing",
+    "from": "ccp_local_all",
+    "to": "party_local_standing",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "rule"
+  },
+  {
+    "id": "h_party_local_deputy_sec",
+    "from": "party_local_standing",
+    "to": "party_local_deputy_sec",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "rule"
+  },
+  {
+    "id": "h_pg_gov_depts",
+    "from": "ccp_party_groups",
+    "to": "pg_gov_depts",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "rule"
+  },
+  {
+    "id": "h_pg_soe",
+    "from": "ccp_party_groups",
+    "to": "pg_soe",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "rule"
+  },
+  {
+    "id": "h_pg_nature_cttee",
+    "from": "ccp_party_groups",
+    "to": "pg_nature_cttee",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "rule"
+  },
+  {
+    "id": "h_cc_finance_econ",
+    "from": "ccp_cc",
+    "to": "cc_finance_econ",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "rule"
+  },
+  {
+    "id": "h_cc_deepen_reform",
+    "from": "ccp_cc",
+    "to": "cc_deepen_reform",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "rule"
+  },
+  {
+    "id": "h_cc_cyber_cttee",
+    "from": "ccp_cc",
+    "to": "cc_cyber_cttee",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "rule"
+  },
+  {
+    "id": "h_cc_foreign",
+    "from": "ccp_cc",
+    "to": "cc_foreign",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "rule"
+  },
+  {
+    "id": "h_cc_law",
+    "from": "ccp_cc",
+    "to": "cc_law",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "rule"
+  },
+  {
+    "id": "h_cc_audit",
+    "from": "ccp_cc",
+    "to": "cc_audit",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "rule"
+  },
+  {
+    "id": "h_cc_finance",
+    "from": "ccp_cc",
+    "to": "cc_finance",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "rule"
+  },
+  {
+    "id": "h_cc_finance_work",
+    "from": "ccp_cc",
+    "to": "cc_finance_work",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "rule"
+  },
+  {
+    "id": "h_cc_tech",
+    "from": "ccp_cc",
+    "to": "cc_tech",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "rule"
+  },
+  {
+    "id": "h_cc_edu",
+    "from": "ccp_cc",
+    "to": "cc_edu",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "rule"
+  },
+  {
+    "id": "h_cc_organ_work",
+    "from": "ccp_cc",
+    "to": "cc_organ_work",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "rule"
+  },
+  {
+    "id": "h_cc_politlaw",
+    "from": "ccp_cc",
+    "to": "cc_politlaw",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "rule"
+  },
+  {
+    "id": "h_cc_staffing",
+    "from": "ccp_cc",
+    "to": "cc_staffing",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "rule"
+  },
+  {
+    "id": "h_cc_social_work",
+    "from": "ccp_cc",
+    "to": "cc_social_work",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "rule"
+  },
+  {
+    "id": "h_cc_nsc",
+    "from": "ccp_cc",
+    "to": "cc_nsc",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "rule"
+  },
+  {
+    "id": "h_sc_party_group",
+    "from": "ccp_party_groups",
+    "to": "sc_party_group",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "practice"
+  },
+  {
+    "id": "h_mfa",
+    "from": "state_council_depts",
+    "to": "mfa",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_mod",
+    "from": "state_council_depts",
+    "to": "mod",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_ndrc",
+    "from": "state_council_depts",
+    "to": "ndrc",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_moe",
+    "from": "state_council_depts",
+    "to": "moe",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_most",
+    "from": "state_council_depts",
+    "to": "most",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_miit",
+    "from": "state_council_depts",
+    "to": "miit",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_seac",
+    "from": "state_council_depts",
+    "to": "seac",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_mps",
+    "from": "state_council_depts",
+    "to": "mps",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_mss",
+    "from": "state_council_depts",
+    "to": "mss",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_mca",
+    "from": "state_council_depts",
+    "to": "mca",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_moj",
+    "from": "state_council_depts",
+    "to": "moj",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_mof",
+    "from": "state_council_depts",
+    "to": "mof",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_mohrss",
+    "from": "state_council_depts",
+    "to": "mohrss",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_mnr",
+    "from": "state_council_depts",
+    "to": "mnr",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_mee",
+    "from": "state_council_depts",
+    "to": "mee",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_mohurd",
+    "from": "state_council_depts",
+    "to": "mohurd",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_mot",
+    "from": "state_council_depts",
+    "to": "mot",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_mwr",
+    "from": "state_council_depts",
+    "to": "mwr",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_moa",
+    "from": "state_council_depts",
+    "to": "moa",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_mofcom",
+    "from": "state_council_depts",
+    "to": "mofcom",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_mct",
+    "from": "state_council_depts",
+    "to": "mct",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_nhc",
+    "from": "state_council_depts",
+    "to": "nhc",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_mva",
+    "from": "state_council_depts",
+    "to": "mva",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_mem",
+    "from": "state_council_depts",
+    "to": "mem",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_pboc",
+    "from": "state_council_depts",
+    "to": "pboc",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_sasac",
+    "from": "state_council",
+    "to": "sasac",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_gen_office",
+    "from": "state_council",
+    "to": "gen_office",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_customs",
+    "from": "state_council",
+    "to": "customs",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_sat",
+    "from": "state_council",
+    "to": "sat",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_samr",
+    "from": "state_council",
+    "to": "samr",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_nfra",
+    "from": "state_council",
+    "to": "nfra",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_csrc",
+    "from": "state_council",
+    "to": "csrc",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_nrta",
+    "from": "state_council",
+    "to": "nrta",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_sport",
+    "from": "state_council",
+    "to": "sport",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_nbs",
+    "from": "state_council",
+    "to": "nbs",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_cidca",
+    "from": "state_council",
+    "to": "cidca",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_xinfang",
+    "from": "state_council",
+    "to": "xinfang",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_cnipa",
+    "from": "state_council",
+    "to": "cnipa",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_nhsa",
+    "from": "state_council",
+    "to": "nhsa",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_ggj",
+    "from": "state_council",
+    "to": "ggj",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_counsellors",
+    "from": "state_council",
+    "to": "counsellors",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_research_office",
+    "from": "state_council",
+    "to": "research_office",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_xinhua",
+    "from": "state_council",
+    "to": "xinhua",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_cass",
+    "from": "state_council",
+    "to": "cass",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_drc",
+    "from": "state_council",
+    "to": "drc",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_cma",
+    "from": "state_council",
+    "to": "cma",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_cas",
+    "from": "state_council",
+    "to": "cas",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_cae",
+    "from": "state_council",
+    "to": "cae",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_cmg",
+    "from": "state_council",
+    "to": "cmg",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_grain_reserve",
+    "from": "ndrc",
+    "to": "grain_reserve",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_ndb",
+    "from": "ndrc",
+    "to": "ndb",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_nea",
+    "from": "ndrc",
+    "to": "nea",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_tobacco",
+    "from": "miit",
+    "to": "tobacco",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_sastind",
+    "from": "miit",
+    "to": "sastind",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_nfga",
+    "from": "mnr",
+    "to": "nfga",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_nia",
+    "from": "mps",
+    "to": "nia",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_caac",
+    "from": "mot",
+    "to": "caac",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_nra",
+    "from": "mot",
+    "to": "nra",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_post",
+    "from": "mot",
+    "to": "post",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_heritage",
+    "from": "mct",
+    "to": "heritage",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_ncdc",
+    "from": "nhc",
+    "to": "ncdc",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_tcm",
+    "from": "nhc",
+    "to": "tcm",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_fire_rescue",
+    "from": "mem",
+    "to": "fire_rescue",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_mine_safety",
+    "from": "mem",
+    "to": "mine_safety",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_nmpa",
+    "from": "samr",
+    "to": "nmpa",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  },
+  {
+    "id": "h_safe",
+    "from": "pboc",
+    "to": "safe",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "decree"
+  }
+]

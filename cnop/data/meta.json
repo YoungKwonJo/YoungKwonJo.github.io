@@ -1,0 +1,95 @@
+{
+  "asof": "2026-12",
+  "purposes": [
+    "교육",
+    "사회보장·고용",
+    "국방",
+    "공공안전",
+    "농림수리",
+    "과학기술",
+    "채무 이자",
+    "기타"
+  ],
+  "sources": {
+    "src_cn_constitution_govcn": {
+      "title": "中华人民共和国宪法 (2018 개정, 신화사 전재 전문)",
+      "url": "https://www.gov.cn/guoqing/2018-03/22/content_5276318.htm",
+      "grade": "A"
+    },
+    "src_cn_gov_gwyzzjg": {
+      "title": "국무원 조직기구 (中华人民共和国国务院 组织机构 페이지)",
+      "url": "https://www.gov.cn/gwyzzjg/",
+      "grade": "A"
+    },
+    "src_cn_ccp_charter": {
+      "title": "中国共产党章程 (二十大 부분 수정, 2022-10-22 통과) 전문",
+      "url": "https://www.12371.cn/2022/10/26/ARTI1666788342244946.shtml",
+      "grade": "A"
+    },
+    "src_cn_compulsory_edu_law": {
+      "title": "中华人民共和国义务教育法 (2006 개정, 2015·2018 수정) 전문",
+      "url": "https://www.gov.cn/guoqing/2021-10/29/content_5647617.htm",
+      "grade": "A"
+    },
+    "src_cn_budget_law": {
+      "title": "中华人民共和国预算法 (1994, 2014·2018 수정) 전문",
+      "url": "http://www.npc.gov.cn/c2/c30834/201905/t20190521_296660.html",
+      "grade": "A"
+    },
+    "src_cn_pboc_law": {
+      "title": "中华人民共和国中国人民银行法 (1995, 2003-12-27 수정) 전문",
+      "url": "https://www.pbc.gov.cn/tiaofasi/144941/144951/2817256/index.html",
+      "grade": "A"
+    },
+    "src_cn_social_insurance_law": {
+      "title": "中华人民共和国社会保险法 (2010, 2018-12-29 수정) 전문",
+      "url": "http://www.npc.gov.cn/npc///c2/c30834/201905/t20190521_296659.html",
+      "grade": "A"
+    },
+    "src_cn_soe_law": {
+      "title": "中华人民共和国企业国有资产法 (2008-10-28 통과) 전문",
+      "url": "http://www.npc.gov.cn/npc/c2/c30834/202501/t20250109_442327.html",
+      "grade": "A"
+    },
+    "src_cn_budget_report_2026": {
+      "title": "关于2025年中央和地方预算执行情况与2026年中央和地方预算草案的报告（摘要）",
+      "url": "http://www.npc.gov.cn/npc/c2/kgfb/202603/t20260306_452128.html",
+      "grade": "A"
+    },
+    "src_cn_ccp_local_reg": {
+      "title": "中国共产党地方委员会工作条例 (2015-12 발표, 2026-03 정치국 회의 수정, 2026-11-07 발표) 전문",
+      "url": "https://www.mee.gov.cn/zcwj/zyygwj/202611/t20261117_1186886.shtml",
+      "grade": "A"
+    },
+    "src_cn_ccp_party_group_reg": {
+      "title": "中国共产党党组工作条例 (2015 시행 → 2019-04-06 수정판) 전문",
+      "url": "https://www.12371.cn/2019/04/15/ARTI1555329326744121.shtml",
+      "grade": "A"
+    },
+    "src_cn_ccp_reform_2018": {
+      "title": "深化党和国家机构改革方案 (2018-03-21 중공중앙) 전문",
+      "url": "https://www.idcpc.gov.cn/zgzc/zcwj/201912/t20191216_106794.html",
+      "grade": "A"
+    },
+    "src_cn_ccp_reform_2023": {
+      "title": "党和国家机构改革方案 (2023-03 중공중앙·국무원) 전문",
+      "url": "https://www.moj.gov.cn/gwxw/ttxw/202303/t20230316_474525.html",
+      "grade": "A"
+    },
+    "src_cn_ccp_nsc_2014": {
+      "title": "习近平任中央国家安全委员会主席 (중공중앙 정치국 회의 보도, 2014-01-24)",
+      "url": "http://news.12371.cn/2014/01/24/ARTI1390561788806659.shtml",
+      "grade": "A"
+    },
+    "src_cn_policybank_reply_2015": {
+      "title": "国务院批准三家政策性银行改革方案 (국무원 회신 국함〔2014〕154호·〔2015〕55·56호 원문 게재)",
+      "url": "http://finance.people.com.cn/money/n/2015/0412/c218900-26831083.html",
+      "grade": "B"
+    },
+    "src_cn_sc_party_group_2026": {
+      "title": "李强主持召开国务院党组会议 学习贯彻习近平总书记在党的二十届五中全会上的重要讲话和全会精神 (신화사, 2026-10-30)",
+      "url": "https://www.gov.cn/yaowen/liebiao/202610/content_7084588.htm",
+      "grade": "A"
+    }
+  }
+}
