@@ -404,6 +404,41 @@
       "title": "California Budget Summary 2025-26 (Enacted) — TK-12 Education",
       "url": "https://ebudget.ca.gov/2025-26/pdf/Enacted/BudgetSummary/TK-12Education.pdf",
       "grade": "B"
+    },
+    "src_ca_const_art16_s8_justia": {
+      "title": "California Constitution Article XVI, Section 8 (Proposition 98) — Justia 열람본",
+      "url": "https://law.justia.com/constitution/california/article-xvi/section-8/",
+      "grade": "B"
+    },
+    "src_tx_edc_49151_justia": {
+      "title": "Texas Education Code §49.151 (purchase of attendance credit) — Justia 열람본",
+      "url": "https://law.justia.com/codes/texas/education-code/title-2/subtitle-i/chapter-49/subchapter-d/section-49-151/",
+      "grade": "B"
+    },
+    "src_tx_edc_48001_justia": {
+      "title": "Texas Education Code §48.001 (state responsibility; neutrality) — Justia 열람본",
+      "url": "https://law.justia.com/codes/texas/education-code/title-2/subtitle-i/chapter-48/subchapter-a/section-48-001/",
+      "grade": "B"
+    },
+    "src_lausd_board_2025_06_24": {
+      "title": "LAUSD Regular Board Meeting 2025-06-24 — Board Report 336-24/25 attachment (General Fund 2025-26 Budget, Fund-A SACS Form 01)",
+      "url": "https://www.lausd.org/cms/lib/CA01000043/Centricity/Domain/1057/06-24-25RegBdOBwithLinkedMaterialPost.pdf",
+      "grade": "B"
+    },
+    "src_fnm_10q_2026q1_note": {
+      "title": "Fannie Mae Form 10-Q, quarter ended 2026-03-31 — Note: Conservatorship, Senior Preferred Stock Purchase Agreement",
+      "url": "https://www.sec.gov/Archives/edgar/data/310522/000031052226000040/R9.htm",
+      "grade": "A"
+    },
+    "src_fnm_10q_2026q3": {
+      "title": "Fannie Mae Form 10-Q, quarter ended 2026-09-30 (About Fannie Mae)",
+      "url": "https://www.sec.gov/Archives/edgar/data/310522/000031052226000089/fnm-20260930.htm",
+      "grade": "A"
+    },
+    "src_fmcc_2q26_release": {
+      "title": "Freddie Mac — Second Quarter 2026 Financial Results release",
+      "url": "https://www.freddiemac.com/investors/financials/pdf/2026er-2q26_release.pdf",
+      "grade": "B"
     }
   }
 }

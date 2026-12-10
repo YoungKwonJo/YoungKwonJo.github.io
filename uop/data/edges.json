@@ -225,12 +225,16 @@
     "to": "ca_k14",
     "layer": "money",
     "subtype": "guarantee",
-    "label": "Proposition 98: 일반회계 수입의 약 36.8% 등 3가지 테스트 중 큰 금액을 최소 보장",
+    "label": "Proposition 98: 주 헌법 3가지 테스트(Test 1: 1986-87 일반회계 수입 대비 학교 배정 비율 유지 등) 중 해당 연도 조건에 맞는 것으로 K-14 최소 보장",
     "purpose": "교육·훈련",
-    "rate": "최소 보장 = 3개 테스트 중 큰 값 (2/3 의결로 정지 가능)",
+    "rate": "최소 보장 = 3개 테스트((b)(1)~(3)) 중 그 해 경제 조건(소득 대비 일반회계 수입 증가율)에 맞는 것. 1년 한정 정지 가능((h)), 표결 요건은 미확인",
     "basis": "constitution",
     "status": "sourced",
     "sources": [
+      {
+        "id": "src_ca_const_art16_s8_justia",
+        "loc": "Art. XVI §8(b),(h)"
+      },
       {
         "id": "src_cde_prop98",
         "loc": "Prop 98"
@@ -852,13 +856,21 @@
     "to": "fannie_freddie",
     "layer": "supervise",
     "subtype": "conservator",
-    "label": "관리인(conservator) — 2008-09-06부터 FHFA가 경영·이사회·주주 권한을 행사",
+    "label": "관리인(conservator) — 2008-09-06부터 FHFA가 경영·이사회·주주 권한을 행사, 2026-09-30 공시에서도 관리 중",
     "basis": "law",
     "status": "sourced",
     "sources": [
       {
         "id": "src_12usc4617_ohr",
         "loc": "12 U.S.C. §4617(a)(2)"
+      },
+      {
+        "id": "src_fnm_10q_2026q3",
+        "loc": "About Fannie Mae"
+      },
+      {
+        "id": "src_fmcc_2q26_release",
+        "loc": "Release"
       },
       {
         "id": "src_fhfa_conservatorship_history",
@@ -873,10 +885,18 @@
     "to": "fannie_freddie",
     "layer": "money",
     "subtype": "support",
-    "label": "재무부의 우선주 매입 약정(Senior Preferred Stock Purchase Agreements)으로 자본 지원",
+    "label": "재무부 우선주 매입 약정(2008)으로 자본 지원 — 패니메이: 누적 지원 1,198억·잔여 약정 1,139억·청산우선권 2,305억 달러(2026-03-31), 프레디맥: 누적 716억·잔여 1,402억·청산우선권 1,466억 달러(2026-06-30)",
     "basis": "law",
     "status": "sourced",
     "sources": [
+      {
+        "id": "src_fnm_10q_2026q1_note",
+        "loc": "Note: Conservatorship, SPSPA"
+      },
+      {
+        "id": "src_fmcc_2q26_release",
+        "loc": "Treasury draws, liquidation preference"
+      },
       {
         "id": "src_fhfa_conservatorship_history",
         "loc": "Treasury support"
@@ -890,7 +910,7 @@
     "to": "lausd",
     "layer": "money",
     "subtype": "transfer",
-    "label": "LCFF(Local Control Funding Formula) — Prop 98 자금을 학교구에 나누는 주된 방식",
+    "label": "LCFF(Local Control Funding Formula) — Prop 98 자금을 학교구에 나누는 주된 방식 (LAUSD 일반회계 2025-26 예산)",
     "purpose": "교육·훈련",
     "basis": "law",
     "status": "sourced",
@@ -898,9 +918,21 @@
       {
         "id": "src_ca_budget_tk12_2025",
         "loc": "Proposition 98 / Local Control Funding Formula"
+      },
+      {
+        "id": "src_lausd_board_2025_06_24",
+        "loc": "Fund-A A.1 LCFF sources"
       }
     ],
-    "checked": "2026-12-10"
+    "checked": "2026-12-10",
+    "amounts": [
+      {
+        "year": 2026,
+        "value": 6.435,
+        "unit": "십억달러",
+        "source": "src_lausd_board_2025_06_24"
+      }
+    ]
   },
   {
     "id": "rel_appropriation",
@@ -1237,6 +1269,10 @@
       {
         "id": "src_tx_edc_49002",
         "loc": "§49.002"
+      },
+      {
+        "id": "src_tx_edc_49151_justia",
+        "loc": "§49.151"
       },
       {
         "id": "src_tea_funding_transparency_2025",

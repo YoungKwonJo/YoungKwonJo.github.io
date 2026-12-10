@@ -1011,7 +1011,7 @@
     "kind": "group",
     "type": "정부지원기업",
     "branch": "private",
-    "role": "주택담보대출의 2차 시장(secondary market)을 만들어 안정시키려는 목적으로 설립된 기업들. FHFA의 감독·규제를 받음",
+    "role": "주택담보대출의 2차 시장(secondary market)을 만들어 안정시키려는 목적으로 설립된 기업들. FHFA의 감독·규제를 받으며 2008년부터 FHFA 관리(conservatorship) 아래 운영",
     "basis": "law",
     "status": "verified",
     "sources": [
@@ -1050,13 +1050,17 @@
     "type": "학교구",
     "branch": "local",
     "parent": "ca_k14",
-    "role": "대표 학교구. 학생 52만 명 이상, 2025-26 예산 188억 달러(이사회 만장일치 승인 2025-06-24)",
+    "role": "대표 학교구. 학생 52만 명 이상, 2025-26 예산 188억 달러(이사회 만장일치 승인 2025-06-24). 일반회계 2025-26 예산: 수입 93.4억 달러 중 LCFF 64.4억(약 69%)·연방 8.4억·기타 주 17.3억·기타 지방 3.3억, 지출 114.8억 달러(수입을 넘는 구조적 적자)",
     "basis": "law",
     "status": "sourced",
     "sources": [
       {
         "id": "src_lausd_budget_2025_26",
         "loc": "Newsroom 2025-06-24"
+      },
+      {
+        "id": "src_lausd_board_2025_06_24",
+        "loc": "Fund-A General Fund 2025-26"
       }
     ],
     "checked": "2026-12-10"
@@ -1178,13 +1182,17 @@
     "type": "주",
     "branch": "local",
     "parent": "states_all",
-    "role": "대표 주 2(M2-3). 법에 공공교육은 주의 책임이라는 정책이 명시, Foundation School Program(FSP)으로 학교 재정 부담",
+    "role": "대표 주 2(M2-3). 교육법에 공공교육은 주의 책임이라는 정책(§48.001(a))과 비슷한 세율 노력이면 학생당 비슷한 수입이 되게 하는 중립성 기준((b))이 명시. Foundation School Program(FSP)으로 학교 재정 부담",
     "basis": "law",
     "status": "sourced",
     "sources": [
       {
         "id": "src_tx_edc_48001",
         "loc": "§48.001(a)"
+      },
+      {
+        "id": "src_tx_edc_48001_justia",
+        "loc": "§48.001(a),(b)"
       }
     ],
     "checked": "2026-12-10"
