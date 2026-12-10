@@ -796,6 +796,113 @@
     ]
   },
   {
+    "id": "apt_fhfa",
+    "from": "president",
+    "to": "fhfa",
+    "layer": "appoint",
+    "subtype": "appoint",
+    "label": "청장 임명 (상원 인준, 임기 5년)",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_12usc4512_ohr",
+        "loc": "12 U.S.C. §4512(b)"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "sup_fhfa_ge",
+    "from": "fhfa",
+    "to": "fannie_freddie",
+    "layer": "supervise",
+    "subtype": "direct",
+    "label": "감독·규제 (일반 규제권한)",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_12usc4511_ohr",
+        "loc": "12 U.S.C. §4511"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "sup_fhfa_fhlb",
+    "from": "fhfa",
+    "to": "fhlbanks",
+    "layer": "supervise",
+    "subtype": "direct",
+    "label": "감독·규제 (일반 규제권한)",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_12usc4511_ohr",
+        "loc": "12 U.S.C. §4511"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "con_fhfa_ge",
+    "from": "fhfa",
+    "to": "fannie_freddie",
+    "layer": "supervise",
+    "subtype": "conservator",
+    "label": "관리인(conservator) — 2008-09-06부터 FHFA가 경영·이사회·주주 권한을 행사",
+    "basis": "law",
+    "status": "sourced",
+    "sources": [
+      {
+        "id": "src_12usc4617_ohr",
+        "loc": "12 U.S.C. §4617(a)(2)"
+      },
+      {
+        "id": "src_fhfa_conservatorship_history",
+        "loc": "History"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_treasury_ge",
+    "from": "treasury",
+    "to": "fannie_freddie",
+    "layer": "money",
+    "subtype": "support",
+    "label": "재무부의 우선주 매입 약정(Senior Preferred Stock Purchase Agreements)으로 자본 지원",
+    "basis": "law",
+    "status": "sourced",
+    "sources": [
+      {
+        "id": "src_fhfa_conservatorship_history",
+        "loc": "Treasury support"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_ca_lcff_lausd",
+    "from": "ca_k14",
+    "to": "lausd",
+    "layer": "money",
+    "subtype": "transfer",
+    "label": "LCFF(Local Control Funding Formula) — Prop 98 자금을 학교구에 나누는 주된 방식",
+    "purpose": "교육·훈련",
+    "basis": "law",
+    "status": "sourced",
+    "sources": [
+      {
+        "id": "src_ca_budget_tk12_2025",
+        "loc": "Proposition 98 / Local Control Funding Formula"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
     "id": "rel_appropriation",
     "from": "congress",
     "to": "president",
@@ -1057,7 +1164,7 @@
     "to": "tx_districts",
     "layer": "money",
     "subtype": "transfer",
-    "label": "FSP 주 몫 → 학교구 (기본 지원 + 세율 노력별 보장)",
+    "label": "FSP 주 몫 → 학교구 (기본 지원 + 세율 노력별 보장, 학교연도 2024-25)",
     "purpose": "교육·훈련",
     "rate": "Tier 1: 학생당 기본 지원(basic allotment)과 각종 가중 지원. Tier 2: 최대 압축세율을 넘는 세금 1센트(penny)마다 가중 학생당 일정액을 보장 (TEA 설명)",
     "basis": "law",
@@ -1070,9 +1177,21 @@
       {
         "id": "src_tx_edc_48051",
         "loc": "§48.051(a)"
+      },
+      {
+        "id": "src_tea_funding_transparency_2025",
+        "loc": "p.4"
       }
     ],
-    "checked": "2026-12-10"
+    "checked": "2026-12-10",
+    "amounts": [
+      {
+        "year": 2025,
+        "value": 30.4,
+        "unit": "십억달러",
+        "source": "src_tea_funding_transparency_2025"
+      }
+    ]
   },
   {
     "id": "rel_tx_ptax",
@@ -1080,7 +1199,7 @@
     "to": "tx_districts",
     "layer": "tax",
     "subtype": "route",
-    "label": "지방 재산세 → 학교구 (FSP의 지방 몫)",
+    "label": "지방 재산세 → 학교구 (FSP의 지방 몫, 학교연도 2024-25)",
     "purpose": "교육·훈련",
     "basis": "law",
     "status": "sourced",
@@ -1088,9 +1207,21 @@
       {
         "id": "src_tea_fsp_onepager",
         "loc": "Sources of funding"
+      },
+      {
+        "id": "src_tea_funding_transparency_2025",
+        "loc": "p.4"
       }
     ],
-    "checked": "2026-12-10"
+    "checked": "2026-12-10",
+    "amounts": [
+      {
+        "year": 2025,
+        "value": 37.57,
+        "unit": "십억달러",
+        "source": "src_tea_funding_transparency_2025"
+      }
+    ]
   },
   {
     "id": "rel_tx_reduce",
@@ -1098,7 +1229,7 @@
     "to": "tx_state",
     "layer": "money",
     "subtype": "transfer",
-    "label": "수입이 기준(entitlement)을 넘는 구는 수입 감축 — 통합·영역 분리·출석일수 크레딧 구매·타 구 학생 교육·과세기반 통합 중 선택",
+    "label": "수입이 기준(entitlement)을 넘는 구는 수입 감축 — 통합·영역 분리·출석일수 크레딧 구매·타 구 학생 교육·과세기반 통합 중 선택 (recapture 수입 학교연도 2024-25)",
     "purpose": "교육·훈련",
     "basis": "law",
     "status": "sourced",
@@ -1106,9 +1237,21 @@
       {
         "id": "src_tx_edc_49002",
         "loc": "§49.002"
+      },
+      {
+        "id": "src_tea_funding_transparency_2025",
+        "loc": "p.10 Recapture Revenue"
       }
     ],
-    "checked": "2026-12-10"
+    "checked": "2026-12-10",
+    "amounts": [
+      {
+        "year": 2025,
+        "value": 2.98,
+        "unit": "십억달러",
+        "source": "src_tea_funding_transparency_2025"
+      }
+    ]
   },
   {
     "id": "h_ca_state",
@@ -1364,6 +1507,14 @@
     "to": "fed_board",
     "layer": "hierarchy",
     "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_lausd",
+    "from": "ca_k14",
+    "to": "lausd",
+    "layer": "hierarchy",
+    "status": "sourced",
     "basis": "law"
   },
   {
