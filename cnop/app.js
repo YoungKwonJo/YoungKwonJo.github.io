@@ -4,7 +4,8 @@
   const C = window.CNOP_CONFIG;
   // 글자 크기 배율 (가-/가+ 버튼, 브라우저에 기억). 기관 상자도 같이 키운다
   const NODE0 = { ...C.node };
-  let TS = +(localStorage.getItem("cnop.ts") || C.textScale || 1.25);
+  const NARROW = () => window.innerWidth <= 760;
+  let TS = +(localStorage.getItem("cnop.ts") || (NARROW() ? 1 : C.textScale || 1.25));
   function applyTextScale() {
     TS = Math.max(0.9, Math.min(1.9, Math.round(TS * 100) / 100));
     document.documentElement.style.setProperty("--ts", TS);
@@ -529,7 +530,7 @@
     el("ellipse", { cx: G.cx, cy: G.cy, rx: G.R * G.sx, ry: G.R, fill: "url(#globe)", stroke: "#cbd5e1" }, gRoot);
     // 바깥 고리 = 중심의 정반대(대척점) 한 점이 원 전체로 펼쳐진 곳. 이 고리를 지나는 선은 반대쪽 고리에서 이어진다
     el("ellipse", { cx: G.cx, cy: G.cy, rx: G.R * G.sx, ry: G.R, class: "antipode" }, gRoot);
-    el("text", { x: 8, y: G.cy * 2 - 10, class: "antipode-t" }, gRoot).textContent = "바깥 고리 = 가운데의 정반대(대척점). 고리를 지나는 선은 고리를 따라 반대쪽으로 이어집니다";
+    el("text", { x: 8, y: G.cy * 2 - 10, class: "antipode-t" }, gRoot).textContent = (NARROW() ? "바깥 고리 = 가운데의 정반대(대척점)" : "바깥 고리 = 가운데의 정반대(대척점). 고리를 지나는 선은 고리를 따라 반대쪽으로 이어집니다");
     // 중심에서 90°(구의 앞·뒤 경계)를 옅은 원으로
     el("ellipse", { cx: G.cx, cy: G.cy, rx: G.R * G.sx * radial(0.5), ry: G.R * radial(0.5), fill: "none", class: "grid grid-br" }, gRoot);
 
@@ -581,6 +582,10 @@
       // 금액 글자가 위에 붙는 상자는 그만큼 높이를 더 차지한다
       it.top = bval(n) && it.showLabel && ((hl && it.on) || n._budget.value >= 50000) ? it.fs * 0.9 : 0;
       it.k = k; it.x = p[0]; it.y = p[1];
+    }
+    if (NARROW() && !hl) {
+      const near = new Set([...list].filter((it) => it.showLabel).sort((a, b) => a.p[2] - b.p[2]).slice(0, 14));
+      for (const it of list) if (!near.has(it)) { it.showLabel = false; it.w = C.node.w * 0.8 * it.k * 0.4; it.hh = Math.max(C.node.h * 0.62 * it.k * 0.5, 5); it.top = 0; }
     }
     const solid = list.filter((it) => it.showLabel);
     for (let iter = 0; iter < 14; iter++) {
@@ -658,6 +663,7 @@
       if (dh != null) g.style.opacity = HOP_OPACITY[dh] ?? 0.45;
       else if (!hl) g.style.opacity = (1 - 0.55 * p[2]).toFixed(2);
       const fill = C.nodeColor[n.kind] && n.kind !== "org" && n.kind !== "group" ? C.nodeColor[n.kind] : C.nodeColor[n.branch] || "#fff";
+      if (NARROW()) el("rect", { x: -6, y: -6, width: w + 12, height: hh + 12, fill: "transparent", class: "hit" }, g);
       el("rect", { width: w, height: hh, rx: n.kind === "group" ? 10 * k : 4 * k, fill, "stroke-dasharray": n.kind === "group" ? "4 2" : "" }, g);
       if (bval(n)) budgetMark(g, n, w, hh, it.top ? fs : 0);
       if (showLabel) {
@@ -734,22 +740,42 @@
       const r = svg.getBoundingClientRect();
       zoomAt(e.deltaY < 0 ? 1.12 : 1 / 1.12, e.clientX - r.left, e.clientY - r.top);
     }, { passive: false });
-    let drag = null, moved = false;
+    let drag = null, moved = false, pinch = null;
+    const ptrs = new Map();
+    const dist = () => { const [a, b] = [...ptrs.values()]; return Math.hypot(a.x - b.x, a.y - b.y) || 1; };
     svg.addEventListener("pointerdown", (e) => {
       if (SP.anim) { cancelAnimationFrame(SP.anim); SP.anim = null; }
+      ptrs.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      if (ptrs.size === 2) { // 두 손가락: 핀치 줌
+        pinch = { d: dist(), zoom: SP.zoom, k: view.k, last: 1 }; drag = null; moved = true;
+        return;
+      }
       drag = { x: e.clientX, y: e.clientY, vx: view.x, vy: view.y, lon: SP.lon0, lat: SP.lat0 }; moved = false;
     });
     window.addEventListener("pointermove", (e) => {
+      if (ptrs.has(e.pointerId)) ptrs.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      if (pinch && ptrs.size >= 2) {
+        const ratio = dist() / pinch.d, r = svg.getBoundingClientRect();
+        if (state.mode === "sphere") { SP.zoom = Math.max(1, Math.min(8, pinch.zoom * ratio)); drawSphere(); }
+        else { const [a, b] = [...ptrs.values()]; zoomAt((pinch.k * ratio) / view.k, (a.x + b.x) / 2 - r.left, (a.y + b.y) / 2 - r.top); }
+        return;
+      }
       if (!drag) return;
       const dx = e.clientX - drag.x, dy = e.clientY - drag.y;
-      if (Math.abs(dx) + Math.abs(dy) > 4) { moved = true; svg.classList.add("dragging"); }
+      if (Math.abs(dx) + Math.abs(dy) > (e.pointerType === "touch" ? 8 : 4)) { moved = true; svg.classList.add("dragging"); }
       if (state.mode === "sphere") {
         const deg = 180 / (sphereGeom().R * SP.zoom); // 가운데 배율만큼 천천히
         SP.lon0 = drag.lon - dx * deg; SP.lat0 = Math.max(-85, Math.min(85, drag.lat + dy * deg));
         drawSphere();
       } else { view.x = drag.vx + dx; view.y = drag.vy + dy; applyView(); }
     });
-    window.addEventListener("pointerup", () => { drag = null; svg.classList.remove("dragging"); });
+    const up = (e) => {
+      ptrs.delete(e.pointerId);
+      if (ptrs.size < 2) pinch = null;
+      if (ptrs.size === 0) { drag = null; svg.classList.remove("dragging"); }
+    };
+    window.addEventListener("pointerup", up);
+    window.addEventListener("pointercancel", up);
     svg.addEventListener("click", () => { if (!moved && (state.node || state.proc || state.lp)) reset(); });
     const center = (f) => { const r = svg.getBoundingClientRect(); zoomAt(f, r.width / 2, r.height / 2); };
     $("zin").onclick = () => center(1.25);
@@ -784,6 +810,7 @@
   };
 
   function showHome() {
+    closeSheet();
     const p = panel(); p.textContent = "";
     p.append(h("h2", { textContent: "무엇을 볼까요?" }),
       h("p", { className: "sub", textContent: "위의 질문 버튼을 누르면 그 경로만 강조됩니다. 기관을 누르면 연결된 곳만 남습니다. 주황색 ? 표시는 아직 원문으로 확인하지 못한 항목입니다." }));
@@ -847,6 +874,7 @@
   }
 
   function showNode(n) {
+    openSheet();
     const p = panel(); p.textContent = "";
     p.append(h("h2", {}, n.name, statusBadge(n), basisBadge(n.basis)));
     p.append(h("div", { className: "sub", textContent: [n.type, C.branchLabel[n.branch]].filter(Boolean).join(" · ") }));
@@ -889,6 +917,7 @@
   }
 
   function showEdge(e) {
+    openSheet();
     const p = panel(); p.textContent = "";
     p.append(h("h2", {}, e.label || C.layerLabel[e.layer], statusBadge(e), basisBadge(e.basis)));
     p.append(h("p", {}, nodeLink(e.from), " → ", nodeLink(e.to)));
@@ -905,6 +934,7 @@
   }
 
   function showLayer(lp) {
+    openSheet();
     const p = panel(); p.textContent = "";
     const list = D.edges.filter((e) => lpMatch(lp, e));
     p.append(h("h2", { textContent: lp.label }), h("p", { className: "sub", textContent: `관계 ${list.length}개 · 보내는 쪽 기준으로 묶음` }));
@@ -926,6 +956,7 @@
   }
 
   function showProc(pr) {
+    openSheet();
     const p = panel(); p.textContent = "";
     p.append(h("h2", {}, pr.name, basisBadge(pr.basis)));
     const unv = pr.steps.filter((s) => s.relation && edgeById[s.relation] && !isVerified(edgeById[s.relation])).length;
@@ -1018,6 +1049,33 @@
   }
   function reset() { state.node = null; state.proc = null; state.step = null; state.lp = null; presets(); draw(); showHome(); fit(); }
 
+  // ---------- 모바일: 설명 패널 = 아래 시트, 설정 메뉴 ----------
+  function setSheet(open) {
+    document.body.classList.toggle("sheet-min", !open);
+    const b = $("sheetHandle"); if (!b) return;
+    b.textContent = open ? "▾ 설명 접기" : "▴ 설명 보기";
+    b.setAttribute("aria-expanded", open);
+  }
+  function openSheet() { setSheet(true); }
+  function closeSheet() { setSheet(false); }
+  function setupMobileUi() {
+    $("sheetHandle").onclick = () => setSheet(document.body.classList.contains("sheet-min"));
+    $("menuBtn").onclick = () => {
+      const c = $("controls"), o = c.classList.toggle("open");
+      $("menuBtn").textContent = o ? "설정 ▴" : "설정 ▾"; $("menuBtn").setAttribute("aria-expanded", o);
+    };
+    // 지도 칸 크기가 바뀌면(시트 열림, 회전, 주소창) 다시 맞춘다
+    if (window.ResizeObserver) {
+      let first = true, last = "";
+      new ResizeObserver(() => {
+        const r = svg.getBoundingClientRect(), key = Math.round(r.width) + "x" + Math.round(r.height);
+        if (first || key === last) { first = false; last = key; return; }
+        last = key;
+        fit(state.proc || state.node || state.lp ? [...highlightSet().nodes] : null);
+      }).observe(svg);
+    }
+  }
+
   // ---------- 시작 ----------
   load().then((data) => {
     ALL = data;
@@ -1040,7 +1098,8 @@
     view = { k: 1, x: 0, y: 0 };
     setupPanZoom();
     presets(); draw(); showHome(); fit();
-    window.addEventListener("resize", () => fit(state.proc || state.node || state.lp ? [...highlightSet().nodes] : null));
+    setupMobileUi();
+    if (!window.ResizeObserver) window.addEventListener("resize", () => fit(state.proc || state.node || state.lp ? [...highlightSet().nodes] : null));
   }).catch((err) => {
     $("panel").textContent = "데이터를 읽지 못했습니다. 먼저 python3 scripts/build_view.py 를 실행하세요. (" + err.message + ")";
   });

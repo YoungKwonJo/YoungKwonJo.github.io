@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>미국 국가운영 구조</title>
 <link rel="stylesheet" href="style.css">
 </head>
@@ -12,7 +12,8 @@
     <h1>미국 국가운영 구조</h1>
     <span class="asof" id="asof"></span>
   </div>
-  <div class="controls">
+  <button id="menuBtn" class="menu-btn" aria-expanded="false" aria-controls="controls">설정 ▾</button>
+  <div class="controls" id="controls">
     <div class="timeline" id="mode" role="toolbar" aria-label="보기 방식"></div>
     <div class="timeline" id="hops" role="toolbar" aria-label="관계 단계"></div>
     <div class="timeline" id="timeline" role="toolbar" aria-label="시점"></div>
@@ -35,6 +36,7 @@
       <button id="tsDown" aria-label="글자 작게" title="글자 작게">가-</button>
     </div>
   </section>
+  <button id="sheetHandle" class="sheet-handle" aria-expanded="false">▴ 설명 보기</button>
   <aside class="panel" id="panel" aria-live="polite"></aside>
 </main>
 <script src="config.js"></script>
