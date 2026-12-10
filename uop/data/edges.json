@@ -400,6 +400,108 @@
     "checked": "2026-12-10"
   },
   {
+    "id": "chk_war_declare",
+    "from": "congress",
+    "to": "president",
+    "layer": "check",
+    "subtype": "declare_war",
+    "label": "전쟁 선포권은 의회 (대통령은 군 통수권자)",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_us_constitution",
+        "loc": "Art. I §8 cl.11; Art. II §2 cl.1"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "chk_purse",
+    "from": "congress",
+    "to": "president",
+    "layer": "check",
+    "subtype": "appropriate",
+    "label": "재무부 지출은 법으로 정한 세출예산이 있어야 함",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_us_constitution",
+        "loc": "Art. I §9 cl.7"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "chk_amend",
+    "from": "congress",
+    "to": "states_all",
+    "layer": "check",
+    "subtype": "amend",
+    "label": "헌법 개정 — 양원 2/3 발의, 주 4분의 3 비준 (또는 주 2/3 요청 대회)",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_us_constitution",
+        "loc": "Art. V"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "chk_senate_elect",
+    "from": "states_all",
+    "to": "senate",
+    "layer": "check",
+    "subtype": "elect",
+    "label": "상원의원은 각 주 주민이 직접선거 (주당 2명)",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_us_amendments_11_27",
+        "loc": "Amend. XVII"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "chk_25th_inability",
+    "from": "vice_president",
+    "to": "president",
+    "layer": "check",
+    "subtype": "succeed",
+    "label": "부통령+각 부 장관 과반이 서면으로 대통령 직무불능 선언 가능, 사망·사임·해임 시 부통령 승계",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_us_amendments_11_27",
+        "loc": "Amend. XXV §1, §4"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "chk_income_tax_power",
+    "from": "congress",
+    "to": "taxpayers",
+    "layer": "check",
+    "subtype": "tax_power",
+    "label": "소득세 과세권 (출처 불문, 수정 16조)",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_us_amendments_11_27",
+        "loc": "Amend. XVI"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
     "id": "sup_fomc_banks",
     "from": "fomc",
     "to": "reserve_banks",
@@ -407,8 +509,12 @@
     "subtype": "direct",
     "label": "공개시장 운영 지시: 준비은행은 위원회가 정한 대로만 운영",
     "basis": "law",
-    "status": "sourced",
+    "status": "verified",
     "sources": [
+      {
+        "id": "src_12usc263_ohr",
+        "loc": "§263(b)"
+      },
       {
         "id": "src_12usc263_lii",
         "loc": "§263"
@@ -473,11 +579,19 @@
     "purpose": "사회보장·메디케어·건강",
     "rate": "주 지출의 일정 비율을 연방이 지급: FMAP = 100% − 주 비율(1인당 소득 제곱 비례, 45% 기준). 하한 50%, 상한 83% (§1396d(b))",
     "basis": "law",
-    "status": "sourced",
+    "status": "verified",
     "sources": [
+      {
+        "id": "src_42usc1396b_ohr",
+        "loc": "§1396b(a)(1)"
+      },
       {
         "id": "src_42usc1396b_lii",
         "loc": "§1396b(a)(1)"
+      },
+      {
+        "id": "src_42usc1396d_ohr",
+        "loc": "§1396d(b)"
       },
       {
         "id": "src_42usc1396d_lii",
@@ -794,8 +908,12 @@
     "purpose": "소득보장",
     "rate": "급여세 등 관련 세금 수입과 같은 금액을 기금에 배정 (§401(a))",
     "basis": "law",
-    "status": "sourced",
+    "status": "verified",
     "sources": [
+      {
+        "id": "src_42usc401_ohr",
+        "loc": "§401(a)"
+      },
       {
         "id": "src_42usc401_lii",
         "loc": "§401(a)"
@@ -932,6 +1050,65 @@
         "source": "src_ssa_tr2026_summary"
       }
     ]
+  },
+  {
+    "id": "rel_tx_fsp",
+    "from": "tx_state",
+    "to": "tx_districts",
+    "layer": "money",
+    "subtype": "transfer",
+    "label": "FSP 주 몫 → 학교구 (기본 지원 + 세율 노력별 보장)",
+    "purpose": "교육·훈련",
+    "rate": "Tier 1: 학생당 기본 지원(basic allotment)과 각종 가중 지원. Tier 2: 최대 압축세율을 넘는 세금 1센트(penny)마다 가중 학생당 일정액을 보장 (TEA 설명)",
+    "basis": "law",
+    "status": "sourced",
+    "sources": [
+      {
+        "id": "src_tea_fsp_onepager",
+        "loc": "FSP"
+      },
+      {
+        "id": "src_tx_edc_48051",
+        "loc": "§48.051(a)"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_tx_ptax",
+    "from": "property_tax",
+    "to": "tx_districts",
+    "layer": "tax",
+    "subtype": "route",
+    "label": "지방 재산세 → 학교구 (FSP의 지방 몫)",
+    "purpose": "교육·훈련",
+    "basis": "law",
+    "status": "sourced",
+    "sources": [
+      {
+        "id": "src_tea_fsp_onepager",
+        "loc": "Sources of funding"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_tx_reduce",
+    "from": "tx_districts",
+    "to": "tx_state",
+    "layer": "money",
+    "subtype": "transfer",
+    "label": "수입이 기준(entitlement)을 넘는 구는 수입 감축 — 통합·영역 분리·출석일수 크레딧 구매·타 구 학생 교육·과세기반 통합 중 선택",
+    "purpose": "교육·훈련",
+    "basis": "law",
+    "status": "sourced",
+    "sources": [
+      {
+        "id": "src_tx_edc_49002",
+        "loc": "§49.002"
+      }
+    ],
+    "checked": "2026-12-10"
   },
   {
     "id": "h_ca_state",
@@ -1106,7 +1283,7 @@
     "from": "fed",
     "to": "fomc",
     "layer": "hierarchy",
-    "status": "sourced",
+    "status": "verified",
     "basis": "law"
   },
   {
@@ -1114,7 +1291,7 @@
     "from": "fed",
     "to": "reserve_banks",
     "layer": "hierarchy",
-    "status": "sourced",
+    "status": "verified",
     "basis": "law"
   },
   {
@@ -1187,6 +1364,30 @@
     "to": "fed_board",
     "layer": "hierarchy",
     "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_tx_state",
+    "from": "states_all",
+    "to": "tx_state",
+    "layer": "hierarchy",
+    "status": "sourced",
+    "basis": "law"
+  },
+  {
+    "id": "h_tx_tea",
+    "from": "tx_state",
+    "to": "tx_tea",
+    "layer": "hierarchy",
+    "status": "sourced",
+    "basis": "law"
+  },
+  {
+    "id": "h_tx_districts",
+    "from": "tx_state",
+    "to": "tx_districts",
+    "layer": "hierarchy",
+    "status": "sourced",
     "basis": "law"
   }
 ]
