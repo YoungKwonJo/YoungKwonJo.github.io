@@ -200,11 +200,6 @@
       "url": "https://www.law.cornell.edu/uscode/text/2/631",
       "grade": "B"
     },
-    "src_2usc632_lii": {
-      "title": "2 U.S.C. §632 Annual adoption of concurrent resolution on the budget",
-      "url": "https://www.law.cornell.edu/uscode/text/2/632",
-      "grade": "B"
-    },
     "src_15usc41_govinfo": {
       "title": "15 U.S.C. §41 Federal Trade Commission established (U.S. Code 2023 edition)",
       "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap2-subchapI-sec41.htm",
@@ -233,6 +228,11 @@
     "src_fra_s10_frb": {
       "title": "Federal Reserve Act, Section 10: Board of Governors (Federal Reserve Board 공식 게시본)",
       "url": "https://www.federalreserve.gov/aboutthefed/section10.htm",
+      "grade": "A"
+    },
+    "src_fra_s12a_frb": {
+      "title": "Federal Reserve Act, Section 12A: Federal Open Market Committee (Federal Reserve Board 공식 게시본)",
+      "url": "https://www.federalreserve.gov/aboutthefed/section12a.htm",
       "grade": "A"
     },
     "src_26usc7803_govinfo": {
@@ -294,6 +294,76 @@
       "title": "26 U.S.C. §3101 Rate of tax, employees (GPO govinfo U.S. Code)",
       "url": "https://www.govinfo.gov/link/uscode/26/3101?link-type=html",
       "grade": "A"
+    },
+    "src_42usc1396b_ohr": {
+      "title": "42 U.S.C. §1396b Payment to States (GPO govinfo U.S. Code)",
+      "url": "https://www.govinfo.gov/link/uscode/42/1396b?link-type=html",
+      "grade": "A"
+    },
+    "src_42usc1396d_ohr": {
+      "title": "42 U.S.C. §1396d(b) Federal medical assistance percentage (GPO govinfo U.S. Code)",
+      "url": "https://www.govinfo.gov/link/uscode/42/1396d?link-type=html",
+      "grade": "A"
+    },
+    "src_42usc401_ohr": {
+      "title": "42 U.S.C. §401 Trust Funds (OLRC U.S. Code)",
+      "url": "https://uscode.house.gov/us/usc/t42/s401/",
+      "grade": "A"
+    },
+    "src_12usc263_ohr": {
+      "title": "12 U.S.C. §263 Federal Open Market Committee (OLRC U.S. Code)",
+      "url": "https://uscode.house.gov/us/usc/t12/s263/",
+      "grade": "A"
+    },
+    "src_2usc631_ohr": {
+      "title": "2 U.S.C. §631 Timetable (OLRC U.S. Code)",
+      "url": "https://uscode.house.gov/us/usc/t2/s631/",
+      "grade": "A"
+    },
+    "src_31usc1105_ohr": {
+      "title": "31 U.S.C. §1105 Budget contents and submission to Congress (OLRC U.S. Code)",
+      "url": "https://uscode.house.gov/us/usc/t31/s1105/",
+      "grade": "A"
+    },
+    "src_31usc1102_ohr": {
+      "title": "31 U.S.C. §1102 Fiscal year (OLRC U.S. Code)",
+      "url": "https://uscode.house.gov/us/usc/t31/s1102/",
+      "grade": "A"
+    },
+    "src_12usc222_ohr": {
+      "title": "12 U.S.C. §222 Federal Reserve districts (OLRC U.S. Code)",
+      "url": "https://uscode.house.gov/us/usc/t12/s222/",
+      "grade": "A"
+    },
+    "src_12usc289_ohr": {
+      "title": "12 U.S.C. §289 Dividends and surplus funds of Reserve banks (OLRC U.S. Code)",
+      "url": "https://uscode.house.gov/us/usc/t12/s289/",
+      "grade": "A"
+    },
+    "src_us_amendments_11_27": {
+      "title": "Constitution of the United States, Amendments 11-27 (transcription)",
+      "url": "https://www.archives.gov/founding-docs/amendments-11-27",
+      "grade": "A"
+    },
+    "src_tx_edc_48001": {
+      "title": "Texas Education Code §48.001 (Foundation School Program: state policy) — texas.public.law 열람본",
+      "url": "https://texas.public.law/statutes/tex._educ._code_section_48.001",
+      "grade": "B"
+    },
+    "src_tx_edc_48051": {
+      "title": "Texas Education Code §48.051 (basic allotment) — texas.public.law 열람본",
+      "url": "https://texas.public.law/statutes/tex._educ._code_section_48.051",
+      "grade": "B"
+    },
+    "src_tx_edc_49002": {
+      "title": "Texas Education Code §49.002 (district revenue above entitlement: reduction options) — texas.public.law 열람본",
+      "url": "https://texas.public.law/statutes/tex._educ._code_section_49.002",
+      "grade": "B"
+    },
+    "src_tea_fsp_onepager": {
+      "title": "TEA — Foundation School Program one-pager (March 2020)",
+      "url": "https://tea.texas.gov/sites/default/files/foundation-school-program-one-pager.pdf",
+      "grade": "B"
     }
   }
 }

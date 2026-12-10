@@ -95,13 +95,17 @@
     "type": "국회기관",
     "branch": "legislative",
     "parent": "congress",
-    "role": "주별 2명. 탄핵심판, 고위직 인준, 조약 비준(출석 2/3)",
+    "role": "주별 2명(주민 직접선거, 수정 17조). 탄핵심판, 고위직 인준, 조약 비준(출석 2/3)",
     "basis": "constitution",
     "status": "verified",
     "sources": [
       {
         "id": "src_us_constitution",
         "loc": "Art. I §3; Art. II §2"
+      },
+      {
+        "id": "src_us_amendments_11_27",
+        "loc": "Amend. XVII"
       }
     ],
     "checked": "2026-12-10"
@@ -113,13 +117,17 @@
     "type": "대통령",
     "branch": "executive",
     "head": "대통령",
-    "role": "행정권, 군 통수, 법 집행 책임, 법안 서명·거부",
+    "role": "행정권, 군 통수, 법 집행 책임, 법안 서명·거부. 대통령 선출은 2회까지(수정 22조)",
     "basis": "constitution",
     "status": "verified",
     "sources": [
       {
         "id": "src_us_constitution",
         "loc": "Art. II §1-3"
+      },
+      {
+        "id": "src_us_amendments_11_27",
+        "loc": "Amend. XXII §1"
       }
     ],
     "checked": "2026-12-10"
@@ -458,8 +466,20 @@
     "branch": "independent",
     "role": "중앙은행 체계: 이사회(Board of Governors) + 연방준비은행들 + 연방공개시장위원회",
     "basis": "law",
-    "status": "sourced",
+    "status": "verified",
     "sources": [
+      {
+        "id": "src_fra_s10_frb",
+        "loc": "§10"
+      },
+      {
+        "id": "src_fra_s12a_frb",
+        "loc": "§12A"
+      },
+      {
+        "id": "src_12usc222_ohr",
+        "loc": "§222"
+      },
       {
         "id": "src_12usc241_lii",
         "loc": "§241"
@@ -478,10 +498,18 @@
     "type": "위원회",
     "branch": "independent",
     "parent": "fed",
-    "role": "이사 7명 + 연방준비은행 총재 5명(뉴욕은 상시, 나머지는 지역 그룹이 선출)으로 구성. 준비은행의 공개시장 운영은 이 위원회의 지시에 따라서만 가능",
+    "role": "이사 7명 + 연방준비은행 총재·수석부총재 5명(뉴욕은 상시, 나머지는 지역 그룹이 선출)으로 구성. 준비은행의 공개시장 운영은 이 위원회의 지시에 따라서만 가능",
     "basis": "law",
-    "status": "sourced",
+    "status": "verified",
     "sources": [
+      {
+        "id": "src_12usc263_ohr",
+        "loc": "§263(a),(b)"
+      },
+      {
+        "id": "src_fra_s12a_frb",
+        "loc": "§12A"
+      },
       {
         "id": "src_12usc263_lii",
         "loc": "§263"
@@ -496,10 +524,18 @@
     "type": "묶음",
     "branch": "independent",
     "parent": "fed",
-    "role": "지역 연방준비은행들. 공개시장 운영 실행, 국채 보유, 순이익 중 배당·잉여금 한도 초과분을 재무부로 이전",
+    "role": "지역 연방준비은행들. 공개시장 운영은 FOMC 지시에 따름, 잉여금 한도(68.25억 달러) 초과분은 재무부로 이전",
     "basis": "law",
-    "status": "sourced",
+    "status": "verified",
     "sources": [
+      {
+        "id": "src_12usc263_ohr",
+        "loc": "§263(b)"
+      },
+      {
+        "id": "src_12usc289_ohr",
+        "loc": "§289(a)"
+      },
       {
         "id": "src_12usc263_lii",
         "loc": "§263"
@@ -1054,6 +1090,64 @@
       {
         "id": "src_ssa_tr2026_summary",
         "loc": "Summary"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "tx_state",
+    "name": "텍사스주 정부 (State of Texas)",
+    "kind": "org",
+    "type": "주",
+    "branch": "local",
+    "parent": "states_all",
+    "role": "대표 주 2(M2-3). 법에 공공교육은 주의 책임이라는 정책이 명시, Foundation School Program(FSP)으로 학교 재정 부담",
+    "basis": "law",
+    "status": "sourced",
+    "sources": [
+      {
+        "id": "src_tx_edc_48001",
+        "loc": "§48.001(a)"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "tx_tea",
+    "name": "텍사스 교육청 (Texas Education Agency, TEA)",
+    "kind": "org",
+    "type": "주 기관",
+    "branch": "local",
+    "parent": "tx_state",
+    "role": "Foundation School Program 운영 기관 (학교구에 줄 주·지방 몫을 계산)",
+    "basis": "law",
+    "status": "sourced",
+    "sources": [
+      {
+        "id": "src_tea_fsp_onepager",
+        "loc": "FSP"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "tx_districts",
+    "name": "텍사스 학교구 (Texas school districts, 묶음)",
+    "kind": "group",
+    "type": "묶음",
+    "branch": "local",
+    "parent": "tx_state",
+    "role": "학생 1인당 기본 지원(basic allotment) 등 FSP 몫을 받고 지방 재산세를 걷는 학교구들. 수입이 기준을 넘는 구는 수입을 줄여야 함",
+    "basis": "law",
+    "status": "sourced",
+    "sources": [
+      {
+        "id": "src_tx_edc_48051",
+        "loc": "§48.051(a)"
+      },
+      {
+        "id": "src_tx_edc_49002",
+        "loc": "§49.002"
       }
     ],
     "checked": "2026-12-10"

@@ -5,11 +5,19 @@
     "layer": "money",
     "cycle": "annual",
     "basis": "law",
-    "status": "sourced",
+    "status": "verified",
     "sources": [
+      {
+        "id": "src_31usc1105_ohr",
+        "loc": "§1105(a)"
+      },
       {
         "id": "src_31usc1105_lii",
         "loc": "§1105(a)"
+      },
+      {
+        "id": "src_2usc631_ohr",
+        "loc": "§631"
       },
       {
         "id": "src_2usc631_lii",
@@ -27,6 +35,10 @@
         "basis": "law",
         "sources": [
           {
+            "id": "src_31usc1105_ohr",
+            "loc": "§1105(a)"
+          },
+          {
             "id": "src_31usc1105_lii",
             "loc": "§1105(a)"
           }
@@ -40,6 +52,10 @@
         "timing": "2월 15일",
         "basis": "law",
         "sources": [
+          {
+            "id": "src_2usc631_ohr",
+            "loc": "§631"
+          },
           {
             "id": "src_2usc631_lii",
             "loc": "§631"
@@ -55,6 +71,10 @@
         "basis": "law",
         "sources": [
           {
+            "id": "src_2usc631_ohr",
+            "loc": "§631"
+          },
+          {
             "id": "src_2usc631_lii",
             "loc": "§631"
           }
@@ -69,8 +89,8 @@
         "basis": "law",
         "sources": [
           {
-            "id": "src_2usc632_lii",
-            "loc": "§632(a)"
+            "id": "src_2usc631_ohr",
+            "loc": "§631"
           }
         ]
       },
@@ -82,6 +102,10 @@
         "timing": "5월 15일",
         "basis": "law",
         "sources": [
+          {
+            "id": "src_2usc631_ohr",
+            "loc": "§631"
+          },
           {
             "id": "src_2usc631_lii",
             "loc": "§631"
@@ -97,6 +121,10 @@
         "basis": "law",
         "sources": [
           {
+            "id": "src_2usc631_ohr",
+            "loc": "§631"
+          },
+          {
             "id": "src_2usc631_lii",
             "loc": "§631"
           }
@@ -111,6 +139,10 @@
         "basis": "law",
         "sources": [
           {
+            "id": "src_2usc631_ohr",
+            "loc": "§631"
+          },
+          {
             "id": "src_2usc631_lii",
             "loc": "§631"
           }
@@ -124,6 +156,10 @@
         "timing": "6월 30일",
         "basis": "law",
         "sources": [
+          {
+            "id": "src_2usc631_ohr",
+            "loc": "§631"
+          },
           {
             "id": "src_2usc631_lii",
             "loc": "§631"
@@ -152,6 +188,10 @@
         "timing": "10월 1일",
         "basis": "law",
         "sources": [
+          {
+            "id": "src_31usc1102_ohr",
+            "loc": "§1102"
+          },
           {
             "id": "src_31usc1102_lii",
             "loc": "§1102"

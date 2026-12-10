@@ -55,12 +55,14 @@ window.UOP_CONFIG = {
       "rel_fed_hold_treasuries", "rel_fed_remit", "rel_ss_oasi_invest", "rel_ss_di_invest" ] },
     { id: "ca", label: "대표 주: 캘리포니아 학교 재원", layer: "money", ids: [
       "rel_ca_gf", "rel_ca_ptax", "chk_ca_prop98" ] },
+    { id: "tx", label: "대표 주 2: 텍사스 학교 재원", layer: "money", ids: [
+      "rel_tx_fsp", "rel_tx_ptax", "rel_tx_reduce" ] },
     { id: "transfer", label: "연방→주·지방으로 가는 돈", layer: "money", subtype: "transfer" }
   ],
   subtypeLabel: {
     impeach: "탄핵", inspect: "감사·조사", consent: "상원 인준", appoint: "임명", veto: "거부권", override: "거부권 무효화",
     audit: "감사", review: "사법심사", transfer: "이전(보조금)", budget: "예산안", appropriate: "세출예산", pay: "납부",
-    establish: "설치", route: "경로", dividend: "배당", subsidy: "보조금", guarantee: "최소 보장", remit: "이익금 납부", direct: "운영 지시", invest: "투자", payout: "급여 지급", fund: "기금 적립"
+    establish: "설치", route: "경로", dividend: "배당", subsidy: "보조금", guarantee: "최소 보장", remit: "이익금 납부", direct: "운영 지시", invest: "투자", payout: "급여 지급", fund: "기금 적립", declare_war: "전쟁 선포", amend: "헌법 개정", elect: "선거", succeed: "승계·직무불능", tax_power: "과세권"
   },
   layerLabel: { hierarchy: "소속", tax: "세금", money: "돈", check: "견제", supervise: "감독" }
 };
