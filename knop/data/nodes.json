@@ -1,0 +1,3368 @@
+[
+  {
+    "id": "president",
+    "name": "대통령",
+    "kind": "org",
+    "type": "대통령",
+    "branch": "executive",
+    "head": "대통령",
+    "role": "국가원수, 행정권을 가진 정부의 수반",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_constitution",
+        "loc": "제66조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "cabinet_council",
+    "name": "국무회의",
+    "kind": "org",
+    "type": "회의체",
+    "branch": "executive",
+    "parent": "president",
+    "role": "정부의 중요 정책 심의. 의장 대통령, 부의장 국무총리, 국무위원 15~30인",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_constitution",
+        "loc": "제88조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "national_security_council",
+    "name": "국가안전보장회의",
+    "kind": "org",
+    "type": "회의체",
+    "branch": "executive",
+    "parent": "president",
+    "role": "안보 관련 정책에 관해 국무회의 심의 전 대통령 자문",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_constitution",
+        "loc": "제91조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "pm",
+    "name": "국무총리",
+    "kind": "org",
+    "type": "총리",
+    "branch": "executive",
+    "parent": "president",
+    "head": "국무총리",
+    "role": "국회 동의로 대통령이 임명. 대통령 명을 받아 행정각부 통할",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_constitution",
+        "loc": "제86조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "bai",
+    "name": "감사원",
+    "kind": "org",
+    "type": "헌법기관",
+    "branch": "executive",
+    "parent": "president",
+    "role": "결산 검사, 국가·법정 단체 회계검사, 행정기관·공무원 직무감찰",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_constitution",
+        "loc": "제97조"
+      }
+    ],
+    "checked": "2026-12-10",
+    "budget": {
+      "year": 2026,
+      "kind": "총지출",
+      "stage": "확정",
+      "unit": "억원",
+      "value": 1444,
+      "status": "sourced",
+      "sources": [
+        {
+          "id": "src_nabo_budget_2026",
+          "loc": "2026년도 부처별 총지출 예산 규모 (pp.4~6)"
+        },
+        {
+          "id": "src_news_mohw_budget_2026",
+          "loc": "보건복지부 137조4949억원 (교차 확인 1건)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "national_assembly",
+    "name": "국회",
+    "kind": "org",
+    "type": "국회",
+    "branch": "legislative",
+    "role": "입법권, 예산안 심의·확정",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_constitution",
+        "loc": "제40조, 제54조"
+      }
+    ],
+    "checked": "2026-12-10",
+    "budget": {
+      "year": 2026,
+      "kind": "총지출",
+      "stage": "확정",
+      "unit": "억원",
+      "value": 8101,
+      "status": "sourced",
+      "sources": [
+        {
+          "id": "src_nabo_budget_2026",
+          "loc": "2026년도 부처별 총지출 예산 규모 (pp.4~6)"
+        },
+        {
+          "id": "src_news_mohw_budget_2026",
+          "loc": "보건복지부 137조4949억원 (교차 확인 1건)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "supreme_court",
+    "name": "대법원",
+    "kind": "org",
+    "type": "법원",
+    "branch": "judicial",
+    "role": "최고법원",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_constitution",
+        "loc": "제101조, 제102조"
+      }
+    ],
+    "checked": "2026-12-10",
+    "budget": {
+      "year": 2026,
+      "kind": "총지출",
+      "stage": "확정",
+      "unit": "억원",
+      "value": 25072,
+      "status": "sourced",
+      "sources": [
+        {
+          "id": "src_nabo_budget_2026",
+          "loc": "2026년도 부처별 총지출 예산 규모 (pp.4~6)"
+        },
+        {
+          "id": "src_news_mohw_budget_2026",
+          "loc": "보건복지부 137조4949억원 (교차 확인 1건)"
+        }
+      ],
+      "note": "대법원 소관 (각급법원 포함)"
+    }
+  },
+  {
+    "id": "courts_all",
+    "name": "각급법원 (묶음)",
+    "kind": "group",
+    "type": "법원",
+    "branch": "judicial",
+    "parent": "supreme_court",
+    "role": "법원은 대법원과 각급법원으로 조직",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_constitution",
+        "loc": "제101조 제2항"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "constitutional_court",
+    "name": "헌법재판소",
+    "kind": "org",
+    "type": "헌재",
+    "branch": "judicial",
+    "role": "위헌법률·탄핵·정당해산·권한쟁의·헌법소원 심판. 재판관 9인(대통령 3, 국회 3, 대법원장 3)",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_constitution",
+        "loc": "제111조"
+      }
+    ],
+    "checked": "2026-12-10",
+    "budget": {
+      "year": 2026,
+      "kind": "총지출",
+      "stage": "확정",
+      "unit": "억원",
+      "value": 621,
+      "status": "sourced",
+      "sources": [
+        {
+          "id": "src_nabo_budget_2026",
+          "loc": "2026년도 부처별 총지출 예산 규모 (pp.4~6)"
+        },
+        {
+          "id": "src_news_mohw_budget_2026",
+          "loc": "보건복지부 137조4949억원 (교차 확인 1건)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "nec",
+    "name": "중앙선거관리위원회",
+    "kind": "org",
+    "type": "선관위",
+    "branch": "independent",
+    "role": "선거·국민투표 관리, 정당 사무. 위원 9인(대통령 3, 국회 3, 대법원장 3)",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_constitution",
+        "loc": "제114조"
+      }
+    ],
+    "checked": "2026-12-10",
+    "budget": {
+      "year": 2026,
+      "kind": "총지출",
+      "stage": "확정",
+      "unit": "억원",
+      "value": 4847,
+      "status": "sourced",
+      "sources": [
+        {
+          "id": "src_nabo_budget_2026",
+          "loc": "2026년도 부처별 총지출 예산 규모 (pp.4~6)"
+        },
+        {
+          "id": "src_news_mohw_budget_2026",
+          "loc": "보건복지부 137조4949억원 (교차 확인 1건)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "presidential_secretariat",
+    "name": "대통령비서실",
+    "kind": "org",
+    "type": "직속기관",
+    "branch": "executive",
+    "parent": "president",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_gov_org_act",
+        "loc": "제14조"
+      }
+    ],
+    "checked": "2026-12-10",
+    "budget": {
+      "year": 2026,
+      "kind": "총지출",
+      "stage": "확정",
+      "unit": "억원",
+      "value": 1051,
+      "status": "sourced",
+      "sources": [
+        {
+          "id": "src_nabo_budget_2026",
+          "loc": "2026년도 부처별 총지출 예산 규모 (pp.4~6)"
+        },
+        {
+          "id": "src_news_mohw_budget_2026",
+          "loc": "보건복지부 137조4949억원 (교차 확인 1건)"
+        }
+      ],
+      "note": "대통령비서실 및 국가안보실 합산"
+    }
+  },
+  {
+    "id": "national_security_office",
+    "name": "국가안보실",
+    "kind": "org",
+    "type": "직속기관",
+    "branch": "executive",
+    "parent": "president",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_gov_org_act",
+        "loc": "제15조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "presidential_security_service",
+    "name": "대통령경호처",
+    "kind": "org",
+    "type": "직속기관",
+    "branch": "executive",
+    "parent": "president",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_gov_org_act",
+        "loc": "제16조"
+      }
+    ],
+    "checked": "2026-12-10",
+    "budget": {
+      "year": 2026,
+      "kind": "총지출",
+      "stage": "확정",
+      "unit": "억원",
+      "value": 1322,
+      "status": "sourced",
+      "sources": [
+        {
+          "id": "src_nabo_budget_2026",
+          "loc": "2026년도 부처별 총지출 예산 규모 (pp.4~6)"
+        },
+        {
+          "id": "src_news_mohw_budget_2026",
+          "loc": "보건복지부 137조4949억원 (교차 확인 1건)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "nis",
+    "name": "국가정보원",
+    "kind": "org",
+    "type": "직속기관",
+    "branch": "executive",
+    "parent": "president",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_gov_org_act",
+        "loc": "제17조"
+      }
+    ],
+    "checked": "2026-12-10",
+    "budget": {
+      "year": 2026,
+      "kind": "총지출",
+      "stage": "확정",
+      "unit": "억원",
+      "value": 9605,
+      "status": "sourced",
+      "sources": [
+        {
+          "id": "src_nabo_budget_2026",
+          "loc": "2026년도 부처별 총지출 예산 규모 (pp.4~6)"
+        },
+        {
+          "id": "src_news_mohw_budget_2026",
+          "loc": "보건복지부 137조4949억원 (교차 확인 1건)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "kcc",
+    "name": "방송미디어통신위원회",
+    "kind": "org",
+    "type": "위원회",
+    "branch": "executive",
+    "parent": "president",
+    "role": "방송미디어 진흥·규제, 통신 규제와 이용자 보호",
+    "basis": "law",
+    "valid_from": "2025-10-01",
+    "replaces": [
+      "kcc_old"
+    ],
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_kcc_act",
+        "loc": "제3조 제1항"
+      },
+      {
+        "id": "src_gov_org_act",
+        "loc": "제2조 제2항 제1호 (2025-10-01 개정)"
+      }
+    ],
+    "checked": "2026-12-10",
+    "budget": {
+      "year": 2026,
+      "kind": "총지출",
+      "stage": "확정",
+      "unit": "억원",
+      "value": 730,
+      "status": "sourced",
+      "sources": [
+        {
+          "id": "src_nabo_budget_2026",
+          "loc": "2026년도 부처별 총지출 예산 규모 (pp.4~6)"
+        },
+        {
+          "id": "src_news_mohw_budget_2026",
+          "loc": "보건복지부 137조4949억원 (교차 확인 1건)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "opm",
+    "name": "국무조정실",
+    "kind": "org",
+    "type": "총리 보좌기관",
+    "branch": "executive",
+    "parent": "pm",
+    "role": "행정 지휘·감독, 정책 조정, 정부업무평가, 규제개혁",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_gov_org_act",
+        "loc": "제20조"
+      }
+    ],
+    "checked": "2026-12-10",
+    "budget": {
+      "year": 2026,
+      "kind": "총지출",
+      "stage": "확정",
+      "unit": "억원",
+      "value": 8530,
+      "status": "sourced",
+      "sources": [
+        {
+          "id": "src_nabo_budget_2026",
+          "loc": "2026년도 부처별 총지출 예산 규모 (pp.4~6)"
+        },
+        {
+          "id": "src_news_mohw_budget_2026",
+          "loc": "보건복지부 137조4949억원 (교차 확인 1건)"
+        }
+      ],
+      "note": "국무조정실 및 국무총리비서실 합산"
+    }
+  },
+  {
+    "id": "pm_secretariat",
+    "name": "국무총리비서실",
+    "kind": "org",
+    "type": "총리 보좌기관",
+    "branch": "executive",
+    "parent": "pm",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_gov_org_act",
+        "loc": "제21조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "mopb",
+    "name": "기획예산처",
+    "kind": "org",
+    "type": "처",
+    "branch": "executive",
+    "parent": "pm",
+    "head": "장관 (국무위원)",
+    "role": "중장기 국가발전전략, 재정정책, 예산·기금 편성·집행·성과관리, 민간투자, 국가채무",
+    "basis": "law",
+    "valid_from": "2026-01-02",
+    "replaces": [
+      "mosf"
+    ],
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_gov_org_act",
+        "loc": "제23조"
+      },
+      {
+        "id": "src_gov_org_act_21065",
+        "loc": "부칙 제1조 제1호 가목 (제23조 2026-01-02 시행)"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "mpm",
+    "name": "인사혁신처",
+    "kind": "org",
+    "type": "처",
+    "branch": "executive",
+    "parent": "pm",
+    "role": "공무원 인사·윤리·복무·연금",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_gov_org_act",
+        "loc": "제24조"
+      }
+    ],
+    "checked": "2026-12-10",
+    "budget": {
+      "year": 2026,
+      "kind": "총지출",
+      "stage": "확정",
+      "unit": "억원",
+      "value": 303043,
+      "status": "sourced",
+      "sources": [
+        {
+          "id": "src_nabo_budget_2026",
+          "loc": "2026년도 부처별 총지출 예산 규모 (pp.4~6)"
+        },
+        {
+          "id": "src_news_mohw_budget_2026",
+          "loc": "보건복지부 137조4949억원 (교차 확인 1건)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "moleg",
+    "name": "법제처",
+    "kind": "org",
+    "type": "처",
+    "branch": "executive",
+    "parent": "pm",
+    "role": "법령안·조약안 심사",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_gov_org_act",
+        "loc": "제25조"
+      }
+    ],
+    "checked": "2026-12-10",
+    "budget": {
+      "year": 2026,
+      "kind": "총지출",
+      "stage": "확정",
+      "unit": "억원",
+      "value": 606,
+      "status": "sourced",
+      "sources": [
+        {
+          "id": "src_nabo_budget_2026",
+          "loc": "2026년도 부처별 총지출 예산 규모 (pp.4~6)"
+        },
+        {
+          "id": "src_news_mohw_budget_2026",
+          "loc": "보건복지부 137조4949억원 (교차 확인 1건)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mfds",
+    "name": "식품의약품안전처",
+    "kind": "org",
+    "type": "처",
+    "branch": "executive",
+    "parent": "pm",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_gov_org_act",
+        "loc": "제26조"
+      }
+    ],
+    "checked": "2026-12-10",
+    "budget": {
+      "year": 2026,
+      "kind": "총지출",
+      "stage": "확정",
+      "unit": "억원",
+      "value": 8320,
+      "status": "sourced",
+      "sources": [
+        {
+          "id": "src_nabo_budget_2026",
+          "loc": "2026년도 부처별 총지출 예산 규모 (pp.4~6)"
+        },
+        {
+          "id": "src_news_mohw_budget_2026",
+          "loc": "보건복지부 137조4949억원 (교차 확인 1건)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "nds",
+    "name": "국가데이터처",
+    "kind": "org",
+    "type": "처",
+    "branch": "executive",
+    "parent": "pm",
+    "role": "통계 기준·인구조사, 통계·데이터 총괄",
+    "basis": "law",
+    "valid_from": "2025-10-01",
+    "replaces": [
+      "kostat"
+    ],
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_gov_org_act",
+        "loc": "제27조"
+      }
+    ],
+    "checked": "2026-12-10",
+    "budget": {
+      "year": 2026,
+      "kind": "총지출",
+      "stage": "확정",
+      "unit": "억원",
+      "value": 4567,
+      "status": "sourced",
+      "sources": [
+        {
+          "id": "src_nabo_budget_2026",
+          "loc": "2026년도 부처별 총지출 예산 규모 (pp.4~6)"
+        },
+        {
+          "id": "src_news_mohw_budget_2026",
+          "loc": "보건복지부 137조4949억원 (교차 확인 1건)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "moip",
+    "name": "지식재산처",
+    "kind": "org",
+    "type": "처",
+    "branch": "executive",
+    "parent": "pm",
+    "role": "지식재산, 심사·심판",
+    "basis": "law",
+    "valid_from": "2025-10-01",
+    "replaces": [
+      "kipo"
+    ],
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_gov_org_act",
+        "loc": "제28조"
+      }
+    ],
+    "checked": "2026-12-10",
+    "budget": {
+      "year": 2026,
+      "kind": "총지출",
+      "stage": "확정",
+      "unit": "억원",
+      "value": 6308,
+      "status": "sourced",
+      "sources": [
+        {
+          "id": "src_nabo_budget_2026",
+          "loc": "2026년도 부처별 총지출 예산 규모 (pp.4~6)"
+        },
+        {
+          "id": "src_news_mohw_budget_2026",
+          "loc": "보건복지부 137조4949억원 (교차 확인 1건)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ftc",
+    "name": "공정거래위원회",
+    "kind": "org",
+    "type": "위원회",
+    "branch": "executive",
+    "parent": "pm",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_fair_trade_act",
+        "loc": "제54조 제1항"
+      },
+      {
+        "id": "src_gov_org_act",
+        "loc": "제2조 제2항 제2호"
+      }
+    ],
+    "checked": "2026-12-10",
+    "budget": {
+      "year": 2026,
+      "kind": "총지출",
+      "stage": "확정",
+      "unit": "억원",
+      "value": 1892,
+      "status": "sourced",
+      "sources": [
+        {
+          "id": "src_nabo_budget_2026",
+          "loc": "2026년도 부처별 총지출 예산 규모 (pp.4~6)"
+        },
+        {
+          "id": "src_news_mohw_budget_2026",
+          "loc": "보건복지부 137조4949억원 (교차 확인 1건)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "acrc",
+    "name": "국민권익위원회",
+    "kind": "org",
+    "type": "위원회",
+    "branch": "executive",
+    "parent": "pm",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_acrc_act",
+        "loc": "제11조 제1항"
+      },
+      {
+        "id": "src_gov_org_act",
+        "loc": "제2조 제2항 제3호"
+      }
+    ],
+    "checked": "2026-12-10",
+    "budget": {
+      "year": 2026,
+      "kind": "총지출",
+      "stage": "확정",
+      "unit": "억원",
+      "value": 1117,
+      "status": "sourced",
+      "sources": [
+        {
+          "id": "src_nabo_budget_2026",
+          "loc": "2026년도 부처별 총지출 예산 규모 (pp.4~6)"
+        },
+        {
+          "id": "src_news_mohw_budget_2026",
+          "loc": "보건복지부 137조4949억원 (교차 확인 1건)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fsc",
+    "name": "금융위원회",
+    "kind": "org",
+    "type": "위원회",
+    "branch": "executive",
+    "parent": "pm",
+    "role": "금융정책, 외국환업무 취급기관 건전성 감독, 금융감독",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_fsc_act",
+        "loc": "제3조 제1항"
+      },
+      {
+        "id": "src_gov_org_act",
+        "loc": "제2조 제2항 제4호"
+      }
+    ],
+    "checked": "2026-12-10",
+    "budget": {
+      "year": 2026,
+      "kind": "총지출",
+      "stage": "확정",
+      "unit": "억원",
+      "value": 21528,
+      "status": "sourced",
+      "sources": [
+        {
+          "id": "src_nabo_budget_2026",
+          "loc": "2026년도 부처별 총지출 예산 규모 (pp.4~6)"
+        },
+        {
+          "id": "src_news_mohw_budget_2026",
+          "loc": "보건복지부 137조4949억원 (교차 확인 1건)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pipc",
+    "name": "개인정보 보호위원회",
+    "kind": "org",
+    "type": "위원회",
+    "branch": "executive",
+    "parent": "pm",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_pipa",
+        "loc": "제7조 제1항"
+      },
+      {
+        "id": "src_gov_org_act",
+        "loc": "제2조 제2항 제5호"
+      }
+    ],
+    "checked": "2026-12-10",
+    "budget": {
+      "year": 2026,
+      "kind": "총지출",
+      "stage": "확정",
+      "unit": "억원",
+      "value": 729,
+      "status": "sourced",
+      "sources": [
+        {
+          "id": "src_nabo_budget_2026",
+          "loc": "2026년도 부처별 총지출 예산 규모 (pp.4~6)"
+        },
+        {
+          "id": "src_news_mohw_budget_2026",
+          "loc": "보건복지부 137조4949억원 (교차 확인 1건)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "nssc",
+    "name": "원자력안전위원회",
+    "kind": "org",
+    "type": "위원회",
+    "branch": "executive",
+    "parent": "pm",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_nssc_act",
+        "loc": "제3조 제1항"
+      },
+      {
+        "id": "src_gov_org_act",
+        "loc": "제2조 제2항 제6호"
+      }
+    ],
+    "checked": "2026-12-10",
+    "budget": {
+      "year": 2026,
+      "kind": "총지출",
+      "stage": "확정",
+      "unit": "억원",
+      "value": 1045,
+      "status": "sourced",
+      "sources": [
+        {
+          "id": "src_nabo_budget_2026",
+          "loc": "2026년도 부처별 총지출 예산 규모 (pp.4~6)"
+        },
+        {
+          "id": "src_news_mohw_budget_2026",
+          "loc": "보건복지부 137조4949억원 (교차 확인 1건)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mofe",
+    "name": "재정경제부",
+    "kind": "org",
+    "type": "부",
+    "branch": "executive",
+    "parent": "president",
+    "head": "장관 (국무위원)",
+    "role": "경제정책, 화폐·외환·국고·정부회계·내국세제·관세·국제금융, 공공기관 관리, 국유재산",
+    "basis": "law",
+    "valid_from": "2026-01-02",
+    "replaces": [
+      "mosf"
+    ],
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_gov_org_act",
+        "loc": "제29조 제1항 제1호"
+      },
+      {
+        "id": "src_gov_org_act",
+        "loc": "제30조 제1항"
+      },
+      {
+        "id": "src_gov_org_act_21065",
+        "loc": "부칙 제1조 제1호 가목 (제29조 제1항 제1호·제30조 2026-01-02 시행)"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "msit",
+    "name": "과학기술정보통신부",
+    "kind": "org",
+    "type": "부",
+    "branch": "executive",
+    "parent": "president",
+    "head": "장관 (국무위원)",
+    "role": "과학기술정책, 인공지능 정책, 정보통신, 우편",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_gov_org_act",
+        "loc": "제29조 제1항 제2호"
+      },
+      {
+        "id": "src_gov_org_act",
+        "loc": "제31조 제1항"
+      }
+    ],
+    "checked": "2026-12-10",
+    "budget": {
+      "year": 2026,
+      "kind": "총지출",
+      "stage": "확정",
+      "unit": "억원",
+      "value": 237622,
+      "status": "sourced",
+      "sources": [
+        {
+          "id": "src_nabo_budget_2026",
+          "loc": "2026년도 부처별 총지출 예산 규모 (pp.4~6)"
+        },
+        {
+          "id": "src_news_mohw_budget_2026",
+          "loc": "보건복지부 137조4949억원 (교차 확인 1건)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "moe",
+    "name": "교육부",
+    "kind": "org",
+    "type": "부",
+    "branch": "executive",
+    "parent": "president",
+    "head": "장관 (국무위원)",
+    "role": "인적자원개발, 영유아 보육·교육, 학교교육·평생교육, 학술",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_gov_org_act",
+        "loc": "제29조 제1항 제3호"
+      },
+      {
+        "id": "src_gov_org_act",
+        "loc": "제32조 제1항"
+      }
+    ],
+    "checked": "2026-12-10",
+    "budget": {
+      "year": 2026,
+      "kind": "총지출",
+      "stage": "확정",
+      "unit": "억원",
+      "value": 1063607,
+      "status": "sourced",
+      "sources": [
+        {
+          "id": "src_nabo_budget_2026",
+          "loc": "2026년도 부처별 총지출 예산 규모 (pp.4~6)"
+        },
+        {
+          "id": "src_news_mohw_budget_2026",
+          "loc": "보건복지부 137조4949억원 (교차 확인 1건)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mofa",
+    "name": "외교부",
+    "kind": "org",
+    "type": "부",
+    "branch": "executive",
+    "parent": "president",
+    "head": "장관 (국무위원)",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_gov_org_act",
+        "loc": "제29조 제1항 제4호"
+      },
+      {
+        "id": "src_gov_org_act",
+        "loc": "제33조 제1항"
+      }
+    ],
+    "checked": "2026-12-10",
+    "budget": {
+      "year": 2026,
+      "kind": "총지출",
+      "stage": "확정",
+      "unit": "억원",
+      "value": 36152,
+      "status": "sourced",
+      "sources": [
+        {
+          "id": "src_nabo_budget_2026",
+          "loc": "2026년도 부처별 총지출 예산 규모 (pp.4~6)"
+        },
+        {
+          "id": "src_news_mohw_budget_2026",
+          "loc": "보건복지부 137조4949억원 (교차 확인 1건)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mou",
+    "name": "통일부",
+    "kind": "org",
+    "type": "부",
+    "branch": "executive",
+    "parent": "president",
+    "head": "장관 (국무위원)",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_gov_org_act",
+        "loc": "제29조 제1항 제5호"
+      }
+    ],
+    "checked": "2026-12-10",
+    "budget": {
+      "year": 2026,
+      "kind": "총지출",
+      "stage": "확정",
+      "unit": "억원",
+      "value": 12447,
+      "status": "sourced",
+      "sources": [
+        {
+          "id": "src_nabo_budget_2026",
+          "loc": "2026년도 부처별 총지출 예산 규모 (pp.4~6)"
+        },
+        {
+          "id": "src_news_mohw_budget_2026",
+          "loc": "보건복지부 137조4949억원 (교차 확인 1건)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "moj",
+    "name": "법무부",
+    "kind": "org",
+    "type": "부",
+    "branch": "executive",
+    "parent": "president",
+    "head": "장관 (국무위원)",
+    "role": "검사사무·행형·인권옹호·출입국관리",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_gov_org_act",
+        "loc": "제29조 제1항 제6호"
+      },
+      {
+        "id": "src_gov_org_act",
+        "loc": "제35조 제1항"
+      }
+    ],
+    "checked": "2026-12-10",
+    "budget": {
+      "year": 2026,
+      "kind": "총지출",
+      "stage": "확정",
+      "unit": "억원",
+      "value": 47046,
+      "status": "sourced",
+      "sources": [
+        {
+          "id": "src_nabo_budget_2026",
+          "loc": "2026년도 부처별 총지출 예산 규모 (pp.4~6)"
+        },
+        {
+          "id": "src_news_mohw_budget_2026",
+          "loc": "보건복지부 137조4949억원 (교차 확인 1건)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mnd",
+    "name": "국방부",
+    "kind": "org",
+    "type": "부",
+    "branch": "executive",
+    "parent": "president",
+    "head": "장관 (국무위원)",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_gov_org_act",
+        "loc": "제29조 제1항 제7호"
+      },
+      {
+        "id": "src_gov_org_act",
+        "loc": "제36조 제1항"
+      }
+    ],
+    "checked": "2026-12-10",
+    "budget": {
+      "year": 2026,
+      "kind": "총지출",
+      "stage": "확정",
+      "unit": "억원",
+      "value": 472318,
+      "status": "sourced",
+      "sources": [
+        {
+          "id": "src_nabo_budget_2026",
+          "loc": "2026년도 부처별 총지출 예산 규모 (pp.4~6)"
+        },
+        {
+          "id": "src_news_mohw_budget_2026",
+          "loc": "보건복지부 137조4949억원 (교차 확인 1건)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mois",
+    "name": "행정안전부",
+    "kind": "org",
+    "type": "부",
+    "branch": "executive",
+    "parent": "president",
+    "head": "장관 (국무위원)",
+    "role": "정부조직·정원, 지방자치제도, 지방자치단체 재정·세제, 선거 지원, 안전·재난",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_gov_org_act",
+        "loc": "제29조 제1항 제8호"
+      },
+      {
+        "id": "src_gov_org_act",
+        "loc": "제37조 제1항"
+      }
+    ],
+    "checked": "2026-12-10",
+    "budget": {
+      "year": 2026,
+      "kind": "총지출",
+      "stage": "확정",
+      "unit": "억원",
+      "value": 769055,
+      "status": "sourced",
+      "sources": [
+        {
+          "id": "src_nabo_budget_2026",
+          "loc": "2026년도 부처별 총지출 예산 규모 (pp.4~6)"
+        },
+        {
+          "id": "src_news_mohw_budget_2026",
+          "loc": "보건복지부 137조4949억원 (교차 확인 1건)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mpva",
+    "name": "국가보훈부",
+    "kind": "org",
+    "type": "부",
+    "branch": "executive",
+    "parent": "president",
+    "head": "장관 (국무위원)",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_gov_org_act",
+        "loc": "제29조 제1항 제9호"
+      }
+    ],
+    "checked": "2026-12-10",
+    "budget": {
+      "year": 2026,
+      "kind": "총지출",
+      "stage": "확정",
+      "unit": "억원",
+      "value": 66870,
+      "status": "sourced",
+      "sources": [
+        {
+          "id": "src_nabo_budget_2026",
+          "loc": "2026년도 부처별 총지출 예산 규모 (pp.4~6)"
+        },
+        {
+          "id": "src_news_mohw_budget_2026",
+          "loc": "보건복지부 137조4949억원 (교차 확인 1건)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mcst",
+    "name": "문화체육관광부",
+    "kind": "org",
+    "type": "부",
+    "branch": "executive",
+    "parent": "president",
+    "head": "장관 (국무위원)",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_gov_org_act",
+        "loc": "제29조 제1항 제10호"
+      },
+      {
+        "id": "src_gov_org_act",
+        "loc": "제39조 제1항"
+      }
+    ],
+    "checked": "2026-12-10",
+    "budget": {
+      "year": 2026,
+      "kind": "총지출",
+      "stage": "확정",
+      "unit": "억원",
+      "value": 78555,
+      "status": "sourced",
+      "sources": [
+        {
+          "id": "src_nabo_budget_2026",
+          "loc": "2026년도 부처별 총지출 예산 규모 (pp.4~6)"
+        },
+        {
+          "id": "src_news_mohw_budget_2026",
+          "loc": "보건복지부 137조4949억원 (교차 확인 1건)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mafra",
+    "name": "농림축산식품부",
+    "kind": "org",
+    "type": "부",
+    "branch": "executive",
+    "parent": "president",
+    "head": "장관 (국무위원)",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_gov_org_act",
+        "loc": "제29조 제1항 제11호"
+      },
+      {
+        "id": "src_gov_org_act",
+        "loc": "제40조 제1항"
+      }
+    ],
+    "checked": "2026-12-10",
+    "budget": {
+      "year": 2026,
+      "kind": "총지출",
+      "stage": "확정",
+      "unit": "억원",
+      "value": 201362,
+      "status": "sourced",
+      "sources": [
+        {
+          "id": "src_nabo_budget_2026",
+          "loc": "2026년도 부처별 총지출 예산 규모 (pp.4~6)"
+        },
+        {
+          "id": "src_news_mohw_budget_2026",
+          "loc": "보건복지부 137조4949억원 (교차 확인 1건)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "moti",
+    "name": "산업통상부",
+    "kind": "org",
+    "type": "부",
+    "branch": "executive",
+    "parent": "president",
+    "head": "장관 (국무위원)",
+    "basis": "law",
+    "valid_from": "2025-10-01",
+    "replaces": [
+      "motie"
+    ],
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_gov_org_act",
+        "loc": "제29조 제1항 제12호"
+      }
+    ],
+    "checked": "2026-12-10",
+    "budget": {
+      "year": 2026,
+      "kind": "총지출",
+      "stage": "확정",
+      "unit": "억원",
+      "value": 94342,
+      "status": "sourced",
+      "sources": [
+        {
+          "id": "src_nabo_budget_2026",
+          "loc": "2026년도 부처별 총지출 예산 규모 (pp.4~6)"
+        },
+        {
+          "id": "src_news_mohw_budget_2026",
+          "loc": "보건복지부 137조4949억원 (교차 확인 1건)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mohw",
+    "name": "보건복지부",
+    "kind": "org",
+    "type": "부",
+    "branch": "executive",
+    "parent": "president",
+    "head": "장관 (국무위원)",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_gov_org_act",
+        "loc": "제29조 제1항 제13호"
+      },
+      {
+        "id": "src_gov_org_act",
+        "loc": "제42조 제1항"
+      }
+    ],
+    "checked": "2026-12-10",
+    "budget": {
+      "year": 2026,
+      "kind": "총지출",
+      "stage": "확정",
+      "unit": "억원",
+      "value": 1374949,
+      "status": "sourced",
+      "sources": [
+        {
+          "id": "src_nabo_budget_2026",
+          "loc": "2026년도 부처별 총지출 예산 규모 (pp.4~6)"
+        },
+        {
+          "id": "src_news_mohw_budget_2026",
+          "loc": "보건복지부 137조4949억원 (교차 확인 1건)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mcee",
+    "name": "기후에너지환경부",
+    "kind": "org",
+    "type": "부",
+    "branch": "executive",
+    "parent": "president",
+    "head": "장관 (국무위원)",
+    "role": "기후변화 대응, 환경, 수자원, 하천, 에너지",
+    "basis": "law",
+    "valid_from": "2025-10-01",
+    "replaces": [
+      "me"
+    ],
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_gov_org_act",
+        "loc": "제29조 제1항 제14호"
+      },
+      {
+        "id": "src_gov_org_act",
+        "loc": "제43조 제1항"
+      }
+    ],
+    "checked": "2026-12-10",
+    "budget": {
+      "year": 2026,
+      "kind": "총지출",
+      "stage": "확정",
+      "unit": "억원",
+      "value": 191662,
+      "status": "sourced",
+      "sources": [
+        {
+          "id": "src_nabo_budget_2026",
+          "loc": "2026년도 부처별 총지출 예산 규모 (pp.4~6)"
+        },
+        {
+          "id": "src_news_mohw_budget_2026",
+          "loc": "보건복지부 137조4949억원 (교차 확인 1건)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "moel",
+    "name": "고용노동부",
+    "kind": "org",
+    "type": "부",
+    "branch": "executive",
+    "parent": "president",
+    "head": "장관 (국무위원)",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_gov_org_act",
+        "loc": "제29조 제1항 제15호"
+      }
+    ],
+    "checked": "2026-12-10",
+    "budget": {
+      "year": 2026,
+      "kind": "총지출",
+      "stage": "확정",
+      "unit": "억원",
+      "value": 376761,
+      "status": "sourced",
+      "sources": [
+        {
+          "id": "src_nabo_budget_2026",
+          "loc": "2026년도 부처별 총지출 예산 규모 (pp.4~6)"
+        },
+        {
+          "id": "src_news_mohw_budget_2026",
+          "loc": "보건복지부 137조4949억원 (교차 확인 1건)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mogef",
+    "name": "성평등가족부",
+    "kind": "org",
+    "type": "부",
+    "branch": "executive",
+    "parent": "president",
+    "head": "장관 (국무위원)",
+    "basis": "law",
+    "valid_from": "2025-10-01",
+    "replaces": [
+      "mogef_old"
+    ],
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_gov_org_act",
+        "loc": "제29조 제1항 제16호"
+      }
+    ],
+    "checked": "2026-12-10",
+    "budget": {
+      "year": 2026,
+      "kind": "총지출",
+      "stage": "확정",
+      "unit": "억원",
+      "value": 19683,
+      "status": "sourced",
+      "sources": [
+        {
+          "id": "src_nabo_budget_2026",
+          "loc": "2026년도 부처별 총지출 예산 규모 (pp.4~6)"
+        },
+        {
+          "id": "src_news_mohw_budget_2026",
+          "loc": "보건복지부 137조4949억원 (교차 확인 1건)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "molit",
+    "name": "국토교통부",
+    "kind": "org",
+    "type": "부",
+    "branch": "executive",
+    "parent": "president",
+    "head": "장관 (국무위원)",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_gov_org_act",
+        "loc": "제29조 제1항 제17호"
+      }
+    ],
+    "checked": "2026-12-10",
+    "budget": {
+      "year": 2026,
+      "kind": "총지출",
+      "stage": "확정",
+      "unit": "억원",
+      "value": 627821,
+      "status": "sourced",
+      "sources": [
+        {
+          "id": "src_nabo_budget_2026",
+          "loc": "2026년도 부처별 총지출 예산 규모 (pp.4~6)"
+        },
+        {
+          "id": "src_news_mohw_budget_2026",
+          "loc": "보건복지부 137조4949억원 (교차 확인 1건)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mof",
+    "name": "해양수산부",
+    "kind": "org",
+    "type": "부",
+    "branch": "executive",
+    "parent": "president",
+    "head": "장관 (국무위원)",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_gov_org_act",
+        "loc": "제29조 제1항 제18호"
+      },
+      {
+        "id": "src_gov_org_act",
+        "loc": "제47조 제1항"
+      }
+    ],
+    "checked": "2026-12-10",
+    "budget": {
+      "year": 2026,
+      "kind": "총지출",
+      "stage": "확정",
+      "unit": "억원",
+      "value": 73566,
+      "status": "sourced",
+      "sources": [
+        {
+          "id": "src_nabo_budget_2026",
+          "loc": "2026년도 부처별 총지출 예산 규모 (pp.4~6)"
+        },
+        {
+          "id": "src_news_mohw_budget_2026",
+          "loc": "보건복지부 137조4949억원 (교차 확인 1건)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mss",
+    "name": "중소벤처기업부",
+    "kind": "org",
+    "type": "부",
+    "branch": "executive",
+    "parent": "president",
+    "head": "장관 (국무위원)",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_gov_org_act",
+        "loc": "제29조 제1항 제19호"
+      }
+    ],
+    "checked": "2026-12-10",
+    "budget": {
+      "year": 2026,
+      "kind": "총지출",
+      "stage": "확정",
+      "unit": "억원",
+      "value": 165233,
+      "status": "sourced",
+      "sources": [
+        {
+          "id": "src_nabo_budget_2026",
+          "loc": "2026년도 부처별 총지출 예산 규모 (pp.4~6)"
+        },
+        {
+          "id": "src_news_mohw_budget_2026",
+          "loc": "보건복지부 137조4949억원 (교차 확인 1건)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "nts",
+    "name": "국세청",
+    "kind": "org",
+    "type": "청",
+    "branch": "executive",
+    "parent": "mofe",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_gov_org_act",
+        "loc": "제30조 제3항"
+      }
+    ],
+    "checked": "2026-12-10",
+    "budget": {
+      "year": 2026,
+      "kind": "총지출",
+      "stage": "확정",
+      "unit": "억원",
+      "value": 20978,
+      "status": "sourced",
+      "sources": [
+        {
+          "id": "src_nabo_budget_2026",
+          "loc": "2026년도 부처별 총지출 예산 규모 (pp.4~6)"
+        },
+        {
+          "id": "src_news_mohw_budget_2026",
+          "loc": "보건복지부 137조4949억원 (교차 확인 1건)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "kcs",
+    "name": "관세청",
+    "kind": "org",
+    "type": "청",
+    "branch": "executive",
+    "parent": "mofe",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_gov_org_act",
+        "loc": "제30조 제5항"
+      }
+    ],
+    "checked": "2026-12-10",
+    "budget": {
+      "year": 2026,
+      "kind": "총지출",
+      "stage": "확정",
+      "unit": "억원",
+      "value": 6899,
+      "status": "sourced",
+      "sources": [
+        {
+          "id": "src_nabo_budget_2026",
+          "loc": "2026년도 부처별 총지출 예산 규모 (pp.4~6)"
+        },
+        {
+          "id": "src_news_mohw_budget_2026",
+          "loc": "보건복지부 137조4949억원 (교차 확인 1건)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pps",
+    "name": "조달청",
+    "kind": "org",
+    "type": "청",
+    "branch": "executive",
+    "parent": "mofe",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_gov_org_act",
+        "loc": "제30조 제7항"
+      }
+    ],
+    "checked": "2026-12-10",
+    "budget": {
+      "year": 2026,
+      "kind": "총지출",
+      "stage": "확정",
+      "unit": "억원",
+      "value": 2961,
+      "status": "sourced",
+      "sources": [
+        {
+          "id": "src_nabo_budget_2026",
+          "loc": "2026년도 부처별 총지출 예산 규모 (pp.4~6)"
+        },
+        {
+          "id": "src_news_mohw_budget_2026",
+          "loc": "보건복지부 137조4949억원 (교차 확인 1건)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "kasa",
+    "name": "우주항공청",
+    "kind": "org",
+    "type": "청",
+    "branch": "executive",
+    "parent": "msit",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_kasa_act",
+        "loc": "제6조 제1항"
+      }
+    ],
+    "checked": "2026-12-10",
+    "budget": {
+      "year": 2026,
+      "kind": "총지출",
+      "stage": "확정",
+      "unit": "억원",
+      "value": 11201,
+      "status": "sourced",
+      "sources": [
+        {
+          "id": "src_nabo_budget_2026",
+          "loc": "2026년도 부처별 총지출 예산 규모 (pp.4~6)"
+        },
+        {
+          "id": "src_news_mohw_budget_2026",
+          "loc": "보건복지부 137조4949억원 (교차 확인 1건)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "oka",
+    "name": "재외동포청",
+    "kind": "org",
+    "type": "청",
+    "branch": "executive",
+    "parent": "mofa",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_gov_org_act",
+        "loc": "제33조 제3항"
+      }
+    ],
+    "checked": "2026-12-10",
+    "budget": {
+      "year": 2026,
+      "kind": "총지출",
+      "stage": "확정",
+      "unit": "억원",
+      "value": 1127,
+      "status": "sourced",
+      "sources": [
+        {
+          "id": "src_nabo_budget_2026",
+          "loc": "2026년도 부처별 총지출 예산 규모 (pp.4~6)"
+        },
+        {
+          "id": "src_news_mohw_budget_2026",
+          "loc": "보건복지부 137조4949억원 (교차 확인 1건)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pso",
+    "name": "공소청",
+    "kind": "org",
+    "type": "청",
+    "branch": "executive",
+    "parent": "moj",
+    "basis": "law",
+    "replaces": [
+      "spo"
+    ],
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_gov_org_act",
+        "loc": "제35조 제2항"
+      }
+    ],
+    "checked": "2026-12-10",
+    "valid_from": "2026-10-02"
+  },
+  {
+    "id": "mma",
+    "name": "병무청",
+    "kind": "org",
+    "type": "청",
+    "branch": "executive",
+    "parent": "mnd",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_gov_org_act",
+        "loc": "제36조 제3항"
+      }
+    ],
+    "checked": "2026-12-10",
+    "budget": {
+      "year": 2026,
+      "kind": "총지출",
+      "stage": "확정",
+      "unit": "억원",
+      "value": 5178,
+      "status": "sourced",
+      "sources": [
+        {
+          "id": "src_nabo_budget_2026",
+          "loc": "2026년도 부처별 총지출 예산 규모 (pp.4~6)"
+        },
+        {
+          "id": "src_news_mohw_budget_2026",
+          "loc": "보건복지부 137조4949억원 (교차 확인 1건)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dapa",
+    "name": "방위사업청",
+    "kind": "org",
+    "type": "청",
+    "branch": "executive",
+    "parent": "mnd",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_gov_org_act",
+        "loc": "제36조 제5항"
+      }
+    ],
+    "checked": "2026-12-10",
+    "budget": {
+      "year": 2026,
+      "kind": "총지출",
+      "stage": "확정",
+      "unit": "억원",
+      "value": 199544,
+      "status": "sourced",
+      "sources": [
+        {
+          "id": "src_nabo_budget_2026",
+          "loc": "2026년도 부처별 총지출 예산 규모 (pp.4~6)"
+        },
+        {
+          "id": "src_news_mohw_budget_2026",
+          "loc": "보건복지부 137조4949억원 (교차 확인 1건)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "knpa",
+    "name": "경찰청",
+    "kind": "org",
+    "type": "청",
+    "branch": "executive",
+    "parent": "mois",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_gov_org_act",
+        "loc": "제37조 제5항"
+      }
+    ],
+    "checked": "2026-12-10",
+    "budget": {
+      "year": 2026,
+      "kind": "총지출",
+      "stage": "확정",
+      "unit": "억원",
+      "value": 142621,
+      "status": "sourced",
+      "sources": [
+        {
+          "id": "src_nabo_budget_2026",
+          "loc": "2026년도 부처별 총지출 예산 규모 (pp.4~6)"
+        },
+        {
+          "id": "src_news_mohw_budget_2026",
+          "loc": "보건복지부 137조4949억원 (교차 확인 1건)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "nfa",
+    "name": "소방청",
+    "kind": "org",
+    "type": "청",
+    "branch": "executive",
+    "parent": "mois",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_gov_org_act",
+        "loc": "제37조 제7항"
+      }
+    ],
+    "checked": "2026-12-10",
+    "budget": {
+      "year": 2026,
+      "kind": "총지출",
+      "stage": "확정",
+      "unit": "억원",
+      "value": 3365,
+      "status": "sourced",
+      "sources": [
+        {
+          "id": "src_nabo_budget_2026",
+          "loc": "2026년도 부처별 총지출 예산 규모 (pp.4~6)"
+        },
+        {
+          "id": "src_news_mohw_budget_2026",
+          "loc": "보건복지부 137조4949억원 (교차 확인 1건)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "scia",
+    "name": "중대범죄수사청",
+    "kind": "org",
+    "type": "청",
+    "branch": "executive",
+    "parent": "mois",
+    "basis": "law",
+    "replaces": [
+      "spo"
+    ],
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_gov_org_act",
+        "loc": "제37조 제9항"
+      }
+    ],
+    "checked": "2026-12-10",
+    "valid_from": "2026-10-02"
+  },
+  {
+    "id": "kha",
+    "name": "국가유산청",
+    "kind": "org",
+    "type": "청",
+    "branch": "executive",
+    "parent": "mcst",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_gov_org_act",
+        "loc": "제39조 제3항"
+      }
+    ],
+    "checked": "2026-12-10",
+    "budget": {
+      "year": 2026,
+      "kind": "총지출",
+      "stage": "확정",
+      "unit": "억원",
+      "value": 14971,
+      "status": "sourced",
+      "sources": [
+        {
+          "id": "src_nabo_budget_2026",
+          "loc": "2026년도 부처별 총지출 예산 규모 (pp.4~6)"
+        },
+        {
+          "id": "src_news_mohw_budget_2026",
+          "loc": "보건복지부 137조4949억원 (교차 확인 1건)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rda",
+    "name": "농촌진흥청",
+    "kind": "org",
+    "type": "청",
+    "branch": "executive",
+    "parent": "mafra",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_gov_org_act",
+        "loc": "제40조 제3항"
+      }
+    ],
+    "checked": "2026-12-10",
+    "budget": {
+      "year": 2026,
+      "kind": "총지출",
+      "stage": "확정",
+      "unit": "억원",
+      "value": 11394,
+      "status": "sourced",
+      "sources": [
+        {
+          "id": "src_nabo_budget_2026",
+          "loc": "2026년도 부처별 총지출 예산 규모 (pp.4~6)"
+        },
+        {
+          "id": "src_news_mohw_budget_2026",
+          "loc": "보건복지부 137조4949억원 (교차 확인 1건)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "kfs",
+    "name": "산림청",
+    "kind": "org",
+    "type": "청",
+    "branch": "executive",
+    "parent": "mafra",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_gov_org_act",
+        "loc": "제40조 제5항"
+      }
+    ],
+    "checked": "2026-12-10",
+    "budget": {
+      "year": 2026,
+      "kind": "총지출",
+      "stage": "확정",
+      "unit": "억원",
+      "value": 30260,
+      "status": "sourced",
+      "sources": [
+        {
+          "id": "src_nabo_budget_2026",
+          "loc": "2026년도 부처별 총지출 예산 규모 (pp.4~6)"
+        },
+        {
+          "id": "src_news_mohw_budget_2026",
+          "loc": "보건복지부 137조4949억원 (교차 확인 1건)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "kdca",
+    "name": "질병관리청",
+    "kind": "org",
+    "type": "청",
+    "branch": "executive",
+    "parent": "mohw",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_gov_org_act",
+        "loc": "제42조 제2항"
+      }
+    ],
+    "checked": "2026-12-10",
+    "budget": {
+      "year": 2026,
+      "kind": "총지출",
+      "stage": "확정",
+      "unit": "억원",
+      "value": 5254,
+      "status": "sourced",
+      "sources": [
+        {
+          "id": "src_nabo_budget_2026",
+          "loc": "2026년도 부처별 총지출 예산 규모 (pp.4~6)"
+        },
+        {
+          "id": "src_news_mohw_budget_2026",
+          "loc": "보건복지부 137조4949억원 (교차 확인 1건)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "kma",
+    "name": "기상청",
+    "kind": "org",
+    "type": "청",
+    "branch": "executive",
+    "parent": "mcee",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_gov_org_act",
+        "loc": "제43조 제2항"
+      }
+    ],
+    "checked": "2026-12-10",
+    "budget": {
+      "year": 2026,
+      "kind": "총지출",
+      "stage": "확정",
+      "unit": "억원",
+      "value": 5490,
+      "status": "sourced",
+      "sources": [
+        {
+          "id": "src_nabo_budget_2026",
+          "loc": "2026년도 부처별 총지출 예산 규모 (pp.4~6)"
+        },
+        {
+          "id": "src_news_mohw_budget_2026",
+          "loc": "보건복지부 137조4949억원 (교차 확인 1건)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "macc",
+    "name": "행정중심복합도시건설청",
+    "kind": "org",
+    "type": "청",
+    "branch": "executive",
+    "parent": "molit",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_macc_act",
+        "loc": "제38조 제1항"
+      }
+    ],
+    "checked": "2026-12-10",
+    "budget": {
+      "year": 2026,
+      "kind": "총지출",
+      "stage": "확정",
+      "unit": "억원",
+      "value": 2887,
+      "status": "sourced",
+      "sources": [
+        {
+          "id": "src_nabo_budget_2026",
+          "loc": "2026년도 부처별 총지출 예산 규모 (pp.4~6)"
+        },
+        {
+          "id": "src_news_mohw_budget_2026",
+          "loc": "보건복지부 137조4949억원 (교차 확인 1건)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sda",
+    "name": "새만금개발청",
+    "kind": "org",
+    "type": "청",
+    "branch": "executive",
+    "parent": "molit",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_saemangeum_act",
+        "loc": "제34조 제1항"
+      }
+    ],
+    "checked": "2026-12-10",
+    "budget": {
+      "year": 2026,
+      "kind": "총지출",
+      "stage": "확정",
+      "unit": "억원",
+      "value": 2028,
+      "status": "sourced",
+      "sources": [
+        {
+          "id": "src_nabo_budget_2026",
+          "loc": "2026년도 부처별 총지출 예산 규모 (pp.4~6)"
+        },
+        {
+          "id": "src_news_mohw_budget_2026",
+          "loc": "보건복지부 137조4949억원 (교차 확인 1건)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "kcg",
+    "name": "해양경찰청",
+    "kind": "org",
+    "type": "청",
+    "branch": "executive",
+    "parent": "mof",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_gov_org_act",
+        "loc": "제47조 제2항"
+      }
+    ],
+    "checked": "2026-12-10",
+    "budget": {
+      "year": 2026,
+      "kind": "총지출",
+      "stage": "확정",
+      "unit": "억원",
+      "value": 20885,
+      "status": "sourced",
+      "sources": [
+        {
+          "id": "src_nabo_budget_2026",
+          "loc": "2026년도 부처별 총지출 예산 규모 (pp.4~6)"
+        },
+        {
+          "id": "src_news_mohw_budget_2026",
+          "loc": "보건복지부 137조4949억원 (교차 확인 1건)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ministries_all",
+    "name": "중앙행정기관 (묶음)",
+    "kind": "group",
+    "type": "묶음",
+    "branch": "executive",
+    "role": "예산 요구 주체",
+    "basis": "law",
+    "status": "verified",
+    "checked": "2026-12-10",
+    "sources": [
+      {
+        "id": "src_gov_org_act",
+        "loc": "제2조 제2항"
+      },
+      {
+        "id": "src_national_finance_act",
+        "loc": "제6조 제2항 (중앙관서 = 헌법·정부조직법 그 밖의 법률에 따라 설치된 중앙행정기관)"
+      }
+    ]
+  },
+  {
+    "id": "taxpayers",
+    "name": "납세자 (개인·기업)",
+    "kind": "actor",
+    "type": "납세자",
+    "branch": "private",
+    "basis": "constitution",
+    "sources": [
+      {
+        "id": "src_constitution",
+        "loc": "제38조"
+      }
+    ],
+    "role": "법률이 정하는 바에 의하여 납세의 의무",
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "tax_internal",
+    "name": "내국세 (묶음)",
+    "kind": "tax",
+    "type": "국세",
+    "branch": "public",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_gov_org_act",
+        "loc": "제30조 제3항"
+      },
+      {
+        "id": "src_local_edu_grant_act",
+        "loc": "제3조 제2항 제1호"
+      }
+    ],
+    "role": "교부금 산정 기준. 목적세·종합부동산세·담배 개별소비세 45% 등 제외",
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "tax_education",
+    "name": "교육세",
+    "kind": "tax",
+    "type": "국세",
+    "branch": "public",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_local_edu_grant_act",
+        "loc": "제3조 제2항 제2호"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "tax_local_education",
+    "name": "지방교육세",
+    "kind": "tax",
+    "type": "지방세",
+    "branch": "public",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_local_edu_grant_act",
+        "loc": "제11조 제2항 제1호"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "tax_tobacco_consumption",
+    "name": "담배소비세",
+    "kind": "tax",
+    "type": "지방세",
+    "branch": "public",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_local_edu_grant_act",
+        "loc": "제11조 제2항 제2호"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "tax_metro_general",
+    "name": "시·도세 (묶음)",
+    "kind": "tax",
+    "type": "지방세",
+    "branch": "public",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_local_edu_grant_act",
+        "loc": "제11조 제2항 제3호"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "national_treasury",
+    "name": "국고 (일반회계)",
+    "kind": "fund",
+    "type": "회계",
+    "branch": "executive",
+    "parent": "mofe",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_gov_org_act",
+        "loc": "제30조 제1항"
+      }
+    ],
+    "role": "국고·정부회계는 재정경제부 소관",
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "metro_general_account",
+    "name": "시·도 일반회계 (묶음)",
+    "kind": "fund",
+    "type": "회계",
+    "branch": "local",
+    "parent": "local_metro_all",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_local_edu_grant_act",
+        "loc": "제11조 제2항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "edu_special_account",
+    "name": "교육비특별회계 (시·도별 묶음)",
+    "kind": "fund",
+    "type": "회계",
+    "branch": "local",
+    "parent": "education_offices_all",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_local_edu_grant_act",
+        "loc": "제11조 제1항"
+      }
+    ],
+    "role": "시·도 교육·학예 경비를 부담. 재원은 교부금, 일반회계 전입금, 수업료·입학금 등",
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "schools_all",
+    "name": "국·공립 초·중·고·특수학교 (묶음)",
+    "kind": "group",
+    "type": "학교",
+    "branch": "local",
+    "parent": "education_offices_all",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_elem_sec_edu_act",
+        "loc": "제30조의2 제1항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "school_account",
+    "name": "학교회계 (학교별 묶음)",
+    "kind": "fund",
+    "type": "회계",
+    "branch": "local",
+    "parent": "schools_all",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_elem_sec_edu_act",
+        "loc": "제30조의2"
+      }
+    ],
+    "role": "회계연도 3월 1일 ~ 다음 해 2월 말일 (제30조의3 제1항)",
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "school_steering_committees",
+    "name": "학교운영위원회 (묶음)",
+    "kind": "group",
+    "type": "위원회",
+    "branch": "local",
+    "parent": "schools_all",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_elem_sec_edu_act",
+        "loc": "제30조의3 제3항"
+      }
+    ],
+    "role": "학교회계 예산안 심의 (회계연도 시작 5일 전까지)",
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "tax_vat",
+    "name": "부가가치세",
+    "kind": "tax",
+    "type": "국세 (내국세)",
+    "branch": "public",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_local_tax_act",
+        "loc": "제69조·제70조"
+      }
+    ],
+    "role": "재화·용역 소비에 부과. 납부세액의 25.3%는 지방소비세로 함께 신고·납부",
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "tax_local_consumption",
+    "name": "지방소비세",
+    "kind": "tax",
+    "type": "광역 지방세",
+    "branch": "public",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_local_tax_act",
+        "loc": "제68조·제69조 제2항·제71조 제1항"
+      }
+    ],
+    "role": "부가가치세 과세표준의 1천분의 253. 세무서장·세관장이 특별징수해 납입관리자(시·도)에 납입",
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "tax_comprehensive_property",
+    "name": "종합부동산세",
+    "kind": "tax",
+    "type": "국세 (내국세)",
+    "branch": "public",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_local_shared_tax_act",
+        "loc": "제4조 제1항 제2호"
+      }
+    ],
+    "role": "전액이 부동산교부세 재원으로 지방에 감",
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "tax_customs",
+    "name": "관세",
+    "kind": "tax",
+    "type": "국세",
+    "branch": "public",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_gov_org_act",
+        "loc": "제30조 제5항"
+      }
+    ],
+    "role": "수입 물품에 부과, 관세청 소관",
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "tax_income",
+    "name": "소득세",
+    "kind": "tax",
+    "type": "국세 (내국세)",
+    "branch": "public",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_income_tax_act",
+        "loc": "제127조·제128조"
+      }
+    ],
+    "role": "근로·이자·배당 등은 지급하는 쪽이 원천징수해 다음 달 10일까지 세무서·한국은행 등에 납부",
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "tax_local_income",
+    "name": "지방소득세",
+    "kind": "tax",
+    "type": "지방세 (독립세)",
+    "branch": "public",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_local_tax_act",
+        "loc": "제103조의13·제103조의29"
+      }
+    ],
+    "role": "원천징수 소득세·법인세의 10%를 같은 원천징수의무자가 동시에 특별징수해 관할 지자체에 납부",
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "bok",
+    "name": "한국은행",
+    "kind": "org",
+    "type": "무자본 특수법인",
+    "branch": "independent",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_bok_act",
+        "loc": "제2조 (무자본 특수법인), 제3조 (통화신용정책의 중립성)"
+      },
+      {
+        "id": "src_bok_act",
+        "loc": "제1조 (목적: 물가안정을 위한 통화신용정책의 수립과 집행)"
+      }
+    ],
+    "role": "통화신용정책(기준금리·지급준비율·공개시장 조작), 국고금 예수·출납, 국채 등록·발행 사무, 지급결제제도 운영",
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "mpc",
+    "name": "금융통화위원회",
+    "kind": "org",
+    "type": "정책결정기구",
+    "branch": "independent",
+    "parent": "bok",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_bok_act",
+        "loc": "제12조 (설치), 제13조 (위원 7명: 총재·부총재와 재정경제부장관·한국은행 총재·금융위원회 위원장·대한상공회의소 회장·전국은행연합회 회장 추천 각 1명)"
+      },
+      {
+        "id": "src_bok_act",
+        "loc": "제28조 (통화신용정책 의결사항 1~20호)"
+      }
+    ],
+    "role": "통화신용정책 심의·의결 (지급준비율, 여신 기준·이자율, 공개시장 국채 매매 기본 사항, 통화안정증권 발행 등)",
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "fss",
+    "name": "금융감독원",
+    "kind": "org",
+    "type": "무자본 특수법인",
+    "branch": "public",
+    "parent": "fsc",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_fsc_act",
+        "loc": "제24조 (금융위원회·증권선물위원회의 지도·감독을 받아 금융기관 검사·감독, 무자본 특수법인)"
+      },
+      {
+        "id": "src_fsc_act",
+        "loc": "제37조 (업무: 검사·제재·금융위원회 업무지원)"
+      }
+    ],
+    "role": "은행·금융투자업자 등의 업무·재산상황 검사와 제재",
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "soe_all",
+    "name": "공기업 (묶음)",
+    "kind": "group",
+    "type": "시장형·준시장형 공기업",
+    "branch": "public",
+    "parent": "public_institutions_all",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_public_inst_act",
+        "loc": "제5조 제1항 제1호·제3항·제4항 (직원 정원·수입액·자산규모와 자체수입 비중으로 공기업 지정, 시장형·준시장형으로 세분)"
+      }
+    ],
+    "role": "자체수입 비중이 기준 이상인 공공기관 (예: 한국전력, 인천국제공항공사). 개별 기관은 펼치지 않음",
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "banks_all",
+    "name": "은행 (묶음)",
+    "kind": "actor",
+    "type": "은행법상 은행",
+    "branch": "private",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_banking_act",
+        "loc": "제2조 제1항 제1·2호 (은행업·은행), 제8조 제1항 (금융위원회 인가)"
+      }
+    ],
+    "role": "예금·채권으로 자금을 조달해 대출하는 법인. 시중은행·지방은행·인터넷은행 포함",
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "securities_all",
+    "name": "증권사 (묶음)",
+    "kind": "actor",
+    "type": "금융투자업자",
+    "branch": "private",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_capital_markets_act",
+        "loc": "제6조 제2항·제3항 (투자매매업·투자중개업), 제12조 제1항 (금융위원회 인가)"
+      }
+    ],
+    "role": "증권의 매매·중개·발행 인수를 업으로 하는 금융투자업자",
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "households_firms",
+    "name": "가계·기업 (예금자·차입자·투자자)",
+    "kind": "actor",
+    "type": "민간 경제주체",
+    "branch": "private",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_banking_act",
+        "loc": "제2조 제1항 제1호 (불특정 다수인의 예금, 대출 상대방)"
+      }
+    ],
+    "role": "은행에 예금하고 대출을 받으며, 증권사를 통해 투자하고 자금을 조달하는 민간",
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "gov_bond_market",
+    "name": "국채시장",
+    "kind": "actor",
+    "type": "시장",
+    "branch": "private",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_national_bond_act",
+        "loc": "제5조 제2항 (국채는 공개시장에서 발행하는 것을 원칙)"
+      },
+      {
+        "id": "src_bok_act",
+        "loc": "제68조 제1항 (한국은행의 공개시장 국채 매매)"
+      }
+    ],
+    "role": "정부가 발행하는 국채를 투자자가 사고파는 곳. 국채 발행·유통·한국은행 공개시장 조작이 만나는 자리",
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "kdb",
+    "name": "한국산업은행",
+    "kind": "org",
+    "type": "정책금융기관 (법인)",
+    "branch": "public",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_kdb_act",
+        "loc": "제1조 (목적: 산업 개발·육성, 사회기반시설, 지역개발, 금융시장 안정 자금 공급), 제2조 (법인)"
+      },
+      {
+        "id": "src_kdb_act",
+        "loc": "제5조 제1항 (자본금 45조원 이내, 정부가 100분의 51 이상 출자)"
+      }
+    ],
+    "role": "산업·인프라·기업구조조정 자금을 대출·증권 인수와 산업금융채권 발행으로 공급",
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "ibk",
+    "name": "중소기업은행",
+    "kind": "org",
+    "type": "정책금융기관 (법인)",
+    "branch": "public",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_ibk_act",
+        "loc": "제1조 (목적: 중소기업자에 대한 효율적인 신용제도 확립), 제3조 (법인, 은행법 적용)"
+      },
+      {
+        "id": "src_ibk_act",
+        "loc": "제5조 제1항 (자본금 10조원)"
+      }
+    ],
+    "role": "중소기업자 신용 공급",
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "koreaexim",
+    "name": "한국수출입은행",
+    "kind": "org",
+    "type": "정책금융기관 (법인)",
+    "branch": "public",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_koreaexim_act",
+        "loc": "제1조 (목적: 수출입·해외투자·해외자원개발 등 대외 경제협력 금융), 제2조 제1항·제3항 (법인, 한국은행법·은행법 적용 제외)"
+      },
+      {
+        "id": "src_koreaexim_act",
+        "loc": "제4조 (자본금 25조원, 정부·한국은행·한국산업은행·은행·수출업자 단체·국제금융기구 출자)"
+      }
+    ],
+    "role": "수출입·해외투자·해외자원개발 금융",
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "tax_corporate",
+    "name": "법인세",
+    "kind": "tax",
+    "type": "국세 (내국세)",
+    "branch": "public",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_corporate_tax_act",
+        "loc": "제3조 제1항 (법인의 납세의무), 제60조 제1항 (신고)"
+      }
+    ],
+    "role": "법인(공기업·은행·증권사 포함)이 사업연도 소득에 대해 내는 세금. 사업연도 종료 후 3개월 안에 관할 세무서장에게 신고",
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "kdic",
+    "name": "예금보험공사",
+    "kind": "org",
+    "type": "예금보험기구 (특수법인)",
+    "branch": "public",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_deposit_insurance_act",
+        "loc": "제3조 (예금보험제도 등을 효율적으로 운영하기 위해 설립)"
+      }
+    ],
+    "role": "은행·증권사 등 부보금융회사에게 보험료를 받아 기금을 쌓고, 금융회사가 예금을 못 돌려줄 때 보험금을 지급",
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "pd_all",
+    "name": "국고채전문딜러 (묶음, 15곳)",
+    "kind": "group",
+    "type": "국고채 입찰·유통 시장조성자 (증권사·은행)",
+    "branch": "private",
+    "basis": "practice",
+    "sources": [
+      {
+        "id": "src_news_pd_cartel_2026",
+        "loc": "공정위 제재 대상 15곳 (증권사 10·은행 5, 산업은행·기업은행 포함)"
+      }
+    ],
+    "role": "국고채 입찰에 참여해 국채를 인수하고 유통시키는 지정 금융회사",
+    "status": "sourced",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "mosf",
+    "name": "기획재정부",
+    "kind": "org",
+    "type": "부",
+    "branch": "executive",
+    "parent": "president",
+    "head": "장관 (국무위원, 부총리 겸임)",
+    "role": "중장기 국가발전전략, 경제·재정정책 총괄·조정, 예산·기금 편성·집행·성과관리, 화폐·외환·국고·정부회계·내국세제·관세·국제금융, 공공기관 관리, 국유재산, 국가채무",
+    "basis": "law",
+    "valid_to": "2026-01-01",
+    "status": "outdated",
+    "sources": [
+      {
+        "id": "src_gov_org_act_2024",
+        "loc": "제26조 제1항 제1호"
+      },
+      {
+        "id": "src_gov_org_act_2024",
+        "loc": "제27조 제1항"
+      },
+      {
+        "id": "src_gov_org_act_21065",
+        "loc": "부칙 제1조 제1호 (2026-01-02 기획예산처·재정경제부로 나뉨)"
+      }
+    ],
+    "checked": "2026-12-10",
+    "budget": {
+      "year": 2026,
+      "kind": "총지출",
+      "stage": "확정",
+      "unit": "억원",
+      "value": 470864,
+      "status": "sourced",
+      "sources": [
+        {
+          "id": "src_nabo_budget_2026",
+          "loc": "2026년도 부처별 총지출 예산 규모 (pp.4~6)"
+        },
+        {
+          "id": "src_news_mohw_budget_2026",
+          "loc": "보건복지부 137조4949억원 (교차 확인 1건)"
+        }
+      ],
+      "note": "확정 당시 기획재정부 소관. 2026-01-02 기획예산처·재정경제부로 나뉨 (나뉜 몫은 미확인)"
+    }
+  },
+  {
+    "id": "kostat",
+    "name": "통계청",
+    "kind": "org",
+    "type": "청",
+    "branch": "executive",
+    "parent": "mosf",
+    "role": "통계 기준 설정, 인구조사, 각종 통계",
+    "basis": "law",
+    "valid_to": "2025-09-30",
+    "status": "outdated",
+    "sources": [
+      {
+        "id": "src_gov_org_act_2024",
+        "loc": "제27조 제9항"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "kipo",
+    "name": "특허청",
+    "kind": "org",
+    "type": "청",
+    "branch": "executive",
+    "parent": "motie",
+    "role": "특허·실용신안·디자인·상표, 심사·심판",
+    "basis": "law",
+    "valid_to": "2025-09-30",
+    "status": "outdated",
+    "sources": [
+      {
+        "id": "src_gov_org_act_2024",
+        "loc": "제38조 제4항"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "motie",
+    "name": "산업통상자원부",
+    "kind": "org",
+    "type": "부",
+    "branch": "executive",
+    "parent": "president",
+    "head": "장관 (국무위원)",
+    "role": "상업·무역·공업·통상, 통상교섭, 외국인 투자, 중견기업, 산업기술 R&D, 에너지·지하자원",
+    "basis": "law",
+    "valid_to": "2025-09-30",
+    "status": "outdated",
+    "sources": [
+      {
+        "id": "src_gov_org_act_2024",
+        "loc": "제26조 제1항 제12호"
+      },
+      {
+        "id": "src_gov_org_act_2024",
+        "loc": "제38조 제1항"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "me",
+    "name": "환경부",
+    "kind": "org",
+    "type": "부",
+    "branch": "executive",
+    "parent": "president",
+    "head": "장관 (국무위원)",
+    "role": "자연환경·생활환경 보전, 환경오염 방지, 수자원, 하천",
+    "basis": "law",
+    "valid_to": "2025-09-30",
+    "status": "outdated",
+    "sources": [
+      {
+        "id": "src_gov_org_act_2024",
+        "loc": "제26조 제1항 제14호"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "mogef_old",
+    "name": "여성가족부",
+    "kind": "org",
+    "type": "부",
+    "branch": "executive",
+    "parent": "president",
+    "head": "장관 (국무위원)",
+    "role": "여성정책, 여성 권익증진, 청소년·가족",
+    "basis": "law",
+    "valid_to": "2025-09-30",
+    "status": "outdated",
+    "sources": [
+      {
+        "id": "src_gov_org_act_2024",
+        "loc": "제26조 제1항 제16호"
+      },
+      {
+        "id": "src_gov_org_act_2024",
+        "loc": "제42조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "spo",
+    "name": "검찰청",
+    "kind": "org",
+    "type": "청",
+    "branch": "executive",
+    "parent": "moj",
+    "role": "검사에 관한 사무 (수사·기소)",
+    "basis": "law",
+    "valid_to": "2026-10-01",
+    "status": "outdated",
+    "sources": [
+      {
+        "id": "src_gov_org_act_2024",
+        "loc": "제32조 제2항"
+      },
+      {
+        "id": "src_gov_org_act_21065",
+        "loc": "부칙 제1조 제2호 가목 (제35조·제37조 2026-10-02 시행)"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "kcc_old",
+    "name": "방송통신위원회",
+    "kind": "org",
+    "type": "위원회",
+    "branch": "executive",
+    "parent": "president",
+    "role": "방송·통신 규제",
+    "basis": "law",
+    "valid_to": "2025-09-30",
+    "status": "outdated",
+    "sources": [
+      {
+        "id": "src_gov_org_act_2024",
+        "loc": "제2조 제2항 제1호"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "na_secretariat",
+    "name": "국회사무처",
+    "kind": "org",
+    "type": "국회기관",
+    "branch": "legislative",
+    "parent": "national_assembly",
+    "role": "입법·예산결산심사 활동 지원, 행정사무",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_national_assembly_act",
+        "loc": "제21조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "na_library",
+    "name": "국회도서관",
+    "kind": "org",
+    "type": "국회기관",
+    "branch": "legislative",
+    "parent": "national_assembly",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_national_assembly_act",
+        "loc": "제22조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "nabo",
+    "name": "국회예산정책처",
+    "kind": "org",
+    "type": "국회기관",
+    "branch": "legislative",
+    "parent": "national_assembly",
+    "role": "예산결산·기금·재정 운용 연구분석·평가",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_national_assembly_act",
+        "loc": "제22조의2"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "nars",
+    "name": "국회입법조사처",
+    "kind": "org",
+    "type": "국회기관",
+    "branch": "legislative",
+    "parent": "national_assembly",
+    "role": "입법·정책 조사·연구",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_national_assembly_act",
+        "loc": "제22조의3"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "court_admin",
+    "name": "법원행정처",
+    "kind": "org",
+    "type": "법원기관",
+    "branch": "judicial",
+    "parent": "supreme_court",
+    "role": "사법행정: 법원 인사·예산·회계·시설, 등기, 가족관계등록 등",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_court_org_act",
+        "loc": "제19조"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "nhrck",
+    "name": "국가인권위원회",
+    "kind": "org",
+    "type": "독립기관",
+    "branch": "independent",
+    "role": "인권 보호와 향상. 업무를 독립하여 수행",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_nhrck_act",
+        "loc": "제3조"
+      }
+    ],
+    "checked": "2026-12-10",
+    "budget": {
+      "year": 2026,
+      "kind": "총지출",
+      "stage": "확정",
+      "unit": "억원",
+      "value": 439,
+      "status": "sourced",
+      "sources": [
+        {
+          "id": "src_nabo_budget_2026",
+          "loc": "2026년도 부처별 총지출 예산 규모 (pp.4~6)"
+        },
+        {
+          "id": "src_news_mohw_budget_2026",
+          "loc": "보건복지부 137조4949억원 (교차 확인 1건)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "cio",
+    "name": "고위공직자범죄수사처",
+    "kind": "org",
+    "type": "독립기관",
+    "branch": "independent",
+    "role": "고위공직자범죄 수사, 일부 고위공직자 범죄의 공소제기·유지",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_cio_act",
+        "loc": "제3조"
+      }
+    ],
+    "checked": "2026-12-10",
+    "budget": {
+      "year": 2026,
+      "kind": "총지출",
+      "stage": "확정",
+      "unit": "억원",
+      "value": 297,
+      "status": "sourced",
+      "sources": [
+        {
+          "id": "src_nabo_budget_2026",
+          "loc": "2026년도 부처별 총지출 예산 규모 (pp.4~6)"
+        },
+        {
+          "id": "src_news_mohw_budget_2026",
+          "loc": "보건복지부 137조4949억원 (교차 확인 1건)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "local_metro_all",
+    "name": "광역자치단체 (묶음, 16)",
+    "kind": "group",
+    "type": "광역",
+    "branch": "local",
+    "basis": "law",
+    "status": "verified",
+    "checked": "2026-12-10",
+    "role": "서울특별시, 부산·대구·인천·대전·울산광역시, 세종특별자치시, 경기도, 강원특별자치도, 충청북도, 충청남도, 전북특별자치도, 경상북도, 경상남도, 제주특별자치도, 전남광주통합특별시",
+    "sources": [
+      {
+        "id": "src_jeonnam_gwangju_act",
+        "loc": "제7조 제1항"
+      },
+      {
+        "id": "src_constitution",
+        "loc": "제117조, 제118조"
+      },
+      {
+        "id": "src_news_daejeon_chungnam_fail_2026"
+      },
+      {
+        "id": "src_news_daegu_gyeongbuk_2028"
+      }
+    ]
+  },
+  {
+    "id": "local_basic_all",
+    "name": "기초자치단체 (묶음, 226)",
+    "kind": "group",
+    "type": "기초",
+    "branch": "local",
+    "parent": "local_metro_all",
+    "basis": "law",
+    "status": "sourced",
+    "sources": [
+      {
+        "id": "src_enara_local_gov"
+      },
+      {
+        "id": "src_jeonnam_gwangju_act",
+        "loc": "제10조 (시·군·자치구 지위 유지)"
+      }
+    ]
+  },
+  {
+    "id": "local_councils_all",
+    "name": "지방의회 (묶음)",
+    "kind": "group",
+    "type": "지방의회",
+    "branch": "local",
+    "basis": "constitution",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_constitution",
+        "loc": "제118조 제1항"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "education_offices_all",
+    "name": "시·도 교육감 (묶음)",
+    "kind": "group",
+    "type": "교육청",
+    "branch": "local",
+    "parent": "local_metro_all",
+    "role": "시·도의 교육·학예 사무 집행기관",
+    "basis": "law",
+    "status": "verified",
+    "sources": [
+      {
+        "id": "src_local_edu_act",
+        "loc": "제18조 제1항"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "public_inst_committee",
+    "name": "공공기관운영위원회",
+    "kind": "org",
+    "type": "위원회",
+    "branch": "executive",
+    "parent": "mofe",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_public_inst_act",
+        "loc": "제8조 (재정경제부장관 소속)"
+      },
+      {
+        "id": "src_public_inst_act",
+        "loc": "제9조 (위원장 2명: 대통령 지명 민간위원과 재정경제부장관)"
+      }
+    ],
+    "role": "공공기관 지정·구분(공기업·준정부기관·기타)과 운영 심의",
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "public_institutions_all",
+    "name": "공공기관 (묶음)",
+    "kind": "group",
+    "type": "공기업·준정부기관·기타공공기관",
+    "branch": "public",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_public_inst_act",
+        "loc": "제4조·제5조"
+      }
+    ],
+    "role": "국가·지자체가 아닌 법인·단체 중 운영위원회가 지정. 정원·수입·자산 기준으로 공기업·준정부기관, 나머지는 기타",
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "basic_pension_recipients",
+    "name": "기초연금 수급자",
+    "kind": "actor",
+    "type": "개인",
+    "branch": "private",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_basic_pension_act",
+        "loc": "제25조"
+      }
+    ],
+    "role": "만 65세 이상 소득 하위 노인 (선정기준은 기초연금법·시행령)",
+    "status": "verified",
+    "checked": "2026-12-10"
+  }
+]

@@ -1,0 +1,254 @@
+{
+  "asof": "2026-12",
+  "purposes": [
+    "보건·복지·고용",
+    "일반·지방행정",
+    "교육",
+    "국방",
+    "R&D",
+    "산업·중소기업·에너지",
+    "SOC",
+    "농림수산식품",
+    "공공질서·안전",
+    "환경",
+    "문화·체육·관광",
+    "외교·통일"
+  ],
+  "sources": {
+    "src_constitution": {
+      "title": "대한민국헌법",
+      "url": "https://www.law.go.kr/법령/대한민국헌법",
+      "grade": "A"
+    },
+    "src_gov_org_act": {
+      "title": "정부조직법",
+      "url": "https://www.law.go.kr/법령/정부조직법",
+      "grade": "A"
+    },
+    "src_gov_org_act_2024": {
+      "title": "정부조직법 (2024-06-27 시행본, 개편 전)",
+      "url": "https://www.law.go.kr/법령/정부조직법/(20289,20240213)",
+      "grade": "A"
+    },
+    "src_gov_org_act_21065": {
+      "title": "정부조직법 일부개정 법률 제21065호 부칙",
+      "url": "https://www.law.go.kr/법령/정부조직법/(21065,20251001)",
+      "grade": "A"
+    },
+    "src_national_finance_act": {
+      "title": "국가재정법",
+      "url": "https://www.law.go.kr/법령/국가재정법",
+      "grade": "A"
+    },
+    "src_kcc_act": {
+      "title": "방송미디어통신위원회의 설치 및 운영에 관한 법률",
+      "url": "https://www.law.go.kr/법령/방송미디어통신위원회의설치및운영에관한법률",
+      "grade": "A"
+    },
+    "src_fsc_act": {
+      "title": "금융위원회의 설치 등에 관한 법률",
+      "url": "https://www.law.go.kr/법령/금융위원회의설치등에관한법률",
+      "grade": "A"
+    },
+    "src_fair_trade_act": {
+      "title": "독점규제 및 공정거래에 관한 법률",
+      "url": "https://www.law.go.kr/법령/독점규제및공정거래에관한법률",
+      "grade": "A"
+    },
+    "src_acrc_act": {
+      "title": "부패방지 및 국민권익위원회의 설치와 운영에 관한 법률",
+      "url": "https://www.law.go.kr/법령/부패방지및국민권익위원회의설치와운영에관한법률",
+      "grade": "A"
+    },
+    "src_pipa": {
+      "title": "개인정보 보호법",
+      "url": "https://www.law.go.kr/법령/개인정보보호법",
+      "grade": "A"
+    },
+    "src_nssc_act": {
+      "title": "원자력안전위원회의 설치 및 운영에 관한 법률",
+      "url": "https://www.law.go.kr/법령/원자력안전위원회의설치및운영에관한법률",
+      "grade": "A"
+    },
+    "src_kasa_act": {
+      "title": "우주항공청의 설치 및 운영에 관한 특별법",
+      "url": "https://www.law.go.kr/법령/우주항공청의설치및운영에관한특별법",
+      "grade": "A"
+    },
+    "src_macc_act": {
+      "title": "신행정수도 후속대책을 위한 연기·공주지역 행정중심복합도시 건설을 위한 특별법",
+      "url": "https://www.law.go.kr/법령/신행정수도후속대책을위한연기ㆍ공주지역행정중심복합도시건설을위한특별법",
+      "grade": "A"
+    },
+    "src_saemangeum_act": {
+      "title": "새만금사업 추진 및 지원에 관한 특별법",
+      "url": "https://www.law.go.kr/법령/새만금사업추진및지원에관한특별법",
+      "grade": "A"
+    },
+    "src_jeonnam_gwangju_act": {
+      "title": "전남광주통합특별시 설치를 위한 특별법",
+      "url": "https://www.law.go.kr/법령/전남광주통합특별시설치를위한특별법",
+      "grade": "A"
+    },
+    "src_enara_local_gov": {
+      "title": "e-나라지표 지방자치단체 현황",
+      "url": "https://www.index.go.kr/unify/idx-info.do?idxCd=1041",
+      "grade": "B"
+    },
+    "src_national_assembly_act": {
+      "title": "국회법",
+      "url": "https://www.law.go.kr/법령/국회법",
+      "grade": "A"
+    },
+    "src_court_org_act": {
+      "title": "법원조직법",
+      "url": "https://www.law.go.kr/법령/법원조직법",
+      "grade": "A"
+    },
+    "src_nhrck_act": {
+      "title": "국가인권위원회법",
+      "url": "https://www.law.go.kr/법령/국가인권위원회법",
+      "grade": "A"
+    },
+    "src_cio_act": {
+      "title": "고위공직자범죄수사처 설치 및 운영에 관한 법률",
+      "url": "https://www.law.go.kr/법령/고위공직자범죄수사처설치및운영에관한법률",
+      "grade": "A"
+    },
+    "src_local_edu_act": {
+      "title": "지방교육자치에 관한 법률",
+      "url": "https://www.law.go.kr/법령/지방교육자치에관한법률",
+      "grade": "A"
+    },
+    "src_local_edu_grant_act": {
+      "title": "지방교육재정교부금법",
+      "url": "https://www.law.go.kr/법령/지방교육재정교부금법",
+      "grade": "A"
+    },
+    "src_elem_sec_edu_act": {
+      "title": "초·중등교육법",
+      "url": "https://www.law.go.kr/법령/초ㆍ중등교육법",
+      "grade": "A"
+    },
+    "src_local_shared_tax_act": {
+      "title": "지방교부세법",
+      "url": "https://www.law.go.kr/법령/지방교부세법",
+      "grade": "A"
+    },
+    "src_local_finance_act": {
+      "title": "지방재정법",
+      "url": "https://www.law.go.kr/법령/지방재정법",
+      "grade": "A"
+    },
+    "src_local_tax_act": {
+      "title": "지방세법",
+      "url": "https://www.law.go.kr/법령/지방세법",
+      "grade": "A"
+    },
+    "src_subsidy_act": {
+      "title": "보조금 관리에 관한 법률",
+      "url": "https://www.law.go.kr/법령/보조금관리에관한법률",
+      "grade": "A"
+    },
+    "src_income_tax_act": {
+      "title": "소득세법",
+      "url": "https://www.law.go.kr/법령/소득세법",
+      "grade": "A"
+    },
+    "src_public_inst_act": {
+      "title": "공공기관의 운영에 관한 법률",
+      "url": "https://www.law.go.kr/법령/공공기관의운영에관한법률",
+      "grade": "A"
+    },
+    "src_basic_pension_act": {
+      "title": "기초연금법",
+      "url": "https://www.law.go.kr/법령/기초연금법",
+      "grade": "A"
+    },
+    "src_news_daejeon_chungnam_fail_2026": {
+      "title": "충남·대전 통합 사실상 무산⋯전남·광주 통합특별법 통과",
+      "url": "https://tjmbc.co.kr/NewsArticle/827361",
+      "grade": "C"
+    },
+    "src_news_daegu_gyeongbuk_2028": {
+      "title": "경북도, 2028년 대구경북통합특별시 출범 추진",
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093206",
+      "grade": "C"
+    },
+    "src_nabo_budget_2026": {
+      "title": "국회예산정책처, 2026년도 예산안 심의결과",
+      "url": "https://www.nabo.go.kr/ko/report/budgetAllView.do?idx=9020",
+      "grade": "B"
+    },
+    "src_news_mohw_budget_2026": {
+      "title": "헤럴드경제, 보건복지부 내년 예산 137조4949억원 확정",
+      "url": "https://www.heraldk.com/article/2025120217341950248",
+      "grade": "C"
+    },
+    "src_bok_act": {
+      "title": "한국은행법",
+      "url": "https://www.law.go.kr/법령/한국은행법",
+      "grade": "A"
+    },
+    "src_national_bond_act": {
+      "title": "국채법",
+      "url": "https://www.law.go.kr/법령/국채법",
+      "grade": "A"
+    },
+    "src_treasury_funds_act": {
+      "title": "국고금 관리법",
+      "url": "https://www.law.go.kr/법령/국고금관리법",
+      "grade": "A"
+    },
+    "src_banking_act": {
+      "title": "은행법",
+      "url": "https://www.law.go.kr/법령/은행법",
+      "grade": "A"
+    },
+    "src_capital_markets_act": {
+      "title": "자본시장과 금융투자업에 관한 법률",
+      "url": "https://www.law.go.kr/법령/자본시장과금융투자업에관한법률",
+      "grade": "A"
+    },
+    "src_news_gov_dividend_2026": {
+      "title": "헤럴드경제, 정부 배당금 2.8조 역대 최대… 산은·기은·수은 ‘정책금융 3각축’이 70% 책임졌다",
+      "url": "https://www.heraldk.com/article/2026052800100068177",
+      "grade": "C"
+    },
+    "src_kdb_act": {
+      "title": "한국산업은행법",
+      "url": "https://www.law.go.kr/법령/한국산업은행법",
+      "grade": "A"
+    },
+    "src_ibk_act": {
+      "title": "중소기업은행법",
+      "url": "https://www.law.go.kr/법령/중소기업은행법",
+      "grade": "A"
+    },
+    "src_koreaexim_act": {
+      "title": "한국수출입은행법",
+      "url": "https://www.law.go.kr/법령/한국수출입은행법",
+      "grade": "A"
+    },
+    "src_state_property_act": {
+      "title": "국유재산법",
+      "url": "https://www.law.go.kr/법령/국유재산법",
+      "grade": "A"
+    },
+    "src_corporate_tax_act": {
+      "title": "법인세법",
+      "url": "https://www.law.go.kr/법령/법인세법",
+      "grade": "A"
+    },
+    "src_deposit_insurance_act": {
+      "title": "예금자보호법",
+      "url": "https://www.law.go.kr/법령/예금자보호법",
+      "grade": "A"
+    },
+    "src_news_pd_cartel_2026": {
+      "title": "서울신문, 공정위 국고채 담합 15개 증권·은행사에 1조 6000억원대 과징금 역대 최대",
+      "url": "https://m.seoul.co.kr/news/newsView.php?id=20261111500147",
+      "grade": "C"
+    }
+  }
+}
