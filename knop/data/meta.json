@@ -249,6 +249,51 @@
       "title": "서울신문, 공정위 국고채 담합 15개 증권·은행사에 1조 6000억원대 과징금 역대 최대",
       "url": "https://m.seoul.co.kr/news/newsView.php?id=20261111500147",
       "grade": "C"
+    },
+    "src_national_pension_act": {
+      "title": "국민연금법",
+      "url": "https://www.law.go.kr/법령/국민연금법",
+      "grade": "A"
+    },
+    "src_civil_pension_act": {
+      "title": "공무원연금법",
+      "url": "https://www.law.go.kr/법령/공무원연금법",
+      "grade": "A"
+    },
+    "src_private_school_pension_act": {
+      "title": "사립학교교직원 연금법",
+      "url": "https://www.law.go.kr/법령/사립학교교직원연금법",
+      "grade": "A"
+    },
+    "src_military_pension_act": {
+      "title": "군인연금법",
+      "url": "https://www.law.go.kr/법령/군인연금법",
+      "grade": "A"
+    },
+    "src_public_fund_act": {
+      "title": "공공자금관리기금법",
+      "url": "https://www.law.go.kr/법령/공공자금관리기금법",
+      "grade": "A"
+    },
+    "src_kic_act": {
+      "title": "한국투자공사법",
+      "url": "https://www.law.go.kr/법령/한국투자공사법",
+      "grade": "A"
+    },
+    "src_national_health_insurance_act": {
+      "title": "국민건강보험법",
+      "url": "https://www.law.go.kr/법령/국민건강보험법",
+      "grade": "A"
+    },
+    "src_employment_insurance_act": {
+      "title": "고용보험법",
+      "url": "https://www.law.go.kr/법령/고용보험법",
+      "grade": "A"
+    },
+    "src_industrial_accident_act": {
+      "title": "산업재해보상보험법",
+      "url": "https://www.law.go.kr/법령/산업재해보상보험법",
+      "grade": "A"
     }
   }
 }

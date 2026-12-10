@@ -1359,6 +1359,212 @@
     "checked": "2026-12-10"
   },
   {
+    "id": "rel_health_premium",
+    "from": "households_firms",
+    "to": "nhis",
+    "layer": "money",
+    "subtype": "pay",
+    "label": "건강보험료 (직장가입자는 본인·사업주 각 50%, 보험료율 1천분의 80 이내)",
+    "rate": "직장가입자 보험료율 1천분의 80 범위에서 대통령령",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_national_health_insurance_act",
+        "loc": "제76조 제1항, 제73조 제1항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_health_state_support",
+    "from": "national_treasury",
+    "to": "nhis",
+    "layer": "money",
+    "subtype": "transfer",
+    "label": "국고 지원 (해당 연도 보험료 예상 수입액의 14%)",
+    "rate": "보험료 예상 수입액의 100분의 14",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_national_health_insurance_act",
+        "loc": "제108조의2 제1항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_health_hpf_support",
+    "from": "hpf",
+    "to": "nhis",
+    "layer": "money",
+    "subtype": "transfer",
+    "label": "국민건강증진기금 지원",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_national_health_insurance_act",
+        "loc": "제108조의2 제2항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_health_claims",
+    "from": "nhis",
+    "to": "care_providers",
+    "layer": "money",
+    "subtype": "pay",
+    "label": "요양급여비용 지급 (요양기관이 청구)",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_national_health_insurance_act",
+        "loc": "제47조 제1항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "sup_moel_emp_fund",
+    "from": "moel",
+    "to": "emp_fund",
+    "layer": "supervise",
+    "subtype": "manage",
+    "label": "기금 설치·관리·운용",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_employment_insurance_act",
+        "loc": "제78조 제1항, 제79조 제1항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_emp_premium",
+    "from": "households_firms",
+    "to": "emp_fund",
+    "layer": "money",
+    "subtype": "pay",
+    "label": "고용보험료",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_employment_insurance_act",
+        "loc": "제78조 제2항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_emp_benefit",
+    "from": "emp_fund",
+    "to": "households_firms",
+    "layer": "money",
+    "subtype": "pay",
+    "label": "보험사업 급여 (실업급여 등)",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_employment_insurance_act",
+        "loc": "제78조 제1항 (보험사업에 필요한 재원에 충당)"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_emp_deposit",
+    "from": "emp_fund",
+    "to": "banks_all",
+    "layer": "money",
+    "subtype": "deposit",
+    "label": "금융기관 예탁·유가증권 매입 등 기금 운용",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_employment_insurance_act",
+        "loc": "제79조 제3항 제1·3호"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "sup_moel_accident_fund",
+    "from": "moel",
+    "to": "accident_fund",
+    "layer": "supervise",
+    "subtype": "manage",
+    "label": "기금 설치 (보험사업·재해 예방)",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_industrial_accident_act",
+        "loc": "제95조 제1항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_accident_premium",
+    "from": "households_firms",
+    "to": "accident_fund",
+    "layer": "money",
+    "subtype": "pay",
+    "label": "산재보험료",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_industrial_accident_act",
+        "loc": "제95조 제2항"
+      }
+    ],
+    "status": "sourced",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_accident_state",
+    "from": "national_treasury",
+    "to": "accident_fund",
+    "layer": "money",
+    "subtype": "transfer",
+    "label": "산재 예방 출연금 (기금지출예산 총액의 3% 범위)",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_industrial_accident_act",
+        "loc": "제95조 제3항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_accident_benefit",
+    "from": "accident_fund",
+    "to": "households_firms",
+    "layer": "money",
+    "subtype": "pay",
+    "label": "보험급여 (산재 노동자)",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_industrial_accident_act",
+        "loc": "제95조 제1항 (보험급여에 충당)"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
     "id": "rel_local_shared_tax_metro",
     "from": "mois",
     "to": "local_metro_all",
@@ -1449,6 +1655,540 @@
       {
         "id": "src_subsidy_act",
         "loc": "제17조 (교부 결정: 중앙관서의 장)"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "sup_mohw_nps_entrust",
+    "from": "mohw",
+    "to": "nps",
+    "layer": "supervise",
+    "subtype": "entrust",
+    "label": "국민연금사업 위탁, 기금 운용 업무 일부 위탁",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_national_pension_act",
+        "loc": "제24조, 제102조 제6항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "sup_mohw_nps_fund",
+    "from": "mohw",
+    "to": "nps_fund",
+    "layer": "supervise",
+    "subtype": "manage",
+    "label": "기금 관리·운용 (장관)",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_national_pension_act",
+        "loc": "제102조 제1항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "sup_committee_nps_fund",
+    "from": "nps_committee",
+    "to": "nps_fund",
+    "layer": "supervise",
+    "subtype": "decide",
+    "label": "운용지침·운용계획 심의·의결",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_national_pension_act",
+        "loc": "제102조 제2항 (운용위원회 의결에 따라 운용), 제103조 제1항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "sup_mohw_nhis_collect",
+    "from": "mohw",
+    "to": "nhis",
+    "layer": "supervise",
+    "subtype": "entrust",
+    "label": "연금보험료 징수 위탁",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_national_pension_act",
+        "loc": "제88조 제1항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_nps_premium",
+    "from": "households_firms",
+    "to": "nps_fund",
+    "layer": "money",
+    "subtype": "pay",
+    "label": "연금보험료 (근로자·사용자 각 6.5%, 지역가입자 13%)",
+    "rate": "기준소득월액의 1천분의 65 (사업장, 본인·사용자 각각) / 1천분의 130 (지역)",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_national_pension_act",
+        "loc": "제88조 제3·4항, 제101조 제2항 제1호"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_nps_payout",
+    "from": "nps_fund",
+    "to": "households_firms",
+    "layer": "money",
+    "subtype": "pay",
+    "label": "연금 급여 지급 (책임준비금으로 충당)",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_national_pension_act",
+        "loc": "제101조 제1항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_nps_invest_securities",
+    "from": "nps_fund",
+    "to": "securities_all",
+    "layer": "money",
+    "subtype": "invest",
+    "label": "증권(주식·채권) 매매·대여 및 파생상품 거래",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_national_pension_act",
+        "loc": "제102조 제2항 제3·4호"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_nps_deposit_banks",
+    "from": "nps_fund",
+    "to": "banks_all",
+    "layer": "money",
+    "subtype": "deposit",
+    "label": "금융기관 예입·신탁",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_national_pension_act",
+        "loc": "제102조 제2항 제1호"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_nps_bond_purchase",
+    "from": "nps_fund",
+    "to": "gov_bond_market",
+    "layer": "money",
+    "subtype": "bond",
+    "label": "공공부문 투자 (국채 매입은 재정경제부·기획예산처 장관과 협의)",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_national_pension_act",
+        "loc": "제102조 제2항 제2호 및 단서"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "sup_mpm_gpa",
+    "from": "mpm",
+    "to": "gpa",
+    "layer": "supervise",
+    "subtype": "entrust",
+    "label": "연금 업무 위탁·사업계획 승인·감독",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_civil_pension_act",
+        "loc": "제2조 (인사혁신처장 주관), 제4조, 제19조 제1·3항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "chk_appoint_gpa",
+    "from": "president",
+    "to": "gpa",
+    "layer": "check",
+    "subtype": "appoint",
+    "label": "이사장 임면 (인사혁신처장 제청)",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_civil_pension_act",
+        "loc": "제8조 제3항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_gpa_contribution",
+    "from": "civil_servants",
+    "to": "gpa",
+    "layer": "money",
+    "subtype": "pay",
+    "label": "기여금 (급여 비용 중 공무원 부담분, 기관장이 징수)",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_civil_pension_act",
+        "loc": "제3조 제1항 제8호, 제66조 제1항, 제17조 제2호"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_gpa_treasury_burden",
+    "from": "national_treasury",
+    "to": "gpa",
+    "layer": "money",
+    "subtype": "pay",
+    "label": "연금부담금 (보수예산의 9%) 및 퇴직수당 비용",
+    "rate": "대통령령으로 정하는 보수예산의 9퍼센트",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_civil_pension_act",
+        "loc": "제71조 제1항, 제66조 제1·2항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_gpa_treasury_deficit",
+    "from": "national_treasury",
+    "to": "gpa",
+    "layer": "money",
+    "subtype": "pay",
+    "label": "보전금 (퇴직급여·유족급여가 기여금+부담금으로 모자랄 때 정부 부담)",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_civil_pension_act",
+        "loc": "제71조 제1항 단서, 제21조 제1항 제1호 다목"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_gpa_to_fund",
+    "from": "gpa",
+    "to": "gpa_fund",
+    "layer": "money",
+    "subtype": "transfer",
+    "label": "적립금·결산 잉여금을 기금에 적립",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_civil_pension_act",
+        "loc": "제76조 제2항, 제22조"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_gpa_fund_return",
+    "from": "gpa_fund",
+    "to": "gpa",
+    "layer": "money",
+    "subtype": "transfer",
+    "label": "기금 운용수익금 전입 (전년도 운용수익 범위)",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_civil_pension_act",
+        "loc": "제21조 제1항 제1호 라목, 제2항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_gpa_payout",
+    "from": "gpa",
+    "to": "civil_servants",
+    "layer": "money",
+    "subtype": "pay",
+    "label": "퇴직·유족·장해 연금 등 급여 지급",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_civil_pension_act",
+        "loc": "제17조 제1호, 제28조"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_teachers_personal",
+    "from": "private_teachers",
+    "to": "teachers_pension",
+    "layer": "money",
+    "subtype": "pay",
+    "label": "개인부담금 (학교기관의 장이 보수에서 징수해 3일 안에 공단에 납부)",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_private_school_pension_act",
+        "loc": "제44조 제1항, 제45조 제1항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_teachers_corporate",
+    "from": "school_founders",
+    "to": "teachers_pension",
+    "layer": "money",
+    "subtype": "pay",
+    "label": "법인부담금",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_private_school_pension_act",
+        "loc": "제47조 제1항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_teachers_state",
+    "from": "national_treasury",
+    "to": "teachers_pension",
+    "layer": "money",
+    "subtype": "pay",
+    "label": "국가부담금",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_private_school_pension_act",
+        "loc": "제46조 제1항, 제43조 (개인·국가·법인부담금과 운용수익금으로 장래 균형)"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_teachers_payout",
+    "from": "teachers_pension",
+    "to": "private_teachers",
+    "layer": "money",
+    "subtype": "pay",
+    "label": "각종 급여의 결정과 지급",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_private_school_pension_act",
+        "loc": "제4조 제2호"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_soldiers_contribution",
+    "from": "soldiers",
+    "to": "national_treasury",
+    "layer": "money",
+    "subtype": "pay",
+    "label": "기여금 (기준소득월액의 7%)",
+    "rate": "기준소득월액의 7퍼센트 (공무원 평균의 180% 상한)",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_military_pension_act",
+        "loc": "제42조 제1·2항, 제41조 제1항"
+      }
+    ],
+    "status": "sourced",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_soldiers_state",
+    "from": "national_treasury",
+    "to": "soldiers",
+    "layer": "money",
+    "subtype": "pay",
+    "label": "퇴직급여·유족급여 (군인과 국가가 비용 부담, 퇴직수당·업무처리 비용은 국가 전액)",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_military_pension_act",
+        "loc": "제41조 제1·2·4항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "sup_mofe_pfmf",
+    "from": "mofe",
+    "to": "pfmf",
+    "layer": "supervise",
+    "subtype": "manage",
+    "label": "운용계획 수립, 여유자금 예탁 요청",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_public_fund_act",
+        "loc": "제9조 제1항, 제6조 제2항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "sup_pfmf_committee",
+    "from": "pfmf_committee",
+    "to": "pfmf",
+    "layer": "supervise",
+    "subtype": "decide",
+    "label": "운용·관리 사항 심의·의결, 예수금 이자율 결정",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_public_fund_act",
+        "loc": "제10조 제1항, 제7조 제2항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_bond_to_pfmf",
+    "from": "gov_bond_market",
+    "to": "pfmf",
+    "layer": "money",
+    "subtype": "bond",
+    "label": "국채 발행 수입 (총괄계정 재원)",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_public_fund_act",
+        "loc": "제3조 제1항 제6호"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_treasury_to_pfmf",
+    "from": "national_treasury",
+    "to": "pfmf",
+    "layer": "money",
+    "subtype": "transfer",
+    "label": "일반회계 출연금",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_public_fund_act",
+        "loc": "제3조 제1항 제3호"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_nps_to_pfmf",
+    "from": "nps_fund",
+    "to": "pfmf",
+    "layer": "money",
+    "subtype": "deposit",
+    "label": "예탁 (공공부문 투자, 수익률은 5년 만기 국채 수익률 이상)",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_national_pension_act",
+        "loc": "제102조 제2항 제2호, 제3항 단서"
+      },
+      {
+        "id": "src_public_fund_act",
+        "loc": "제6조 제1항 (기금의 관리자는 여유자금을 예탁할 수 있음), 제7조 제2항"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_treasury_capital_kic",
+    "from": "national_treasury",
+    "to": "kic",
+    "layer": "money",
+    "subtype": "capital",
+    "label": "정부 전액 출자 (자본금 1조원)",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_kic_act",
+        "loc": "제5조"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_bok_entrust_kic",
+    "from": "bok",
+    "to": "kic",
+    "layer": "money",
+    "subtype": "entrust",
+    "label": "자산 운용 위탁 (운용 대가로 수수료 지급)",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_kic_act",
+        "loc": "제2조 (정부·한국은행·기금 관리주체의 자산위탁)"
+      }
+    ],
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "rel_treasury_entrust_kic",
+    "from": "national_treasury",
+    "to": "kic",
+    "layer": "money",
+    "subtype": "entrust",
+    "label": "정부 보유 자산 운용 위탁",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_kic_act",
+        "loc": "제2조"
       }
     ],
     "status": "verified",
@@ -2572,6 +3312,30 @@
     "valid_to": "2025-09-30"
   },
   {
+    "id": "h_hpf",
+    "from": "mohw",
+    "to": "hpf",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_emp_fund",
+    "from": "moel",
+    "to": "emp_fund",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_accident_fund",
+    "from": "moel",
+    "to": "accident_fund",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
     "id": "h_na_secretariat",
     "from": "national_assembly",
     "to": "na_secretariat",
@@ -2628,9 +3392,57 @@
     "basis": "law"
   },
   {
+    "id": "h_nps_fund",
+    "from": "mohw",
+    "to": "nps_fund",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_nps_committee",
+    "from": "mohw",
+    "to": "nps_committee",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_gpa_fund",
+    "from": "mpm",
+    "to": "gpa_fund",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_soldiers",
+    "from": "mnd",
+    "to": "soldiers",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
     "id": "h_public_inst_committee",
     "from": "mofe",
     "to": "public_inst_committee",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_pfmf",
+    "from": "mofe",
+    "to": "pfmf",
+    "layer": "hierarchy",
+    "status": "verified",
+    "basis": "law"
+  },
+  {
+    "id": "h_pfmf_committee",
+    "from": "mofe",
+    "to": "pfmf_committee",
     "layer": "hierarchy",
     "status": "verified",
     "basis": "law"

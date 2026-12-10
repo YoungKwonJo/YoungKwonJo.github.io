@@ -3071,6 +3071,77 @@
     "checked": "2026-12-10"
   },
   {
+    "id": "care_providers",
+    "name": "요양기관 (병원·의원 등)",
+    "kind": "actor",
+    "type": "건강보험 요양급여 제공 기관",
+    "branch": "private",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_national_health_insurance_act",
+        "loc": "제47조 제1항 (요양기관은 공단에 요양급여비용의 지급을 청구)"
+      }
+    ],
+    "role": "가입자에게 진료를 하고 공단에 비용을 청구하는 병원·의원·약국 등",
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "hpf",
+    "name": "국민건강증진기금",
+    "kind": "fund",
+    "type": "기금",
+    "branch": "executive",
+    "parent": "mohw",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_national_health_insurance_act",
+        "loc": "제108조의2 제2항 (공단은 국민건강증진법에 따라 국민건강증진기금에서 자금을 지원받을 수 있음)"
+      }
+    ],
+    "role": "담뱃값 부담금 등으로 조성되어 건강증진 사업과 건강보험 재정을 지원하는 기금",
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "emp_fund",
+    "name": "고용보험기금",
+    "kind": "fund",
+    "type": "기금",
+    "branch": "executive",
+    "parent": "moel",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_employment_insurance_act",
+        "loc": "제78조 제1·2항 (고용노동부장관이 설치, 보험료·징수금·적립금·운용수익금 등으로 조성), 제79조 제1항"
+      }
+    ],
+    "role": "실업급여 등 고용보험사업의 재원",
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "accident_fund",
+    "name": "산업재해보상보험및예방기금",
+    "kind": "fund",
+    "type": "기금",
+    "branch": "executive",
+    "parent": "moel",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_industrial_accident_act",
+        "loc": "제95조 제1·2항 (고용노동부장관이 설치, 보험료·운용수익금·정부 출연금 등으로 조성)"
+      }
+    ],
+    "role": "산재 보험급여와 산재 예방 사업의 재원",
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
     "id": "na_secretariat",
     "name": "국회사무처",
     "kind": "org",
@@ -3310,6 +3381,205 @@
     "checked": "2026-12-10"
   },
   {
+    "id": "nps",
+    "name": "국민연금공단",
+    "kind": "org",
+    "type": "공단 (법인)",
+    "branch": "public",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_national_pension_act",
+        "loc": "제24조 (보건복지부장관의 위탁을 받아 국민연금사업을 수행하기 위해 설립)"
+      }
+    ],
+    "role": "가입자 관리·급여 지급 등 국민연금사업 수행. 기금 운용 업무 일부도 위탁받을 수 있음 (기금운용본부)",
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "nps_fund",
+    "name": "국민연금기금",
+    "kind": "fund",
+    "type": "기금",
+    "branch": "executive",
+    "parent": "mohw",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_national_pension_act",
+        "loc": "제101조 제1·2항 (급여에 충당하는 책임준비금, 재원은 연금보험료·운용수익금·적립금·공단 잉여금)"
+      },
+      {
+        "id": "src_national_pension_act",
+        "loc": "제102조 제1항 (보건복지부장관이 관리·운용)"
+      }
+    ],
+    "role": "가입자와 사용자가 낸 연금보험료를 쌓아 두고 투자해 연금 급여를 지급하는 돈",
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "nps_committee",
+    "name": "국민연금기금운용위원회",
+    "kind": "org",
+    "type": "위원회",
+    "branch": "executive",
+    "parent": "mohw",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_national_pension_act",
+        "loc": "제103조 제1·2항 (보건복지부에 설치, 위원장은 보건복지부장관, 당연직 5부처 차관·공단 이사장, 사용자·근로자·지역가입자 대표 및 전문가 위촉위원)"
+      }
+    ],
+    "role": "기금운용지침·운용계획·관리기금 예탁 이자율 협의 등을 심의·의결",
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "nhis",
+    "name": "국민건강보험공단",
+    "kind": "org",
+    "type": "공단 (법인, 건강보험 보험자)",
+    "branch": "public",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_national_health_insurance_act",
+        "loc": "제13조 (건강보험의 보험자는 국민건강보험공단)"
+      },
+      {
+        "id": "src_national_pension_act",
+        "loc": "제88조 제1·2항 (국민연금 연금보험료 징수를 건강보험공단에 위탁)"
+      }
+    ],
+    "role": "건강보험 보험료를 걷고 요양기관에 요양급여비용을 지급하는 보험자. 국민연금 보험료 징수도 위탁받음",
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "gpa",
+    "name": "공무원연금공단",
+    "kind": "org",
+    "type": "공단 (법인)",
+    "branch": "public",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_civil_pension_act",
+        "loc": "제4조 (인사혁신처장의 권한·업무를 위탁받아 설립), 제5조 (법인)"
+      }
+    ],
+    "role": "공무원연금 급여 지급, 기여금·부담금 징수, 기금 불리기, 후생복지·주택 사업",
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "gpa_fund",
+    "name": "공무원연금기금",
+    "kind": "fund",
+    "type": "기금",
+    "branch": "executive",
+    "parent": "mpm",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_civil_pension_act",
+        "loc": "제76조 제1·2항 (급여에 충당하는 책임준비금, 공단 적립금·결산 잉여금·기금운용수익금으로 조성)"
+      }
+    ],
+    "role": "공무원연금 급여를 위해 쌓아 두는 책임준비금",
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "civil_servants",
+    "name": "공무원 (연금 가입자·수급자)",
+    "kind": "actor",
+    "type": "공무원연금 적용 대상",
+    "branch": "public",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_civil_pension_act",
+        "loc": "제3조 제1항 제1호 (국가공무원·지방공무원 등, 군인·선출직 제외)"
+      }
+    ],
+    "role": "기여금을 내고 퇴직 후 연금 등 급여를 받는 사람. 군인·사립학교 교직원은 별도 연금법",
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "teachers_pension",
+    "name": "사립학교교직원연금공단",
+    "kind": "org",
+    "type": "공단 (법인)",
+    "branch": "public",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_private_school_pension_act",
+        "loc": "제4조 (부담금 징수·급여 결정과 지급·자산 운용·교직원 복지사업을 관장하기 위해 설립)"
+      }
+    ],
+    "role": "사립학교 교직원 연금의 부담금을 걷고 급여를 지급하며 자산을 운용",
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "private_teachers",
+    "name": "사립학교 교직원 (연금 가입자·수급자)",
+    "kind": "actor",
+    "type": "사학연금 적용 대상",
+    "branch": "private",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_private_school_pension_act",
+        "loc": "제3조 제1항 (법에 규정된 학교기관에서 근무하는 교직원에게 적용)"
+      }
+    ],
+    "role": "개인부담금을 내고 퇴직 후 급여를 받는 사람",
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "school_founders",
+    "name": "학교경영기관 (사립학교 법인)",
+    "kind": "actor",
+    "type": "사립학교 설립·경영 주체",
+    "branch": "private",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_private_school_pension_act",
+        "loc": "제47조 제1항 (법인부담금은 학교경영기관이 부담)"
+      }
+    ],
+    "role": "법인부담금을 내는 쪽. 부담 못 하면 부족액을 학교에 부담시킬 수 있음",
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "soldiers",
+    "name": "군인 (연금 가입자·수급자)",
+    "kind": "actor",
+    "type": "군인연금 적용 대상",
+    "branch": "executive",
+    "parent": "mnd",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_military_pension_act",
+        "loc": "제42조 제1항 (군인은 월별 기여금 납부), 제41조 제1항"
+      }
+    ],
+    "role": "기여금(기준소득월액의 7%)을 내고 퇴직 후 급여를 받는 사람",
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
     "id": "public_inst_committee",
     "name": "공공기관운영위원회",
     "kind": "org",
@@ -3362,6 +3632,59 @@
       }
     ],
     "role": "만 65세 이상 소득 하위 노인 (선정기준은 기초연금법·시행령)",
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "pfmf",
+    "name": "공공자금관리기금",
+    "kind": "fund",
+    "type": "기금",
+    "branch": "executive",
+    "parent": "mofe",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_public_fund_act",
+        "loc": "제2조 (재정융자 등 공공목적 자금을 확보·공급하고 국채 발행·상환을 관리), 제3~5조 (총괄·융자·차관계정)"
+      }
+    ],
+    "role": "연금기금 등 여유자금을 예탁받고 국채를 발행해 모은 돈으로 재정융자를 하며 국채 원리금을 관리하는 정부 기금",
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "pfmf_committee",
+    "name": "공공자금관리기금운용위원회",
+    "kind": "org",
+    "type": "위원회",
+    "branch": "executive",
+    "parent": "mofe",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_public_fund_act",
+        "loc": "제10조 제1항 (관리기금 운용·관리 사항을 심의·의결), 제7조 제2항 (예수금 이자율 결정)"
+      }
+    ],
+    "role": "예수금 이자율 등 관리기금 운용 사항을 심의·의결",
+    "status": "verified",
+    "checked": "2026-12-10"
+  },
+  {
+    "id": "kic",
+    "name": "한국투자공사 (KIC)",
+    "kind": "org",
+    "type": "공사 (법인)",
+    "branch": "public",
+    "basis": "law",
+    "sources": [
+      {
+        "id": "src_kic_act",
+        "loc": "제3조 (법인), 제5조 (자본금 1조원, 정부 전액 출자)"
+      }
+    ],
+    "role": "정부·한국은행·기금 관리주체가 맡긴 자산을 해외 등에서 운용하고 수수료를 받음",
     "status": "verified",
     "checked": "2026-12-10"
   }

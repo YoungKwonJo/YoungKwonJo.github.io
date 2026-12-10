@@ -62,12 +62,23 @@ window.KNOP_CONFIG = {
       "rel_bond_issue", "rel_bond_repay", "rel_treasury_bok_custody", "rel_bok_gov_credit", "rel_bok_surplus", "rel_bok_openmarket",
       "rel_banks_reserve", "rel_bok_banks_lend", "rel_households_deposit", "rel_banks_loan", "rel_households_invest", "rel_securities_raise",
       "rel_public_dividend", "rel_capital_kdb", "rel_capital_koreaexim", "rel_kdb_supply", "rel_ibk_supply", "rel_koreaexim_supply",
-      "rel_dividend_kdb", "rel_dividend_ibk", "rel_dividend_koreaexim" ] }
+      "rel_dividend_kdb", "rel_dividend_ibk", "rel_dividend_koreaexim" ] },
+    { id: "pension", label: "국민연금 돈의 길", layer: "money", ids: [
+      "rel_nps_premium", "rel_nps_payout", "rel_nps_invest_securities", "rel_nps_deposit_banks", "rel_nps_bond_purchase" ] },
+    { id: "gpa", label: "공무원연금 돈의 길", layer: "money", ids: [
+      "rel_gpa_contribution", "rel_gpa_treasury_burden", "rel_gpa_treasury_deficit", "rel_gpa_to_fund", "rel_gpa_fund_return", "rel_gpa_payout" ] },
+    { id: "teachers", label: "사학·군인연금 돈의 길", layer: "money", ids: [
+      "rel_teachers_personal", "rel_teachers_corporate", "rel_teachers_state", "rel_teachers_payout", "rel_soldiers_contribution", "rel_soldiers_state" ] },
+    { id: "pfmf", label: "공공자금관리기금·한국투자공사", layer: "money", ids: [
+      "rel_bond_to_pfmf", "rel_treasury_to_pfmf", "rel_nps_to_pfmf", "rel_treasury_capital_kic", "rel_bok_entrust_kic", "rel_treasury_entrust_kic" ] },
+    { id: "insurance", label: "건강·고용·산재보험 돈의 길", layer: "money", ids: [
+      "rel_health_premium", "rel_health_state_support", "rel_health_hpf_support", "rel_health_claims", "rel_emp_premium", "rel_emp_benefit", "rel_emp_deposit", "rel_accident_premium", "rel_accident_state", "rel_accident_benefit" ] }
   ],
   subtypeLabel: {
     impeach: "탄핵", inspect: "감사·조사", consent: "동의", appoint: "임명·선출", veto: "거부권",
     audit: "감사", review: "심사", transfer: "이전", budget: "예산", allocate: "배정", pay: "납부", route: "경로",
     surplus: "이익금 납부", deposit: "예치·예금", credit: "여신", bond: "국채", openmarket: "공개시장 조작", reserve: "지급준비금",
+    entrust: "위탁", manage: "관리·운용", decide: "심의·의결",
     loan: "대출", examine: "검사·제재", invest: "투자", raise: "자금조달", dividend: "배당", license: "인가", inspect_request: "검사 요구",
     evaluate: "경영평가", approve: "승인·임면", capital: "출자", recommend: "추천"
   },
